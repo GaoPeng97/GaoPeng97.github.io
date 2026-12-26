@@ -1091,6 +1091,17 @@ select {
 #googleSignIn svg{width:21px;height:21px}
 #leave{margin-left:18px;color:#c1fa52}
 #status{line-height:1.65}
+.vote{flex:none;min-width:44px;min-height:36px;touch-action:manipulation}
+.vote .heart{display:inline-flex;position:relative}
+.vote .heart .spin{position:absolute;bottom:-6px;right:-6px;background:#171a1f;border-radius:50%;width:12px;height:12px}
+.vote[aria-busy=true]{cursor:progress}
+.vote.liked .heart{animation:heart-pop .24s ease-out}
+.vote.big.liked{border-color:#bafa5280;background-color:#bafa5214}
+@keyframes heart-pop{0%{transform:scale(.92)}50%{transform:scale(1.27)}100%{transform:scale(1)}}
+@media (pointer:coarse){.vote{min-height:44px}}
+@media (prefers-reduced-motion:reduce){.vote.liked .heart{animation:none}}
+.toast{pointer-events:none;width:max-content;max-width:calc(100vw - 36px);text-align:center}
+dialog .toast{position:absolute;bottom:auto;top:16px;max-width:calc(100% - 110px);font-size:.875rem;padding:8px 14px}
 </style>
 
 
@@ -1114,7 +1125,7 @@ retryButton.onclick=()=>location.reload()
 const label=document.getElementById('status')
 if(window.firebaseConfig){
  const script=document.createElement('script')
- script.src='./community.js?v=f01bf37783'
+ script.src='./community.js?v=d9449d351b'
  script.onerror=()=>{label.textContent='登录服务未能加载，请检查网络后重试。';retryButton.hidden=false}
  document.head.appendChild(script)
 }else{
