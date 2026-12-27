@@ -1,0 +1,3228 @@
+{
+  "checked": "2026-12-27",
+  "status": [
+    {
+      "id": "openai",
+      "family": "GPT",
+      "org": "OpenAI",
+      "url": "https://openai.com/news/rss.xml",
+      "good": true,
+      "count": 204,
+      "last": "2026-12-27"
+    },
+    {
+      "id": "gsm",
+      "family": "Gemini",
+      "org": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/rss/",
+      "good": true,
+      "count": 20,
+      "last": "2026-12-27"
+    },
+    {
+      "id": "deepmind",
+      "family": "Gemini",
+      "org": "Google DeepMind",
+      "url": "https://deepmind.google/blog/rss.xml",
+      "good": true,
+      "count": 35,
+      "last": "2026-12-27"
+    },
+    {
+      "id": "google",
+      "family": "Gemini",
+      "org": "Google",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
+      "good": true,
+      "count": 20,
+      "last": "2026-12-27"
+    },
+    {
+      "id": "anthropic",
+      "family": "Claude",
+      "org": "Anthropic",
+      "url": "https://www.anthropic.com/news",
+      "good": true,
+      "count": 24,
+      "last": "2026-12-27"
+    },
+    {
+      "id": "deepseek",
+      "family": "DeepSeek",
+      "org": "深度求索",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "good": true,
+      "count": 4,
+      "last": "2026-12-27"
+    },
+    {
+      "id": "glm",
+      "family": "GLM",
+      "org": "智谱",
+      "url": "https://docs.bigmodel.cn/cn/update/new-releases",
+      "good": true,
+      "count": 3,
+      "last": "2026-12-27"
+    },
+    {
+      "id": "kimi",
+      "family": "Kimi",
+      "org": "月之暗面",
+      "url": "https://www.kimi.com/en/blog/",
+      "good": true,
+      "count": 2,
+      "last": "2026-12-27"
+    },
+    {
+      "id": "kw",
+      "family": "Kimi",
+      "org": "月之暗面",
+      "url": "https://www.kimi.com/en/product-updates/",
+      "good": true,
+      "count": 5,
+      "last": "2026-12-27"
+    }
+  ],
+  "rows": [
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "title": "A Sonnet for Another Machine",
+      "date": "2026-12-23",
+      "category": "智能体",
+      "priority": 2
+    },
+    {
+      "org": "Google",
+      "family": "Gemini",
+      "feed": "gsm",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+      "title": "How we got Gemini back to the frontier",
+      "date": "2026-12-22",
+      "category": "智能体",
+      "priority": 2
+    },
+    {
+      "org": "月之暗面",
+      "family": "Kimi",
+      "feed": "kimi",
+      "url": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
+      "title": "Kimi K3.2 Flash",
+      "date": "2026-12-22",
+      "category": "大语言模型",
+      "priority": 2
+    },
+    {
+      "org": "Anthropic",
+      "family": "Claude",
+      "feed": "anthropic",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+      "date": "2026-12-21",
+      "category": "AI 编程",
+      "priority": 2
+    },
+    {
+      "org": "深度求索",
+      "family": "DeepSeek",
+      "feed": "deepseek",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/#%E6%97%B6%E9%97%B4-2026-12-14",
+      "title": "DeepSeek-V4.1-Flash-1214 更新",
+      "date": "2026-12-14",
+      "category": "智能体",
+      "priority": 2
+    },
+    {
+      "org": "智谱",
+      "family": "GLM",
+      "feed": "glm",
+      "url": "https://docs.bigmodel.cn/cn/update/new-releases#2026-12-02",
+      "title": "GLM-5.4 模型 API 上线",
+      "date": "2026-12-02",
+      "category": "大语言模型",
+      "priority": 2
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/gpt-ada-physics/",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "date": "2026-12-21",
+      "category": "AI 科学",
+      "priority": 2
+    },
+    {
+      "org": "Google DeepMind",
+      "family": "Gemini",
+      "feed": "deepmind",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "title": "Bringing real-time security oversight to AI agents",
+      "date": "2026-12-22",
+      "category": "智能体",
+      "priority": 2
+    },
+    {
+      "org": "月之暗面",
+      "family": "Kimi",
+      "feed": "kimi",
+      "url": "https://www.kimi.com/en/blog/kimi-k3-1-pro",
+      "title": "Kimi K3.1 Pro",
+      "date": "2026-10-24",
+      "category": "大语言模型",
+      "priority": 2
+    },
+    {
+      "org": "Anthropic",
+      "family": "Claude",
+      "feed": "anthropic",
+      "url": "https://www.anthropic.com/conjectures",
+      "title": "Introducing Claude Conjectures",
+      "date": "2026-12-17",
+      "category": "AI 科学",
+      "priority": 2
+    },
+    {
+      "org": "深度求索",
+      "family": "DeepSeek",
+      "feed": "deepseek",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/#%E6%97%B6%E9%97%B4-2026-11-13",
+      "title": "发布全家桶应用 API",
+      "date": "2026-11-13",
+      "category": "AI 音频",
+      "priority": 2
+    },
+    {
+      "org": "智谱",
+      "family": "GLM",
+      "feed": "glm",
+      "url": "https://docs.bigmodel.cn/cn/update/new-releases#2026-11-23",
+      "title": "Managed Agents 运行中引导",
+      "date": "2026-11-23",
+      "category": "智能体",
+      "priority": 2
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "date": "2026-12-21",
+      "category": "大语言模型",
+      "priority": 2
+    },
+    {
+      "org": "Google",
+      "family": "Gemini",
+      "feed": "gsm",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "title": "Introducing Gemini Helium",
+      "date": "2026-12-18",
+      "category": "智能体",
+      "priority": 2
+    },
+    {
+      "org": "月之暗面",
+      "family": "Kimi",
+      "feed": "kw",
+      "url": "https://www.kimi.com/en/product-updates/weekly-update-2026-12-22",
+      "title": "Kimi Weekly UpdatesKimi K3.2 Flash is rolling out this week, bringing a faster o",
+      "date": "2026-12-25",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "Anthropic",
+      "family": "Claude",
+      "feed": "anthropic",
+      "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+      "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2",
+      "date": "2026-11-09",
+      "category": "AI 编程",
+      "priority": 2
+    },
+    {
+      "org": "深度求索",
+      "family": "DeepSeek",
+      "feed": "deepseek",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/#%E6%97%B6%E9%97%B4-2026-10-17",
+      "title": "开放自研搜索 API",
+      "date": "2026-10-17",
+      "category": "智能体",
+      "priority": 2
+    },
+    {
+      "org": "智谱",
+      "family": "GLM",
+      "feed": "glm",
+      "url": "https://docs.bigmodel.cn/cn/update/new-releases#2026-11-23-2",
+      "title": "GLM-5.4 新一代旗舰模型上线",
+      "date": "2026-11-23",
+      "category": "AI 编程",
+      "priority": 2
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/voyager/",
+      "title": "Introducing OpenAI Voyager",
+      "date": "2026-12-21",
+      "category": "大语言模型",
+      "priority": 2
+    },
+    {
+      "org": "Google",
+      "family": "Gemini",
+      "feed": "google",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "date": "2026-12-18",
+      "category": "智能体",
+      "priority": 2
+    },
+    {
+      "org": "月之暗面",
+      "family": "Kimi",
+      "feed": "kw",
+      "url": "https://www.kimi.com/en/product-updates/weekly-update-2026-12-18",
+      "title": "Kimi Weekly UpdatesThis week, Kimi’s improved voice input enters limited beta on",
+      "date": "2026-12-21",
+      "category": "AI 音频",
+      "priority": 1
+    },
+    {
+      "org": "Anthropic",
+      "family": "Claude",
+      "feed": "anthropic",
+      "url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
+      "title": "Donating Agent Skills to the Agentic AI Foundation",
+      "date": "2026-10-22",
+      "category": "智能体",
+      "priority": 2
+    },
+    {
+      "org": "深度求索",
+      "family": "DeepSeek",
+      "feed": "deepseek",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/#%E6%97%B6%E9%97%B4-2026-12-25",
+      "title": "Search API 支持图片搜索",
+      "date": "2026-12-25",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/human-oversight-of-ai-research/",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "date": "2026-12-18",
+      "category": "智能体",
+      "priority": 2
+    },
+    {
+      "org": "Google",
+      "family": "Gemini",
+      "feed": "google",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "date": "2026-12-17",
+      "category": "大语言模型",
+      "priority": 2
+    },
+    {
+      "org": "月之暗面",
+      "family": "Kimi",
+      "feed": "kw",
+      "url": "https://www.kimi.com/en/product-updates/weekly-update-2026-12-14",
+      "title": "Kimi Weekly UpdatesThis week brings a redesigned Projects experience, direct DOC",
+      "date": "2026-12-15",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "Anthropic",
+      "family": "Claude",
+      "feed": "anthropic",
+      "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+      "title": "Piloting a speed limit on AI self-improvement",
+      "date": "2026-12-21",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "date": "2026-12-18",
+      "category": "大语言模型",
+      "priority": 2
+    },
+    {
+      "org": "Google",
+      "family": "Gemini",
+      "feed": "gsm",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "title": "Gemini Decision 2: A frontier decision model",
+      "date": "2026-12-15",
+      "category": "大语言模型",
+      "priority": 2
+    },
+    {
+      "org": "月之暗面",
+      "family": "Kimi",
+      "feed": "kw",
+      "url": "https://www.kimi.com/en/product-updates/weekly-update-2026-12-04",
+      "title": "Kimi Weekly UpdatesThis week, we upgraded Scheduled Tasks and past message memor",
+      "date": "2026-12-08",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "Anthropic",
+      "family": "Claude",
+      "feed": "anthropic",
+      "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+      "title": "Updating Claude’s constitution",
+      "date": "2026-12-21",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/enterprise-ai-in-2027/",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "date": "2026-12-15",
+      "category": "智能体",
+      "priority": 2
+    },
+    {
+      "org": "Google",
+      "family": "Gemini",
+      "feed": "google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "title": "A more helpful creative agent in Google Flow",
+      "date": "2026-12-15",
+      "category": "智能体",
+      "priority": 2
+    },
+    {
+      "org": "月之暗面",
+      "family": "Kimi",
+      "feed": "kw",
+      "url": "https://www.kimi.com/en/product-updates/weekly-update-2026-11-30",
+      "title": "Kimi Weekly UpdatesThis week’s updates include Rednote mini tool publishing, Vib",
+      "date": "2026-12-04",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "Anthropic",
+      "family": "Claude",
+      "feed": "anthropic",
+      "url": "https://www.anthropic.com/research/aligning-claude",
+      "title": "Sharing our current approach to aligning Claude",
+      "date": "2026-12-21",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/is-insurance-the-answer/",
+      "title": "Is insurance the answer?",
+      "date": "2026-12-14",
+      "category": "智能体",
+      "priority": 2
+    },
+    {
+      "org": "Google DeepMind",
+      "family": "Gemini",
+      "feed": "deepmind",
+      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "title": "Gemini Decision 2: A frontier decision model",
+      "date": "2026-12-15",
+      "category": "大语言模型",
+      "priority": 2
+    },
+    {
+      "org": "Anthropic",
+      "family": "Claude",
+      "feed": "anthropic",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "title": "Expanding our safeguards on AI research",
+      "date": "2026-12-18",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/meet-skydive/",
+      "title": "Meet Skydive",
+      "date": "2026-12-14",
+      "category": "智能体",
+      "priority": 2
+    },
+    {
+      "org": "Google",
+      "family": "Gemini",
+      "feed": "google",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "title": "New updates to SynthID Detector",
+      "date": "2026-12-10",
+      "category": "大语言模型",
+      "priority": 2
+    },
+    {
+      "org": "Anthropic",
+      "family": "Claude",
+      "feed": "anthropic",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "title": "Advancing the Model Hardware Standard with Arm",
+      "date": "2026-12-16",
+      "category": "AI 科学",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "title": "Introducing GPT‑6.3 Astra",
+      "date": "2026-12-11",
+      "category": "大语言模型",
+      "priority": 2
+    },
+    {
+      "org": "Google DeepMind",
+      "family": "Gemini",
+      "feed": "deepmind",
+      "url": "https://deepmind.google/blog/introducing-gemini-helium/",
+      "title": "Introducing Gemini Helium",
+      "date": "2026-12-08",
+      "category": "大语言模型",
+      "priority": 2
+    },
+    {
+      "org": "Anthropic",
+      "family": "Claude",
+      "feed": "anthropic",
+      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s w",
+      "date": "2026-12-15",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra/",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "date": "2026-12-09",
+      "category": "智能体",
+      "priority": 2
+    },
+    {
+      "org": "Google",
+      "family": "Gemini",
+      "feed": "google",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "date": "2026-12-03",
+      "category": "大语言模型",
+      "priority": 2
+    },
+    {
+      "org": "Anthropic",
+      "family": "Claude",
+      "feed": "anthropic",
+      "url": "https://www.anthropic.com/news/risk-report-updates",
+      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "date": "2026-12-10",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/business/customer-stories/momentic",
+      "title": "Momentic builds software tests that adapt as products change",
+      "date": "2026-12-02",
+      "category": "智能体",
+      "priority": 2
+    },
+    {
+      "org": "Google",
+      "family": "Gemini",
+      "feed": "gsm",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
+      "date": "2026-12-02",
+      "category": "AI 音频",
+      "priority": 2
+    },
+    {
+      "org": "Anthropic",
+      "family": "Claude",
+      "feed": "anthropic",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "date": "2026-12-05",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "date": "2026-11-30",
+      "category": "智能体",
+      "priority": 2
+    },
+    {
+      "org": "Google",
+      "family": "Gemini",
+      "feed": "gsm",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+      "title": "How agents are reshaping software engineering",
+      "date": "2026-11-30",
+      "category": "智能体",
+      "priority": 2
+    },
+    {
+      "org": "Anthropic",
+      "family": "Claude",
+      "feed": "anthropic",
+      "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "date": "2026-12-02",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/",
+      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+      "date": "2026-11-24",
+      "category": "大语言模型",
+      "priority": 2
+    },
+    {
+      "org": "Google DeepMind",
+      "family": "Gemini",
+      "feed": "deepmind",
+      "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+      "title": "Finding faster quantum algorithms with agents and formal verification",
+      "date": "2026-11-23",
+      "category": "智能体",
+      "priority": 2
+    },
+    {
+      "org": "Anthropic",
+      "family": "Claude",
+      "feed": "anthropic",
+      "url": "https://www.anthropic.com/news/ipo-close",
+      "title": "Anthropic announces closing of initial public offering, including full exercise ",
+      "date": "2026-11-20",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
+      "title": "Richpanel helps companies automate 50% of support in 30 days",
+      "date": "2026-11-23",
+      "category": "智能体",
+      "priority": 2
+    },
+    {
+      "org": "Google",
+      "family": "Gemini",
+      "feed": "gsm",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+      "title": "Introducing Gemini 4 Neon",
+      "date": "2026-11-18",
+      "category": "大语言模型",
+      "priority": 2
+    },
+    {
+      "org": "Anthropic",
+      "family": "Claude",
+      "feed": "anthropic",
+      "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
+      "title": "Anthropic prices initial public offering",
+      "date": "2026-11-18",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/introducing-chatgpt-for-sales/",
+      "title": "Introducing ChatGPT for Sales",
+      "date": "2026-11-17",
+      "category": "大语言模型",
+      "priority": 2
+    },
+    {
+      "org": "Google DeepMind",
+      "family": "Gemini",
+      "feed": "deepmind",
+      "url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
+      "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
+      "date": "2026-11-18",
+      "category": "AI 音频",
+      "priority": 2
+    },
+    {
+      "org": "Anthropic",
+      "family": "Claude",
+      "feed": "anthropic",
+      "url": "https://www.anthropic.com/news/roadshow-launch",
+      "title": "Anthropic launches roadshow for proposed initial public offering",
+      "date": "2026-11-10",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
+      "title": "Introducing GPT-6.2 Astra and Sol",
+      "date": "2026-11-17",
+      "category": "智能体",
+      "priority": 2
+    },
+    {
+      "org": "Google DeepMind",
+      "family": "Gemini",
+      "feed": "deepmind",
+      "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
+      "title": "Introducing Gemini 4 Neon",
+      "date": "2026-11-18",
+      "category": "大语言模型",
+      "priority": 2
+    },
+    {
+      "org": "Anthropic",
+      "family": "Claude",
+      "feed": "anthropic",
+      "url": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions",
+      "title": "AI for Science expands to foundations and research institutions",
+      "date": "2026-10-28",
+      "category": "AI 科学",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/introducing-openai-for-chile/",
+      "title": "Introducing OpenAI for Chile",
+      "date": "2026-11-17",
+      "category": "大语言模型",
+      "priority": 2
+    },
+    {
+      "org": "Google DeepMind",
+      "family": "Gemini",
+      "feed": "deepmind",
+      "url": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
+      "title": "Introducing Gemini 4 Hydrogen",
+      "date": "2026-11-12",
+      "category": "大语言模型",
+      "priority": 2
+    },
+    {
+      "org": "Anthropic",
+      "family": "Claude",
+      "feed": "anthropic",
+      "url": "https://www.anthropic.com/news/s1-sec",
+      "title": "Anthropic files S-1 with the SEC for proposed initial public offering",
+      "date": "2026-10-26",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams/",
+      "title": "Advancing computer-use agents for healthcare teams",
+      "date": "2026-11-16",
+      "category": "智能体",
+      "priority": 2
+    },
+    {
+      "org": "Google DeepMind",
+      "family": "Gemini",
+      "feed": "deepmind",
+      "url": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
+      "title": "Gemini 4 Carbon is now available",
+      "date": "2026-11-10",
+      "category": "大语言模型",
+      "priority": 2
+    },
+    {
+      "org": "Anthropic",
+      "family": "Claude",
+      "feed": "anthropic",
+      "url": "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences",
+      "title": "Open call for guest investigators in the life sciences",
+      "date": "2026-10-22",
+      "category": "AI 科学",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare/",
+      "title": "More ways to move care forward with ChatGPT for Healthcare",
+      "date": "2026-11-16",
+      "category": "智能体",
+      "priority": 2
+    },
+    {
+      "org": "Google DeepMind",
+      "family": "Gemini",
+      "feed": "deepmind",
+      "url": "https://deepmind.google/blog/introducing-alphaproof-code/",
+      "title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at dep",
+      "date": "2026-11-10",
+      "category": "智能体",
+      "priority": 2
+    },
+    {
+      "org": "Anthropic",
+      "family": "Claude",
+      "feed": "anthropic",
+      "url": "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust",
+      "title": "Physicist Christopher Stubbs joins Anthropic's Long-Term Benefit Trust",
+      "date": "2026-10-21",
+      "category": "AI 科学",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/business/customer-stories/shield",
+      "title": "Shield helps technicians hand off legacy portal work with OpenAI",
+      "date": "2026-11-13",
+      "category": "智能体",
+      "priority": 2
+    },
+    {
+      "org": "Google DeepMind",
+      "family": "Gemini",
+      "feed": "deepmind",
+      "url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
+      "title": "Gemini Robotics 2.5 accelerates real-world general dexterity",
+      "date": "2026-11-09",
+      "category": "具身智能",
+      "priority": 2
+    },
+    {
+      "org": "Anthropic",
+      "family": "Claude",
+      "feed": "anthropic",
+      "url": "https://www.anthropic.com/news/public-benefit-fund",
+      "title": "Investing in the public benefit",
+      "date": "2026-10-18",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/introducing-chatgpt-wallet/",
+      "title": "Introducing ChatGPT Wallet",
+      "date": "2026-11-13",
+      "category": "AI 编程",
+      "priority": 2
+    },
+    {
+      "org": "Google DeepMind",
+      "family": "Gemini",
+      "feed": "deepmind",
+      "url": "https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips/",
+      "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
+      "date": "2026-11-05",
+      "category": "大语言模型",
+      "priority": 2
+    },
+    {
+      "org": "Anthropic",
+      "family": "Claude",
+      "feed": "anthropic",
+      "url": "https://www.anthropic.com/news/an-update-on-independent-evaluators",
+      "title": "An update on independent evaluators",
+      "date": "2026-10-15",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/cogent-security/",
+      "title": "Cogent and OpenAI build cyber defense factories for enterprises",
+      "date": "2026-11-10",
+      "category": "智能体",
+      "priority": 2
+    },
+    {
+      "org": "Google DeepMind",
+      "family": "Gemini",
+      "feed": "deepmind",
+      "url": "https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/",
+      "title": "Agentic cheminformatics with Google Antigravity",
+      "date": "2026-11-03",
+      "category": "智能体",
+      "priority": 2
+    },
+    {
+      "org": "Anthropic",
+      "family": "Claude",
+      "feed": "anthropic",
+      "url": "https://www.anthropic.com/news/2026-us-midterms",
+      "title": "Preparing for the 2026 US midterms",
+      "date": "2026-10-14",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/introducing-businesses-chatgpt/",
+      "title": "Introducing Businesses in ChatGPT",
+      "date": "2026-11-10",
+      "category": "大语言模型",
+      "priority": 2
+    },
+    {
+      "org": "Google DeepMind",
+      "family": "Gemini",
+      "feed": "deepmind",
+      "url": "https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/",
+      "title": "Gemini 4 Carbon: Our next frontier model",
+      "date": "2026-10-28",
+      "category": "大语言模型",
+      "priority": 2
+    },
+    {
+      "org": "Anthropic",
+      "family": "Claude",
+      "feed": "anthropic",
+      "url": "https://www.anthropic.com/news/expanding-partnership-gsa",
+      "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
+      "date": "2026-10-27",
+      "category": "大语言模型",
+      "priority": 0
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/coderabbit-codex-daybreak/",
+      "title": "CodeRabbit scales agentic software development and ships 20x more",
+      "date": "2026-11-09",
+      "category": "智能体",
+      "priority": 2
+    },
+    {
+      "org": "Google DeepMind",
+      "family": "Gemini",
+      "feed": "deepmind",
+      "url": "https://deepmind.google/blog/gemini-4-argon-for-robotics/",
+      "title": "Gemini 4 Argon for Robotics",
+      "date": "2026-10-13",
+      "category": "具身智能",
+      "priority": 2
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/introducing-gpt-6-cyber/",
+      "title": "GPT‑6 Cyber: Advancing the frontier of aligned cybersecurity agents",
+      "date": "2026-11-05",
+      "category": "智能体",
+      "priority": 2
+    },
+    {
+      "org": "Google DeepMind",
+      "family": "Gemini",
+      "feed": "deepmind",
+      "url": "https://deepmind.google/blog/introducing-gemini-4-argon/",
+      "title": "Gemini 4 Argon: Built to solve your hardest problems",
+      "date": "2026-10-13",
+      "category": "大语言模型",
+      "priority": 2
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/introducing-images-2-6/",
+      "title": "Introducing Images 2.6",
+      "date": "2026-11-04",
+      "category": "AI 编程",
+      "priority": 2
+    },
+    {
+      "org": "Google",
+      "family": "Gemini",
+      "feed": "gsm",
+      "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/",
+      "title": "A new fund to help scientists validate AI-generated ideas",
+      "date": "2026-12-17",
+      "category": "AI 科学",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/grid-protectors-program/",
+      "title": "Introducing the Grid Protectors Program",
+      "date": "2026-11-02",
+      "category": "大语言模型",
+      "priority": 2
+    },
+    {
+      "org": "Google",
+      "family": "Gemini",
+      "feed": "gsm",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+      "title": "What artists taught us about creative tools in 2026",
+      "date": "2026-12-17",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/how-we-detect-frontier-model-misalignment/",
+      "title": "How we detect frontier model misalignment",
+      "date": "2026-10-29",
+      "category": "智能体",
+      "priority": 2
+    },
+    {
+      "org": "Google",
+      "family": "Gemini",
+      "feed": "google",
+      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+      "title": "Try the new Google Finance app on iOS for real-time market data and instant insi",
+      "date": "2026-12-17",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/legora/",
+      "title": "Legora is building the agentic operating system for legal work",
+      "date": "2026-10-28",
+      "category": "智能体",
+      "priority": 2
+    },
+    {
+      "org": "Google",
+      "family": "Gemini",
+      "feed": "gsm",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live",
+      "date": "2026-12-16",
+      "category": "AI 音频",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/oracle-apps-in-chatgpt/",
+      "title": "OpenAI expands partnership with Oracle to bring its apps to ChatGPT",
+      "date": "2026-10-27",
+      "category": "智能体",
+      "priority": 2
+    },
+    {
+      "org": "Google",
+      "family": "Gemini",
+      "feed": "gsm",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "date": "2026-12-16",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/gpt-6-1-sol-coderabbit-code-security/",
+      "title": "GPT-6.1 Sol helps CodeRabbit strengthen security across complex codebases",
+      "date": "2026-10-26",
+      "category": "智能体",
+      "priority": 2
+    },
+    {
+      "org": "Google DeepMind",
+      "family": "Gemini",
+      "feed": "deepmind",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "date": "2026-12-16",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/introducing-gpt-6-1-terra/",
+      "title": "Introducing GPT-6.1 Terra",
+      "date": "2026-10-26",
+      "category": "智能体",
+      "priority": 2
+    },
+    {
+      "org": "Google DeepMind",
+      "family": "Gemini",
+      "feed": "deepmind",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live",
+      "date": "2026-12-16",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/coordinated-disclosure-of-critical-vulnerabilities/",
+      "title": "Patch the Planet: global response coordination as agents uncover critical vulner",
+      "date": "2026-10-21",
+      "category": "智能体",
+      "priority": 2
+    },
+    {
+      "org": "Google",
+      "family": "Gemini",
+      "feed": "google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "date": "2026-12-15",
+      "category": "AI 科学",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/scaling-ai-research-for-complex-biological-data/",
+      "title": "Using thousands of AI agents to uncover new leads in biological data",
+      "date": "2026-10-21",
+      "category": "智能体",
+      "priority": 2
+    },
+    {
+      "org": "Google",
+      "family": "Gemini",
+      "feed": "google",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+      "title": "3 things we learned from 60 million AI interactions",
+      "date": "2026-12-15",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/terminal-x/",
+      "title": "Terminal X matches senior investor judgment 88.6% with GPT-6.1",
+      "date": "2026-10-20",
+      "category": "智能体",
+      "priority": 2
+    },
+    {
+      "org": "Google",
+      "family": "Gemini",
+      "feed": "google",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+      "title": "How scientists really use AI, according to new data",
+      "date": "2026-12-15",
+      "category": "AI 科学",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/grupo-boticario/",
+      "title": "How Grupo Boticário uses AI to strengthen human connections",
+      "date": "2026-10-16",
+      "category": "智能体",
+      "priority": 2
+    },
+    {
+      "org": "Google DeepMind",
+      "family": "Gemini",
+      "feed": "deepmind",
+      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "date": "2026-12-15",
+      "category": "AI 科学",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/stack-overflow-chatgpt-plugin/",
+      "title": "Stack Overflow for Agents triples signups with ChatGPT plugin",
+      "date": "2026-10-16",
+      "category": "智能体",
+      "priority": 2
+    },
+    {
+      "org": "Google DeepMind",
+      "family": "Gemini",
+      "feed": "deepmind",
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "date": "2026-12-15",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/amp-beyond-coding/",
+      "title": "Amp puts AI agents to work beyond code with OpenAI models",
+      "date": "2026-10-14",
+      "category": "智能体",
+      "priority": 2
+    },
+    {
+      "org": "Google DeepMind",
+      "family": "Gemini",
+      "feed": "deepmind",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "title": "Easing power grid congestion",
+      "date": "2026-12-11",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/the-eus-next-chapter-in-ai-is-agentic/",
+      "title": "The EU’s next chapter in AI is agentic",
+      "date": "2026-10-14",
+      "category": "智能体",
+      "priority": 2
+    },
+    {
+      "org": "Google",
+      "family": "Gemini",
+      "feed": "google",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+      "title": "Our work with the Farm Bureau to support U.S. farmers",
+      "date": "2026-12-10",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/third-moment-research/",
+      "title": "How Third Moment Research runs 10,000 agents for 36+ hours",
+      "date": "2026-10-14",
+      "category": "智能体",
+      "priority": 2
+    },
+    {
+      "org": "Google",
+      "family": "Gemini",
+      "feed": "gsm",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "title": "Accurate, robust transcription for real-world audio",
+      "date": "2026-12-10",
+      "category": "AI 音频",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/animating-worlds/",
+      "title": "Animating worlds",
+      "date": "2026-12-23",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "Google",
+      "family": "Gemini",
+      "feed": "google",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+      "title": "Playground is expanding to more countries and languages around the world.",
+      "date": "2026-12-10",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates/",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "date": "2026-12-22",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "Google",
+      "family": "Gemini",
+      "feed": "google",
+      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+      "title": "Search Live adds new visual responses for your voice conversations.",
+      "date": "2026-12-10",
+      "category": "AI 音频",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/openai-safety-cases-update/",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "date": "2026-12-22",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "Google DeepMind",
+      "family": "Gemini",
+      "feed": "deepmind",
+      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+      "title": "Accurate, robust transcription for real-world audio",
+      "date": "2026-12-10",
+      "category": "AI 音频",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada/",
+      "title": "Opening an OpenAI Office in Canada",
+      "date": "2026-12-22",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "Google DeepMind",
+      "family": "Gemini",
+      "feed": "deepmind",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "date": "2026-12-10",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "date": "2026-12-21",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "Google",
+      "family": "Gemini",
+      "feed": "google",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "date": "2026-12-09",
+      "category": "AI 编程",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/next-generation-game-development/",
+      "title": "The next generation of game development",
+      "date": "2026-12-21",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "Google",
+      "family": "Gemini",
+      "feed": "gsm",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "date": "2026-12-08",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "date": "2026-12-18",
+      "category": "AI 编程",
+      "priority": 1
+    },
+    {
+      "org": "Google",
+      "family": "Gemini",
+      "feed": "gsm",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/",
+      "title": "Bringing Nano Banana 3 to Google Flow",
+      "date": "2026-12-08",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "date": "2026-12-18",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "Google",
+      "family": "Gemini",
+      "feed": "google",
+      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "date": "2026-12-08",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/faster-inference-with-etched/",
+      "title": "From better models to faster inference with Etched",
+      "date": "2026-12-18",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "Google",
+      "family": "Gemini",
+      "feed": "google",
+      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analyti",
+      "date": "2026-12-08",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui/",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "date": "2026-12-18",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "Google DeepMind",
+      "family": "Gemini",
+      "feed": "deepmind",
+      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "date": "2026-12-08",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/market-beyond-your-means/",
+      "title": "Market beyond your means",
+      "date": "2026-12-18",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "Google",
+      "family": "Gemini",
+      "feed": "gsm",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "date": "2026-12-07",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "date": "2026-12-17",
+      "category": "AI 编程",
+      "priority": 1
+    },
+    {
+      "org": "Google",
+      "family": "Gemini",
+      "feed": "gsm",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+      "title": "The latest AI news we announced in November 2026",
+      "date": "2026-12-03",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/global-post-election-report/",
+      "title": "Global post-election report",
+      "date": "2026-12-17",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "Google",
+      "family": "Gemini",
+      "feed": "gsm",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects/",
+      "title": "See what 14 builders are making with Gemini 4 models",
+      "date": "2026-12-02",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "date": "2026-12-16",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "Google DeepMind",
+      "family": "Gemini",
+      "feed": "deepmind",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "date": "2026-12-01",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "date": "2026-12-16",
+      "category": "AI 编程",
+      "priority": 1
+    },
+    {
+      "org": "Google DeepMind",
+      "family": "Gemini",
+      "feed": "deepmind",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "title": "Accurate scientific data curation and citation verification with Google Antigrav",
+      "date": "2026-12-01",
+      "category": "AI 科学",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "date": "2026-12-15",
+      "category": "AI 编程",
+      "priority": 1
+    },
+    {
+      "org": "Google",
+      "family": "Gemini",
+      "feed": "gsm",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-neon-builders/",
+      "title": "See what 5 builders are making with Gemini 4 Neon",
+      "date": "2026-11-24",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming/",
+      "title": "Dynamic Weird Machine Programming",
+      "date": "2026-12-15",
+      "category": "AI 编程",
+      "priority": 1
+    },
+    {
+      "org": "Google DeepMind",
+      "family": "Gemini",
+      "feed": "deepmind",
+      "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+      "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Goog",
+      "date": "2026-11-24",
+      "category": "AI 科学",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/the-judgement-bubble/",
+      "title": "The judgement bubble",
+      "date": "2026-12-15",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "Google",
+      "family": "Gemini",
+      "feed": "gsm",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-hydrogen-builders/",
+      "title": "See what 6 builders are making with Gemini 4 Hydrogen",
+      "date": "2026-11-23",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "date": "2026-12-14",
+      "category": "AI 编程",
+      "priority": 1
+    },
+    {
+      "org": "Google",
+      "family": "Gemini",
+      "feed": "gsm",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/",
+      "title": "Genie 4 is now available",
+      "date": "2026-11-18",
+      "category": "世界模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
+      "title": "How teams across MIXI build software with Codex",
+      "date": "2026-12-14",
+      "category": "AI 编程",
+      "priority": 1
+    },
+    {
+      "org": "Google DeepMind",
+      "family": "Gemini",
+      "feed": "deepmind",
+      "url": "https://deepmind.google/blog/genie-4-is-now-available/",
+      "title": "Genie 4 is now available",
+      "date": "2026-11-18",
+      "category": "世界模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "date": "2026-12-14",
+      "category": "AI 编程",
+      "priority": 1
+    },
+    {
+      "org": "Google",
+      "family": "Gemini",
+      "feed": "gsm",
+      "url": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/",
+      "title": "Google Search gets a major upgrade with Gemini 4 Hydrogen",
+      "date": "2026-11-12",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/preserving-human-understanding/",
+      "title": "Preserving human understanding in the age of superintelligence",
+      "date": "2026-12-14",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "Google DeepMind",
+      "family": "Gemini",
+      "feed": "deepmind",
+      "url": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
+      "title": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
+      "date": "2026-11-11",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "date": "2026-12-11",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "Google DeepMind",
+      "family": "Gemini",
+      "feed": "deepmind",
+      "url": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/",
+      "title": "Opening the datasets behind our AI weather models",
+      "date": "2026-11-10",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/business/learn/firmware-vulnerability-research-with-codex",
+      "title": "Firmware Vulnerability Research With Codex",
+      "date": "2026-12-10",
+      "category": "AI 编程",
+      "priority": 1
+    },
+    {
+      "org": "Google DeepMind",
+      "family": "Gemini",
+      "feed": "deepmind",
+      "url": "https://deepmind.google/blog/speeding-up-planning-decisions-with-ai/",
+      "title": "Speeding up planning decisions with AI",
+      "date": "2026-10-30",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/honoring-human-rights-defenders/",
+      "title": "Honoring human rights defenders",
+      "date": "2026-12-10",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "Google DeepMind",
+      "family": "Gemini",
+      "feed": "deepmind",
+      "url": "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/",
+      "title": "Genie 4: A new generation of world simulation",
+      "date": "2026-10-27",
+      "category": "世界模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/investing-in-san-francisco-housing/",
+      "title": "Investing in San Francisco",
+      "date": "2026-12-10",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "Google DeepMind",
+      "family": "Gemini",
+      "feed": "deepmind",
+      "url": "https://deepmind.google/blog/beyond-tree-cover-mapping-the-worlds-forest-types/",
+      "title": "Beyond tree cover: mapping the world’s forest types",
+      "date": "2026-10-22",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai/",
+      "title": "Reconstructing molecular structures with AI",
+      "date": "2026-12-10",
+      "category": "AI 科学",
+      "priority": 1
+    },
+    {
+      "org": "Google DeepMind",
+      "family": "Gemini",
+      "feed": "deepmind",
+      "url": "https://deepmind.google/blog/accelerating-antimicrobial-discovery/",
+      "title": "Accelerating the search for antimicrobial peptides with Google Antigravity",
+      "date": "2026-10-15",
+      "category": "AI 科学",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/policies/au-privacy-information",
+      "title": "Additional privacy information for Australian users",
+      "date": "2026-12-10",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "Google DeepMind",
+      "family": "Gemini",
+      "feed": "deepmind",
+      "url": "https://deepmind.google/blog/on-device-ai-scam-detection-mddi/",
+      "title": "Google DeepMind and Singapore Government collaborate to build fine-tuned AI mode",
+      "date": "2026-10-14",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+      "title": "How much water and electricity does AI use?",
+      "date": "2026-12-09",
+      "category": "AI 编程",
+      "priority": 1
+    },
+    {
+      "org": "Google DeepMind",
+      "family": "Gemini",
+      "feed": "deepmind",
+      "url": "https://deepmind.google/blog/developing-gemini-4-argon-responsibly-and-safely/",
+      "title": "Developing Gemini 4 Argon responsibly and safely",
+      "date": "2026-10-13",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt/",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent v",
+      "date": "2026-12-09",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "Google",
+      "family": "Gemini",
+      "feed": "google",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+      "title": "70 of our most helpful tips and prompts of 2026",
+      "date": "2026-12-21",
+      "category": "大语言模型",
+      "priority": 0
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "date": "2026-12-08",
+      "category": "AI 编程",
+      "priority": 1
+    },
+    {
+      "org": "Google",
+      "family": "Gemini",
+      "feed": "google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+      "title": "We’re co-designing an AI research assistant for policymakers.",
+      "date": "2026-12-09",
+      "category": "大语言模型",
+      "priority": 0
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/millennium-expands-openai-access/",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "date": "2026-12-08",
+      "category": "AI 编程",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/vulnerability-response-with-ai/",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "date": "2026-12-08",
+      "category": "AI 编程",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "date": "2026-12-05",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "date": "2026-12-04",
+      "category": "AI 编程",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/expanding-ai-access-california-government/",
+      "title": "Expanding AI access for California’s public servants",
+      "date": "2026-12-04",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "date": "2026-12-03",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/business/customer-stories/pillsbury",
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "date": "2026-12-03",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/how-we-measure-alignment/",
+      "title": "How we measure alignment",
+      "date": "2026-12-03",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/business/customer-stories/godaddy",
+      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+      "date": "2026-12-02",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/business/customer-stories/leave-a-nest",
+      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "date": "2026-12-02",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+      "title": "Bringing dots to more people in ChatGPT",
+      "date": "2026-12-02",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "date": "2026-12-02",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence/",
+      "title": "The demand for frontier intelligence",
+      "date": "2026-12-02",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "date": "2026-11-30",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+      "title": "People must remain in control of the future",
+      "date": "2026-11-30",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+      "title": "Clay helps sales teams win with Codex and ChatGPT",
+      "date": "2026-11-24",
+      "category": "AI 编程",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/business/customer-stories/ifood",
+      "title": "How iFood scales coding agents across 15,000 repositories",
+      "date": "2026-11-24",
+      "category": "AI 编程",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/business/customer-stories/intentful-dots",
+      "title": "How Intentful uses dots to make more time for growth",
+      "date": "2026-11-24",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/searching-for-distant-planets-with-astra/",
+      "title": "Searching for distant planets with Astra",
+      "date": "2026-11-24",
+      "category": "AI 编程",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
+      "title": "Connected intelligence for in-house legal",
+      "date": "2026-11-23",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/introducing-shirudo/",
+      "title": "OpenAI and Cisco introduce Shirudo",
+      "date": "2026-11-23",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/perplexity-and-intelligence/",
+      "title": "Perplexity and Intelligence",
+      "date": "2026-11-22",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/business/customer-stories/hebbia",
+      "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
+      "date": "2026-11-20",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/combatting-adversarial-distillation/",
+      "title": "Combatting adversarial distillation",
+      "date": "2026-11-20",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/introducing-medchembench/",
+      "title": "Can AI help scientists identify promising drug candidates?",
+      "date": "2026-11-20",
+      "category": "AI 科学",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/business/learn/codex-security-plugin-demo",
+      "title": "Explore the Codex Security Plugin",
+      "date": "2026-11-19",
+      "category": "AI 编程",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
+      "title": "Get started with Daybreak Blue",
+      "date": "2026-11-19",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/business/learn/deploying-daybreak-red",
+      "title": "Deploying Daybreak Red",
+      "date": "2026-11-19",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/business/learn/pr-scans-demo",
+      "title": "See PR scans in action",
+      "date": "2026-11-19",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast/",
+      "title": "How OpenAI’s Performance Factory keeps ChatGPT fast",
+      "date": "2026-11-19",
+      "category": "AI 编程",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/business/customer-stories/sumitomo-life",
+      "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
+      "date": "2026-11-18",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/advancing-chip-design-with-our-models/",
+      "title": "Advancing chip design with OpenAI models",
+      "date": "2026-11-18",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/inside-the-codex-sandbox/",
+      "title": "Inside the Codex sandbox",
+      "date": "2026-11-18",
+      "category": "AI 编程",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership/",
+      "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
+      "date": "2026-11-18",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/managing-frontier-ai-risk/",
+      "title": "Managing frontier AI risk: From training to deployment",
+      "date": "2026-11-18",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/research-acceleration-jagged-frontier/",
+      "title": "Research acceleration: The jagged frontier",
+      "date": "2026-11-18",
+      "category": "AI 编程",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/the-silent-consensus/",
+      "title": "The silent consensus",
+      "date": "2026-11-18",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/astra-law-6-2/",
+      "title": "Astra for Law leads in legal intelligence",
+      "date": "2026-11-17",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai/",
+      "title": "Strengthening NATO and allied cyber defenses with AI",
+      "date": "2026-11-17",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/business/customer-stories/revolut",
+      "title": "How Revolut raises ambition without lowering the bar",
+      "date": "2026-11-16",
+      "category": "AI 编程",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/expanding-chatgpt-for-academic-researchers/",
+      "title": "Broadening access to AI for scientists",
+      "date": "2026-11-16",
+      "category": "AI 科学",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/our-first-phase-of-embedded-assessments/",
+      "title": "Our first phase of embedded assessments",
+      "date": "2026-11-16",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/science-at-the-frontier/",
+      "title": "Science at the Frontier: How scientists use ChatGPT",
+      "date": "2026-11-16",
+      "category": "AI 科学",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/strengthening-online-child-safety/",
+      "title": "Strengthening the fight against online child sexual abuse with new tools and sup",
+      "date": "2026-11-16",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/our-new-blog-for-science/",
+      "title": "Our new blog for science",
+      "date": "2026-11-15",
+      "category": "AI 科学",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/step-toward-defining-the-standard-model/",
+      "title": "A step toward defining the Standard Model on a lattice",
+      "date": "2026-11-15",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/ads/blog/chatgpt-ads-increases-its-market-presence",
+      "title": "ChatGPT Ads increases its market presence in 44 countries",
+      "date": "2026-11-12",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/business/customer-stories/amplitude",
+      "title": "How Amplitude ships product improvements in 1–2 days with OpenAI",
+      "date": "2026-11-12",
+      "category": "AI 编程",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/business/customer-stories/gondola",
+      "title": "Gondola doubles revenue as its team builds more with Codex",
+      "date": "2026-11-12",
+      "category": "AI 编程",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/children-first-declaration/",
+      "title": "Supporting research on AI and children’s safety",
+      "date": "2026-11-12",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/gilbert-tobin-sam-nickless/",
+      "title": "Gilbert + Tobin rethinks the business of law with AI",
+      "date": "2026-11-12",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/chatgpt-plus-for-veterans/",
+      "title": "ChatGPT Plus for veterans and servicemembers",
+      "date": "2026-11-11",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/jiostar-vijay-seshadri/",
+      "title": "JioStar’s chief architect on AI discovery at 500M-user scale",
+      "date": "2026-11-11",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/ai-effect-on-freelance-work/",
+      "title": "Work at the Frontier: AI’s effect on freelance work",
+      "date": "2026-11-10",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/closing-ai-guidance-gap-education/",
+      "title": "Closing the AI guidance gap in education",
+      "date": "2026-11-10",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/helping-caregivers-use-ai-in-everyday-life/",
+      "title": "Helping caregivers use AI in everyday life",
+      "date": "2026-11-10",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/singapore-airlines-travel-work/",
+      "title": "Singapore Airlines elevates travel & work with OpenAI technology",
+      "date": "2026-11-10",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/ads/customers/vistaprint",
+      "title": "How VistaPrint helps small businesses get the word out",
+      "date": "2026-11-09",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/chatgpt-enterprise-aws-marketplace/",
+      "title": "ChatGPT Enterprise now available in AWS Marketplace",
+      "date": "2026-11-09",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/control-room/",
+      "title": "Control Room: A central system to track and stop model workloads across our rese",
+      "date": "2026-11-09",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/kuken/",
+      "title": "Kuken Industries searches 70 years of drawings in minutes",
+      "date": "2026-11-09",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/",
+      "title": "Measuring how AI agents handle everyday wet-lab science",
+      "date": "2026-11-06",
+      "category": "AI 科学",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/partnering-with-hacktron/",
+      "title": "Partnering with Hacktron to find vulnerabilities in OpenAI’s systems",
+      "date": "2026-11-06",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/ads/customers/flipsnack",
+      "title": "Flipsnack grows product signups with conversion optimization",
+      "date": "2026-11-05",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/australian-universities-ai-native-graduates/",
+      "title": "Australian universities are creating AI-native graduates",
+      "date": "2026-11-05",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/cultfit-builds-with-codex/",
+      "title": "Cult.fit builds operational muscle with Codex",
+      "date": "2026-11-05",
+      "category": "AI 编程",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/franklin-templeton/",
+      "title": "Franklin Templeton uses OpenAI to support investment research",
+      "date": "2026-11-05",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/merge-builds-with-openai/",
+      "title": "Merge builds product and business tools with OpenAI technology",
+      "date": "2026-11-05",
+      "category": "AI 编程",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/setting-new-standard-responsible-ai-infrastructure/",
+      "title": "Setting a new standard for responsible AI infrastructure",
+      "date": "2026-11-05",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/a-thousand-fewer-paths-to-root/",
+      "title": "A thousand fewer paths to root",
+      "date": "2026-11-04",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/daybreak-red-aws-govcloud/",
+      "title": "Daybreak Red is now available in AWS GovCloud (US-East)",
+      "date": "2026-11-04",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/devrev-enterprise-self-service/",
+      "title": "DevRev delivers autonomous self-service with GPT-6.1 Sol",
+      "date": "2026-11-04",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/openai-to-acquire-pierre/",
+      "title": "OpenAI to acquire Pierre Computer Company, Inc.",
+      "date": "2026-11-04",
+      "category": "AI 编程",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/accelerating-engineering-for-the-physical-world/",
+      "title": "Accelerating engineering for the physical world",
+      "date": "2026-11-03",
+      "category": "AI 科学",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/cisco-cyber/",
+      "title": "How Cisco defends at machine speed with OpenAI",
+      "date": "2026-11-03",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/heimstaden/",
+      "title": "Heimstaden is changing residential real estate management with AI",
+      "date": "2026-11-03",
+      "category": "AI 编程",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/jill-hazelbaker-chief-corporate-affairs-officer/",
+      "title": "OpenAI appoints Jill Hazelbaker as Chief Corporate Affairs Officer",
+      "date": "2026-11-03",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/dan-driscoll-joins-openai/",
+      "title": "OpenAI appoints Dan Driscoll as Senior Counselor for National Security Moderniza",
+      "date": "2026-11-02",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/lifeval/",
+      "title": "LifeVal",
+      "date": "2026-11-02",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/preparing-our-next-security-sprint-to-harden-openai/",
+      "title": "Preparing our next security sprint to harden OpenAI",
+      "date": "2026-11-02",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/qodo-codex-plugin/",
+      "title": "Qodo builds context into AI code review with Codex",
+      "date": "2026-11-02",
+      "category": "AI 编程",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/rewarding-defenders-with-bigger-bug-bounties/",
+      "title": "Rewarding defenders with bigger bug bounties",
+      "date": "2026-11-02",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/scaling-git-at-openai/",
+      "title": "Scaling Git at OpenAI",
+      "date": "2026-11-02",
+      "category": "AI 编程",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/community-safety-report-and-new-protections-for-teens/",
+      "title": "Community safety report and new protections for teens",
+      "date": "2026-10-30",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/fair-use-benefits-everyone/",
+      "title": "Fair use benefits everyone",
+      "date": "2026-10-30",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/helping-websites-express-ai-training-preferences/",
+      "title": "Making it easier for websites to express AI training preferences",
+      "date": "2026-10-30",
+      "category": "具身智能",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/credit-saison/",
+      "title": "Credit Saison achieves 954% ROI in a ChatGPT Enterprise pilot",
+      "date": "2026-10-29",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/ropes-gray-ai-diligence/",
+      "title": "How Ropes & Gray is developing AI for transactional diligence",
+      "date": "2026-10-29",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/updated-model-spec/",
+      "title": "An updated Model Spec for more capable and beneficial AI",
+      "date": "2026-10-29",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/ads/customers/evernote",
+      "title": "Evernote turns AI-driven discovery into paid subscriptions",
+      "date": "2026-10-28",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/the-future-of-the-firm/",
+      "title": "The future of the firm",
+      "date": "2026-10-28",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/check-point-daybreak/",
+      "title": "How Check Point accelerates vulnerability research with Daybreak",
+      "date": "2026-10-27",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/retell-ai/",
+      "title": "Retell uses OpenAI models to help power 100M monthly calls",
+      "date": "2026-10-27",
+      "category": "AI 音频",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/building-scientific-understanding-with-academic-communities/",
+      "title": "Working with academic communities to build scientific understanding",
+      "date": "2026-10-26",
+      "category": "AI 科学",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/chatgpt-expanding-world-of-work/",
+      "title": "ChatGPT’s expanding world of work",
+      "date": "2026-10-26",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/fanatics-streamline-fan-experience/",
+      "title": "How Fanatics and OpenAI streamline the fan experience",
+      "date": "2026-10-26",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/greptile-code-review-codex-astra/",
+      "title": "Greptile takes bug detection beyond code review with GPT-6 Astra",
+      "date": "2026-10-26",
+      "category": "AI 编程",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/openai-cut-incident-investigation/",
+      "title": "How Ultrafast cut incident investigation from hours to minutes at OpenAI",
+      "date": "2026-10-26",
+      "category": "AI 编程",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/anima/",
+      "title": "Anima helps clinics cut call waits by 75% with GPT-6 and GPT-Live",
+      "date": "2026-10-23",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/openai-nask-ai-safety-security-partnership/",
+      "title": "OpenAI and Poland’s NASK partner to advance AI safety and security",
+      "date": "2026-10-23",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/scaling-storage-one-billion-users-part-two/",
+      "title": "Rapidly scaling online storage to serve over 1 billion ChatGPT users (Part II)",
+      "date": "2026-10-23",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/securing-our-frontier-model-training-environment/",
+      "title": "Securing our frontier model training environment",
+      "date": "2026-10-23",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/decisions-api/",
+      "title": "Build more responsive apps with the Decisions API",
+      "date": "2026-10-22",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/forward-deployed-engineering-means/",
+      "title": "What FDE means at OpenAI",
+      "date": "2026-10-22",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/uber-chatgpt-work-rollout/",
+      "title": "Uber brings ChatGPT Work to all employees with OpenAI",
+      "date": "2026-10-22",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/att-legal/",
+      "title": "How AT&T is rethinking in-house legal work with OpenAI",
+      "date": "2026-10-21",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/broad-access-through-consistent-standards/",
+      "title": "Broad access through consistent standards",
+      "date": "2026-10-21",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/building-chatgpt-ad-stack/",
+      "title": "How we built ChatGPT’s novel ad stack for user trust and relevance",
+      "date": "2026-10-21",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/chatgpt-ads-expands-26-new-countries/",
+      "title": "ChatGPT Ads expands to 26 new countries as over 100,000 advertisers have used th",
+      "date": "2026-10-21",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/cloudflare-cyber/",
+      "title": "Cloudflare links vulnerability discovery to defense with OpenAI",
+      "date": "2026-10-21",
+      "category": "AI 编程",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/empowering-cyber-defenders/",
+      "title": "Democratic governance of frontier AI, part II: Empowering cyber defenders",
+      "date": "2026-10-21",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/openai-models-google-cloud/",
+      "title": "OpenAI models are coming to Google Cloud",
+      "date": "2026-10-21",
+      "category": "AI 编程",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/openai-to-acquire-orchestra-bio/",
+      "title": "OpenAI acquires Orchestra Bio",
+      "date": "2026-10-20",
+      "category": "AI 科学",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/ted-taylor-restaurant/",
+      "title": "Franchisee reconciles cash in 94% less time with ChatGPT Work",
+      "date": "2026-10-20",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/low-resource-programming-languages/",
+      "title": "Advancing coding in low‑resource programming languages",
+      "date": "2026-10-19",
+      "category": "AI 编程",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/benefit-street-partners/",
+      "title": "Benefit Street Partners answers questions faster with Codex",
+      "date": "2026-10-16",
+      "category": "AI 编程",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/itau-generative-ai/",
+      "title": "How Itaú is building generative AI for its entire customer base",
+      "date": "2026-10-16",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/localiza-generative-ai/",
+      "title": "How Localiza reorganized work around generative AI",
+      "date": "2026-10-16",
+      "category": "AI 编程",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/introducing-the-rosalind-academic-plan/",
+      "title": "Bringing GPT-Rosalind to academic research labs",
+      "date": "2026-10-15",
+      "category": "AI 科学",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/sullivan-cromwell/",
+      "title": "Sullivan & Cromwell brings legal expertise into agreement review",
+      "date": "2026-10-15",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/teaching-students-to-think-and-learn-through-questions/",
+      "title": "Teaching students to think and learn through questions",
+      "date": "2026-10-15",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/block-ai-powered-security/",
+      "title": "How Block is building AI-powered security with OpenAI technology",
+      "date": "2026-10-14",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/sentinelone/",
+      "title": "SentinelOne cuts malware analysis from weeks to hours",
+      "date": "2026-10-14",
+      "category": "大语言模型",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/higgsfield-longer-videos-voice/",
+      "title": "Higgsfield takes AI video from 1 minute to over 10",
+      "date": "2026-10-13",
+      "category": "AI 音频",
+      "priority": 1
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/norad-tracks-santa-2026/",
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "date": "2026-12-14",
+      "category": "大语言模型",
+      "priority": 0
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership/",
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGP",
+      "date": "2026-12-02",
+      "category": "大语言模型",
+      "priority": 0
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026/",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "date": "2026-12-01",
+      "category": "大语言模型",
+      "priority": 0
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/business/customer-stories/holiday-extras-dots",
+      "title": "At Holiday Extras, dots get to work before anyone asks",
+      "date": "2026-11-16",
+      "category": "大语言模型",
+      "priority": 0
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/lvmh-media-division-partnership/",
+      "title": "LVMH’s Media Division announces strategic partnership with OpenAI",
+      "date": "2026-11-16",
+      "category": "大语言模型",
+      "priority": 0
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/the-kings-trust-and-openai/",
+      "title": "The King’s Trust and OpenAI launch £1m partnership",
+      "date": "2026-11-16",
+      "category": "大语言模型",
+      "priority": 0
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/business/customer-stories/holidays-extras-codex",
+      "title": "Holiday Extras is rethinking what it can build with Codex",
+      "date": "2026-11-12",
+      "category": "AI 编程",
+      "priority": 0
+    },
+    {
+      "org": "OpenAI",
+      "family": "GPT",
+      "feed": "openai",
+      "url": "https://openai.com/index/openai-servicenow-partnership-expansion/",
+      "title": "OpenAI and ServiceNow expand partnership across enterprise workflows",
+      "date": "2026-10-28",
+      "category": "AI 编程",
+      "priority": 0
+    }
+  ]
+}
