@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="从原始出处了解 AI 突破、适用条件和局限，比较各领域的技术进展，浏览社区演示。">
+<meta name="description" content="从 2023 到 2026，看生成视频里的液体怎样流动。并排播放各家模型的同题样片，核对发布时间和独立评测。">
 <title>各领域AI进展</title>
 <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MiAzNiIgZmlsbD0iI2MxZmE1MiI+PHBhdGggZD0iTTAgMzIgMTUgNGg3TDcgMzJ6TTExIDMyIDI2IDRsMTUgMTQtMjYgMTRoLTR6IiAvPjwvc3ZnPgo=">
 <style>:root {
@@ -1737,6 +1737,105 @@ dialog .toast{position:absolute;bottom:auto;top:16px;max-width:calc(100% - 110px
 .inbox .manage-list{overflow:auto;min-height:0}
 .inbox .manage-row button{font-size:.85rem;color:var(--green)}
 .inbox .manage-row button:last-child{color:#b4b7c1}
+
+.v-study{padding-top:4px}
+.v-study *{min-width:0}
+.v-study small,.v-hint,.v-meta,.v-row a,.v-method,.v-notes a,.v-aa a{color:#acafb9;font-size:.86rem}
+.v-study p{line-height:1.8;text-wrap:pretty}
+.v-study a:hover,.v-study button:not(.primary):hover,.v-study summary:hover{color:var(--green)}
+.v-study button,.v-study a{white-space:normal}
+.video-hero{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:4%;background:radial-gradient(ellipse at 89% 88%,#353324,transparent 58%),linear-gradient(115deg,#191c20,#111315)}
+.video-hero h1{font-size:clamp(2rem,3.4vw,3.5rem)}
+.footage{position:relative;aspect-ratio:16/9;border-radius:16px;background:#17181a;overflow:hidden;display:grid;place-items:center}
+.footage video{width:100%;height:100%;position:absolute;inset:0;object-fit:contain;background:#090a0b}
+.footage>span{position:absolute;top:12px;left:12px;padding:4px 9px;background:#14141499;font-size:12px;border-radius:7px;pointer-events:none}
+.footage>div{display:grid;justify-items:center;gap:9px;font-size:.85rem}
+.v-meta,.v-years b,.v-intro,.v-pairs strong,.v-controls,.v-chips,.v-row button{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.v-meta{margin-top:12px;flex-wrap:wrap;font-size:.8rem}
+.v-meta span,.v-method a,.v-aa a{color:#e7e8e9}
+.v-years,.v-pairs,.v-split,.v-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.v-years button,.v-notes>div,.v-aa,.v-method{display:block;text-align:left;background:#17181c;border:1px solid #2a2c31;border-radius:16px;padding:20px}
+.v-years b{font:600 1.5rem/1.3 system-ui;letter-spacing:-.04em}
+.v-years b svg{opacity:.6}
+.v-years span{font-size:.84rem;color:#acafb9}
+.v-years strong,.v-years small,.v-row strong,.v-row small{display:block}
+.v-years strong{font-size:1.04rem;margin:20px 0 4px}
+.v-years button[aria-pressed=true]{border-color:#789d3e;background:linear-gradient(120deg,#272f1d,#1c2117)}
+.v-years button[aria-pressed=true] b,.v-prompt b,.v-pairs svg,.v-row button,.v-intro button,.v-aa a{color:var(--green)}
+.v-hint{margin-top:16px}
+.v-pairs{grid-template-columns:repeat(3,1fr);gap:22px}
+.v-pairs button{text-align:left;display:block}
+.v-pairs button>div{display:flex;overflow:hidden;aspect-ratio:2.35;background:#17181c;border-radius:14px;gap:2px}
+.v-pairs img{width:50%;object-fit:cover}
+.v-pairs strong{margin:12px 0 5px}
+.v-method{margin:35px 0 0;background:none}
+.v-method summary{cursor:pointer;color:#d4d6da}
+.v-method p{margin:10px 0}
+.v-intro{flex-wrap:wrap}
+.v-intro h1{font-size:clamp(1.5rem,2.35vw,2.1rem)}
+.v-intro button{font-size:.9rem}
+.share-v{width:100%;padding:12px}
+.v-chips,.v-controls{flex-wrap:wrap;justify-content:flex-start;margin:22px 0}
+.v-chips button,.v-controls button:not(.primary){background:#1c1e22;color:#ced0d7;border-radius:24px;padding:10px 16px;font-size:.9rem}
+.v-chips button[aria-pressed=true],.v-controls button[aria-pressed=true]{color:var(--green);background:#272e1e}
+.v-prompt{margin:12px 0 19px;color:#d6d8df}
+.v-split{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.v-split select{width:100%;border:1px solid #373a3e;background:#191b1f;border-radius:10px;padding:12px;margin-bottom:12px;cursor:pointer}
+.v-controls{justify-content:center}
+.v-notes p,.v-row p,.v-aa p{font-size:.92rem;color:#c4c7cf}
+.v-notes p,.v-aa p{margin:6px 0}
+.v-aa{border-left:3px solid var(--green)}
+.v-brand .focus-heading{margin:28px 0 6px}
+.v-row{grid-template-columns:1.15fr 1fr 2.65fr 104px;align-items:center;padding:18px 0;border-bottom:1px solid #25272d}
+.v-row b{font-size:.93rem;font-weight:550}
+.v-row small,.v-row a{margin-top:4px;font-size:.8rem}
+.v-row button,.v-row>small{font-size:.88rem;justify-self:end}
+@media(max-width:900px){
+ .v-years{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .v-pairs{gap:15px}
+ .v-row{grid-template-columns:1fr 1fr 110px}
+ .v-row p{grid-column:1/-1;grid-row:2}
+ .video-hero{gap:22px;padding:22px}
+ .video-hero .hero-actions{margin-top:16px}
+}
+@media(max-width:760px){
+ .video-hero,.v-pairs{grid-template-columns:1fr}
+ .video-hero h1{font-size:1.9rem}
+ .video-hero{padding:18px;gap:18px}
+ .v-years,.v-split{gap:10px}
+ .v-meta,.v-hint,.v-study small{font-size:.77rem}
+ .v-years button,.v-aa,.v-method{padding:14px}
+ .v-years strong{font-size:.9rem;margin-top:12px}
+ .v-years b{font-size:1.23rem}
+ .v-split select{font-size:.83rem;padding:9px 4px}
+ .v-split .footage{aspect-ratio:1.23;border-radius:9px}
+ .v-split .v-meta{display:block;font-size:.72rem}
+ .v-split .v-meta span{display:block;margin-bottom:5px}
+ .v-chips,.v-controls{gap:6px;margin:16px 0}
+ .v-chips button,.v-controls button:not(.primary){font-size:.79rem;padding:8px 11px}
+ .v-controls .primary{font-size:.79rem;padding:0 12px;height:36px}
+ .v-prompt{font-size:.88rem}
+ .v-notes{grid-template-columns:1fr}
+ .v-notes>div{padding:14px}
+ .v-row{grid-template-columns:1.2fr 1fr auto;gap:10px;font-size:.85rem}
+ .v-row b,.v-row button{font-size:.79rem}
+ .v-row a,.v-row small{font-size:.73rem}
+ .v-pairs button{display:grid;grid-template-columns:37% 1fr;gap:5px 12px}
+ .v-pairs button>div{grid-row:span 2;aspect-ratio:1.65}
+ .v-pairs strong{margin:0;font-size:.9rem}
+ .v-pairs svg{display:none}
+}
+@media(max-width:390px){.v-row{grid-template-columns:1fr 1fr}.v-row p{grid-row:3}.v-row button,.v-row>small{justify-self:start}.v-years button{padding:11px}}
+
+
+.v-order{display:flex;gap:18px;margin:15px 0}
+.v-order button{font-size:.92rem;color:#aaadb3;padding-bottom:4px}
+.v-order button[aria-pressed=true]{color:var(--green);border-bottom:2px solid}
+.v-lesson{color:#d2d4db;font-size:.95rem;max-width:76em;margin-top:12px}
+.pour-watch{border-radius:12px;background:#23252b;padding:14px;font-size:.85rem}
+.pour-watch b,.pour-watch a{color:var(--green)}
+.inbox.management{overflow-y:auto}
+.inbox.management .manage-list{min-height:150px}
 </style>
 
 
@@ -1766,7 +1865,7 @@ function showEntrance(){
 }
 if(window.firebaseConfig){
  const script=document.createElement('script')
- script.src='./community.js?v=42218fe0b7'
+ script.src='./community.js?v=f8a8faccdb'
  script.onerror=()=>{showEntrance();label.textContent='登录服务未能加载，请检查网络后重试。';retryButton.hidden=false}
  document.head.appendChild(script)
 }else{
