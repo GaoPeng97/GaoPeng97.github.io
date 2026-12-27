@@ -1622,6 +1622,121 @@ dialog .toast{position:absolute;bottom:auto;top:16px;max-width:calc(100% - 110px
 .related-tests{display:flex;align-items:center;gap:10px;color:var(--muted);font-size:.84rem;margin:-6px 0 18px}
 .related-tests button{background:#22291d;color:var(--green);border-radius:22px;padding:6px 13px}
 .related-tests button:hover{background:#344421}
+
+/* Focused public front page */
+.focus-home{max-width:1260px;margin:auto;padding-bottom:36px}
+.focus-hero,.workbench{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:clamp(24px,5vw,80px)}
+.focus-hero{padding:clamp(22px,3.1vw,48px);background:radial-gradient(ellipse at 95% 110%,#263422 0%,transparent 60%),linear-gradient(115deg,#191c20,#111315);border:1px solid #313339;border-radius:24px}
+.focus-label,.focus-more,.hero-actions,.focus-heading,.stopwatch>div,.stopwatch span,.bird-byline,.bird-views,.bird-check,.family-strip,.family-context,.focus-families b{display:flex;align-items:center;gap:10px}
+.focus-label{font-weight:550;color:var(--green);font-size:.86rem}
+.focus-label span{border-radius:50%;width:7px;height:7px;background:currentColor;box-shadow:0 0 0 4px #bafa5213}
+.focus-hero h1{font-size:clamp(2rem,3.1vw,3.15rem);line-height:1.24;margin:15px 0;letter-spacing:-.035em}
+.focus-hero p{line-height:1.78;color:#c6c8cf;max-width:31em;font-size:.96rem}
+.hero-actions{margin-top:24px;gap:22px;flex-wrap:wrap}
+.hero-actions button+button,.focus-heading button,.focus-more,.bird-byline,.family-context,.family-strip button,.bird-views button,.bird-check button{font-size:.86rem;color:#b9bdc6}
+.hero-actions button+button:hover,.focus-heading button:hover,.focus-more:hover,.family-context button:hover,.family-context a:hover,.bird-byline a:hover{color:var(--green)}
+.stopwatch{background:#101214e6;border:1px solid #363b3c;border-radius:18px;padding:clamp(17px,2.3vw,32px);font-size:.94rem;min-width:0}
+.stopwatch>div{justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.stopwatch>div:first-child{color:#b9bdc6;font-size:.88rem;padding-bottom:15px;border-bottom:1px solid #2c3033}
+.stopwatch small{color:#a6acb1;font-size:.78rem;line-height:1.7}
+.stopwatch b{font-weight:500;font-size:.9rem}
+.stopwatch em{font:650 2rem/1.05 system-ui;letter-spacing:-.05em}
+.track-time{width:100%;height:13px;border-radius:10px;background:repeating-linear-gradient(115deg,#2a2f31 0 2px,#202324 2px 5px);overflow:hidden}
+.track-time i{display:block;height:100%;border-radius:10px;background:#a8bbde}
+.stopwatch>div:nth-child(3){color:var(--green)}
+.stopwatch>div:nth-child(3) i{background:var(--green)}
+.focus-heading,.bird-byline,.focus-families b{justify-content:space-between}
+.focus-heading{margin:38px 0 17px;flex-wrap:wrap}
+.focus-heading h2{font-size:clamp(1.15rem,1.6vw,1.44rem)}
+.focus-fields,.classic-links,.focus-families{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,1.65vw,26px)}
+.focus-fields .thumb{border-radius:14px}
+.focus-fields .kicker{display:flex;justify-content:flex-start;gap:10px}
+.focus-fields .card h3{font-size:1.1rem;white-space:normal;margin:0;line-height:1.6}
+.focus-more{margin-top:10px;gap:6px}
+.classic-links{grid-template-columns:1fr 1fr}
+.classic-links button,.focus-families button{justify-content:flex-start;text-align:left;border:1px solid #303137;border-radius:14px;background:#17181c;padding:18px;gap:16px;white-space:normal}
+.classic-links button:hover,.focus-families button:hover{border-color:#76816a;background:#1e2121}
+.classic-links small,.focus-families small{display:block;color:#a9abb6;font-size:.81rem;margin-top:4px}
+.classic-links button>svg{margin-left:auto;flex-shrink:0;color:var(--green)}
+.bird-mini{display:flex;min-width:78px}
+.bird-mini img,.pasta-icon{aspect-ratio:1;width:50px;border-radius:50%;background:#f7f6f1;object-fit:contain;border:2px solid #1b1c20}
+.bird-mini img+img{margin-left:-15px}
+.pasta-icon{display:grid;place-items:center;color:#ffcb93;background:#43342b;flex-shrink:0}
+.focus-families{grid-template-columns:repeat(6,minmax(0,1fr));gap:10px}
+.focus-families button{display:block;padding:13px 15px;overflow:hidden}
+.focus-families small{white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
+.focus-families b svg{color:#999fa8}
+.family-strip,.family-context,.bird-views,.bird-check,.related-tests{flex-wrap:wrap}
+.family-strip{margin-bottom:24px}
+.family-strip button,.bird-views button{background:#1c1d22;border-radius:22px;padding:9px 17px}
+.family-strip [aria-pressed=true]{background:var(--green);color:#141711;font-weight:650}
+.family-context{margin:-6px 0 25px;gap:10px 24px}
+.family-context button,.family-context a,.bird-byline a,.evidence-links a,.bird-check button{color:var(--green)}
+.bird-views{margin:14px 0}
+.bird-side{min-width:0}
+.bird-side select{display:block;width:100%;border:1px solid #43454e;border-radius:11px;background:#202126;padding:10px 12px;margin-bottom:12px;font-size:1rem;cursor:pointer}
+.bird-image{height:clamp(200px,34vw,408px);display:grid;place-items:center;border-radius:13px;background:#f8f8f6;color:#18181b;overflow:hidden}
+.bird-image img{width:100%;height:100%;min-height:0;object-fit:contain}
+.bird-byline{margin-top:10px;flex-wrap:wrap;gap:6px}
+.bird-check{padding:16px;border-radius:11px;background:#202324;margin-top:16px;color:#dce0e4;font-size:.91rem}
+.bird-check button{margin-left:auto}
+.workbench{gap:18px;align-items:start}
+.work-list{display:grid;gap:10px}
+.work-list button{display:block;background:#202227;padding:14px;border-radius:12px;text-align:left;white-space:normal;font-size:.86rem}
+.work-list span{color:var(--green)}
+.work-list p{margin:6px 0;line-height:1.6}
+.work-list small{display:flex;align-items:center;color:#c5c8cc;gap:5px}
+.evidence-links{display:grid;justify-items:start;gap:14px;margin-top:20px}
+.evidence-links a{white-space:normal;font-size:.92rem}
+@media(max-width:960px){
+ .focus-families{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .classic-links button{gap:9px;padding:12px}
+ .focus-fields .kicker{flex-wrap:wrap;gap:3px 8px}
+}
+@media(max-width:760px){
+ .focus-hero,.workbench,.classic-links,.focus-fields{grid-template-columns:1fr}
+ .focus-hero{padding:20px 16px;gap:18px;border-radius:17px}
+ .focus-hero h1{font-size:1.85rem;margin:11px 0}
+ .focus-hero p,.stopwatch,.hero-actions button{font-size:.87rem}
+ .hero-actions{gap:15px;margin-top:15px}
+ .hero-actions .primary{padding:0 15px}
+ .stopwatch{padding:14px}
+ .stopwatch>div{margin-bottom:12px}
+ .stopwatch>div:first-child{padding-bottom:10px}
+ .stopwatch em{font-size:1.47rem}
+ .stopwatch small{font-size:.72rem}
+ .track-time{height:10px}
+ .focus-heading{margin:27px 0 14px;gap:5px}
+ .focus-heading button{font-size:.78rem}
+ .focus-fields article{display:grid;grid-template-columns:1fr;position:relative;padding-bottom:12px;border-bottom:1px solid #282a2e}
+ .focus-fields .card{display:grid;grid-template-columns:36% minmax(0,1fr);grid-template-rows:auto 1fr;gap:6px 12px}
+ .focus-fields .thumb{grid-row:1/3;align-self:start;border-radius:10px;aspect-ratio:1.48}
+ .focus-fields .length{display:none}
+ .focus-fields .kicker{margin:0;font-size:.74rem}
+ .focus-fields .card h3{font-size:.95rem}
+ .focus-more{margin:7px 0 0 calc(36% + 12px);font-size:.78rem}
+ .focus-families{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .bird-side select{font-size:.82rem;padding:9px 4px}
+ .bird-byline{font-size:.74rem}
+ .bird-image{height:42vw}
+ .family-strip{gap:7px}
+ .family-strip button,.bird-views button{font-size:.82rem;padding:8px 12px}
+}
+
+
+.management .manage-actions{flex-wrap:wrap}
+.inbox.management{display:flex;flex-direction:column;gap:12px;max-height:84dvh}
+.inbox.management .back-list{align-self:flex-start}
+.inbox.management h2,.inbox .family-strip{margin:0}
+.inbox .family-strip{gap:6px}
+.inbox .family-strip button{font-size:.8rem;padding:6px 11px}
+.inbox p,.inbox>button{color:#c0c3ca;font-size:.83rem}
+.inbox .manage-row{display:flex;align-items:center;gap:12px}
+.inbox .manage-info{flex:1}
+.inbox .manage-info a{white-space:normal;text-align:left;line-height:1.45}
+.inbox .manage-list{overflow:auto;min-height:0}
+.inbox .manage-row button{font-size:.85rem;color:var(--green)}
+.inbox .manage-row button:last-child{color:#b4b7c1}
 </style>
 
 
@@ -1651,7 +1766,7 @@ function showEntrance(){
 }
 if(window.firebaseConfig){
  const script=document.createElement('script')
- script.src='./community.js?v=0d64b2c6c0'
+ script.src='./community.js?v=42218fe0b7'
  script.onerror=()=>{showEntrance();label.textContent='登录服务未能加载，请检查网络后重试。';retryButton.hidden=false}
  document.head.appendChild(script)
 }else{
