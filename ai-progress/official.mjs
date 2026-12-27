@@ -93,25 +93,31 @@ export function rotate(list){
  return out
 }
 // Keep the public benchmark separate from official news and from reviewed scores.
-const testUrl='https://genativity.com/test/liquid-coffee-pour'
-export function readPour(html){
+const prompts={
+ pour:['liquid-coffee-pour','Coffee being poured into a clear glass cup in slow motion, steam rising, backlit'],
+ turn:['face-turn-smile','Medium shot of a woman turning her head from profile to camera and breaking into a genuine smile, soft daylight'],
+ street:['multishot-street-follow','Two shots of the same man in a yellow jacket: first from behind as he walks down an alley, then front-on as he turns the corner']
+}
+export function readPour(html,scene='pour'){
+ const [slug,expected]=prompts[scene]
  const dom=new JSDOM(html)
  try{
   const rows=new Map()
   for(const el of dom.window.document.querySelectorAll('[data-clip]')){
    const r=JSON.parse(el.getAttribute('data-clip'))
-   if(!/^[a-z0-9-]+$/.test(r.key)||typeof r.title!=='string'||!r.src?.startsWith('https://clips.genativity.com/runs/')||!r.src.endsWith('/'+r.key+'__liquid-coffee-pour.mp4'))continue
-   if(text(r.prompt)!=='Coffee being poured into a clear glass cup in slow motion, steam rising, backlit')throw Error('prompt changed')
+   if(!/^[a-z0-9-]+$/.test(r.key)||typeof r.title!=='string'||!r.src?.startsWith('https://clips.genativity.com/runs/')||!r.src.endsWith('/'+r.key+'__'+slug+'.mp4'))continue
+   if(text(r.prompt)!==expected)throw Error('prompt changed')
    rows.set(r.key,{name:r.title.slice(0,80),src:r.src})
   }
   if(!rows.size)throw Error('no public samples')
   return [...rows.values()]
  }finally{dom.window.close()}
 }
-async function pourIndex(old){
+async function sceneIndex(old,scene){
+ const testUrl='https://genativity.com/test/'+prompts[scene][0]
  try{
   const html=(await exec('curl',['-fsSL','--compressed','--max-time','24','--retry','1','--proto','=https',testUrl],{maxBuffer:2*1024*1024})).stdout
-  return {good:true,last:new Date().toISOString().slice(0,10),rows:readPour(html)}
+  return {good:true,last:new Date().toISOString().slice(0,10),rows:readPour(html,scene)}
  }catch{return {good:false,last:old?.last||'',rows:old?.rows||[]}}
 }
 
@@ -136,8 +142,10 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
  const output=process.argv[2]||'official.json'
  const previous=existsSync(output)?JSON.parse(readFileSync(output)):{}
  const feed=await scan(previous,process.argv[3])
- feed.pour=await pourIndex(previous.pour)
- console.log('Pour test',feed.pour.good,feed.pour.rows.length)
+ await Promise.all(Object.keys(prompts).map(async scene=>{
+  feed[scene]=await sceneIndex(previous[scene],scene)
+  console.log(scene,feed[scene].good,feed[scene].rows.length)
+ }))
  const rows=feed.rows.map(({excerpt,...row})=>row)
  writeFileSync(output,JSON.stringify({...feed,rows},null,2)+'\n')
  console.log(feed.status.map(s=>s.id+' '+(s.good?s.count:'读取失败')).join(', '),rows.length)
