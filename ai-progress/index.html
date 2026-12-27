@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="从 2023 到 2026，看生成视频里的液体怎样流动。并排播放各家模型的同题样片，核对发布时间和独立评测。">
+<meta name="description" content="从 2023 到 2026，观察 AI 生成的倒咖啡、转头微笑和街巷转角。并排播放各家模型的同题样片，核对发布时间和独立评测。">
 <title>各领域AI进展</title>
 <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MiAzNiIgZmlsbD0iI2MxZmE1MiI+PHBhdGggZD0iTTAgMzIgMTUgNGg3TDcgMzJ6TTExIDMyIDI2IDRsMTUgMTQtMjYgMTRoLTR6IiAvPjwvc3ZnPgo=">
 <style>:root {
@@ -1836,6 +1836,42 @@ dialog .toast{position:absolute;bottom:auto;top:16px;max-width:calc(100% - 110px
 .pour-watch b,.pour-watch a{color:var(--green)}
 .inbox.management{overflow-y:auto}
 .inbox.management .manage-list{min-height:150px}
+.scene-nav,.scene-nav>div,.v-guide,.v-evidence{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.scene-nav{justify-content:space-between;margin-bottom:22px}
+.scene-nav button{border-radius:24px;background:#1a1c20;padding:10px 18px;color:#c5c9cf;font-size:.94rem}
+.scene-nav button[aria-pressed=true]{color:var(--green);background:#262f1b;box-shadow:inset 0 0 0 1px #617940}
+.v-guide{font-size:.94rem;padding:16px 4px 0;color:#cbd0d6}
+.v-guide p{flex:1 1 280px}
+.v-guide svg,.v-guide button,.v-controls button.v-jump,.v-evidence a{color:var(--green)}
+.v-guide button,.v-evidence a{font-size:.88rem}
+.v-years b em{margin-right:auto;letter-spacing:0;font:500 .84rem/1.35 system-ui}
+.v-years button{display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start}
+.v-years strong{margin:5px 0 0}
+.v-years b{gap:6px}
+.v-animated{display:block;width:100%;height:100%;position:absolute;inset:0}
+.v-animated img{width:100%;height:100%;object-fit:contain}
+.v-animated span{background:#111e;position:absolute;bottom:8%;left:50%;transform:translateX(-50%);border-radius:20px;padding:8px 14px;font-size:.86rem}
+.v-study .v-meta{gap:4px 12px}
+.v-prompt{margin-bottom:6px}
+.v-evidence{margin:0 0 18px;color:#b6bec7;font-size:.87rem}
+.inbox .watch-scenes{flex-shrink:0}
+.watch-scenes summary{cursor:pointer;color:var(--green)}
+.watch-scenes .pour-watch{margin-top:10px}
+@media(max-width:760px){
+ .scene-nav{margin-bottom:15px}
+ .scene-nav small{display:none}
+ .scene-nav>div{width:100%;gap:6px}
+ .scene-nav button{flex:1;padding:9px 3px;font-size:.82rem;gap:5px}
+ .scene-nav svg{width:15px}
+ .v-years b em,.v-years span{font-size:.73rem}
+ .v-guide{gap:6px 10px;font-size:.86rem}
+ .v-guide p{flex:1 1 80%}
+ .v-guide button{margin-left:29px}
+ .v-evidence{font-size:.79rem;gap:4px 14px}
+ .v-study .v-meta{font-size:.74rem}
+}
+@media(max-width:375px){.scene-nav svg,.v-years b svg{display:none}}
+
 </style>
 
 
@@ -1865,7 +1901,7 @@ function showEntrance(){
 }
 if(window.firebaseConfig){
  const script=document.createElement('script')
- script.src='./community.js?v=f8a8faccdb'
+ script.src='./community.js?v=c9474daf6d'
  script.onerror=()=>{showEntrance();label.textContent='登录服务未能加载，请检查网络后重试。';retryButton.hidden=false}
  document.head.appendChild(script)
 }else{
