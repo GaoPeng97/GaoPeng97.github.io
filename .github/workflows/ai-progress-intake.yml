@@ -1,0 +1,55 @@
+name: AI progress official sources
+on:
+  schedule:
+    - cron: '27 23 * * *'
+  workflow_dispatch:
+  push:
+    branches: [master]
+    paths:
+      - '.github/workflows/ai-progress-intake.yml'
+      - 'ai-progress/official.mjs'
+permissions:
+  contents: write
+concurrency: ai-progress-official-sources
+jobs:
+  collect:
+    if: github.ref == 'refs/heads/master'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: ai-progress
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Read public release pages
+        working-directory: ai-progress
+        run: |
+          npm install --ignore-scripts --no-audit --no-fund --no-save jsdom@26.1.0
+          curl -fsSL --max-time 20 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/ai-progress-intake/official.json" -o previous.json || cp official.json previous.json
+          node official.mjs previous.json
+      - name: Update just the candidate feed on its own branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          dir=$(mktemp -d)
+          cp ai-progress/previous.json "$dir/next.json"
+          cd "$dir"
+          git init -q -b ai-progress-intake
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          gh auth setup-git
+          git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
+          if git ls-remote --exit-code --heads origin ai-progress-intake >/dev/null; then
+            git fetch --depth=1 origin ai-progress-intake
+            git checkout -B ai-progress-intake FETCH_HEAD
+          fi
+          mv next.json official.json
+          git add official.json
+          git diff --cached --quiet && exit 0
+          git commit -qm 'Refresh official release candidates'
+          git push origin HEAD:refs/heads/ai-progress-intake
+          node -e "if (require('./official.json').status.some(s=>!s.good)) process.exitCode=1"
