@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-30",
+  "checked": "2026-12-31",
   "status": [
     {
       "id": "openai",
@@ -7,8 +7,8 @@
       "org": "OpenAI",
       "url": "https://openai.com/news/rss.xml",
       "good": true,
-      "count": 191,
-      "last": "2026-12-30"
+      "count": 190,
+      "last": "2026-12-31"
     },
     {
       "id": "gsm",
@@ -17,7 +17,7 @@
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/rss/",
       "good": true,
       "count": 20,
-      "last": "2026-12-30"
+      "last": "2026-12-31"
     },
     {
       "id": "deepmind",
@@ -26,7 +26,7 @@
       "url": "https://deepmind.google/blog/rss.xml",
       "good": true,
       "count": 31,
-      "last": "2026-12-30"
+      "last": "2026-12-31"
     },
     {
       "id": "google",
@@ -35,7 +35,7 @@
       "url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
       "good": true,
       "count": 20,
-      "last": "2026-12-30"
+      "last": "2026-12-31"
     },
     {
       "id": "anthropic",
@@ -44,7 +44,7 @@
       "url": "https://www.anthropic.com/news",
       "good": true,
       "count": 22,
-      "last": "2026-12-30"
+      "last": "2026-12-31"
     },
     {
       "id": "deepseek",
@@ -52,8 +52,8 @@
       "org": "深度求索",
       "url": "https://api-docs.deepseek.com/zh-cn/updates/",
       "good": true,
-      "count": 4,
-      "last": "2026-12-30"
+      "count": 3,
+      "last": "2026-12-31"
     },
     {
       "id": "glm",
@@ -62,7 +62,7 @@
       "url": "https://docs.bigmodel.cn/cn/update/new-releases",
       "good": true,
       "count": 3,
-      "last": "2026-12-30"
+      "last": "2026-12-31"
     },
     {
       "id": "kimi",
@@ -71,7 +71,7 @@
       "url": "https://www.kimi.com/en/blog/",
       "good": true,
       "count": 2,
-      "last": "2026-12-30"
+      "last": "2026-12-31"
     },
     {
       "id": "kw",
@@ -80,7 +80,7 @@
       "url": "https://www.kimi.com/en/product-updates/",
       "good": true,
       "count": 5,
-      "last": "2026-12-30"
+      "last": "2026-12-31"
     }
   ],
   "rows": [
@@ -248,11 +248,11 @@
       "org": "深度求索",
       "family": "DeepSeek",
       "feed": "deepseek",
-      "url": "https://api-docs.deepseek.com/zh-cn/updates/#%E6%97%B6%E9%97%B4-2026-10-17",
-      "title": "开放自研搜索 API",
-      "date": "2026-10-17",
-      "category": "智能体",
-      "priority": 2
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/#%E6%97%B6%E9%97%B4-2026-12-25",
+      "title": "Search API 支持图片搜索",
+      "date": "2026-12-25",
+      "category": "大语言模型",
+      "priority": 1
     },
     {
       "org": "智谱",
@@ -303,16 +303,6 @@
       "date": "2026-10-22",
       "category": "智能体",
       "priority": 2
-    },
-    {
-      "org": "深度求索",
-      "family": "DeepSeek",
-      "feed": "deepseek",
-      "url": "https://api-docs.deepseek.com/zh-cn/updates/#%E6%97%B6%E9%97%B4-2026-12-25",
-      "title": "Search API 支持图片搜索",
-      "date": "2026-12-25",
-      "category": "大语言模型",
-      "priority": 1
     },
     {
       "org": "OpenAI",
@@ -2978,16 +2968,6 @@
       "org": "OpenAI",
       "family": "GPT",
       "feed": "openai",
-      "url": "https://openai.com/index/itau-generative-ai/",
-      "title": "How Itaú is building generative AI for its entire customer base",
-      "date": "2026-10-16",
-      "category": "大语言模型",
-      "priority": 1
-    },
-    {
-      "org": "OpenAI",
-      "family": "GPT",
-      "feed": "openai",
       "url": "https://openai.com/index/norad-tracks-santa-2026/",
       "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
       "date": "2026-12-14",
@@ -3067,7 +3047,7 @@
   ],
   "pour": {
     "good": true,
-    "last": "2026-12-30",
+    "last": "2026-12-31",
     "rows": [
       {
         "name": "FLUX 3",
@@ -3137,7 +3117,7 @@
   },
   "turn": {
     "good": true,
-    "last": "2026-12-30",
+    "last": "2026-12-31",
     "rows": [
       {
         "name": "Kling 4.0",
@@ -3207,7 +3187,7 @@
   },
   "street": {
     "good": true,
-    "last": "2026-12-30",
+    "last": "2026-12-31",
     "rows": [
       {
         "name": "Kling 4.0",
