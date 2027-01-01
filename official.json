@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-31",
+  "checked": "2027-01-01",
   "status": [
     {
       "id": "openai",
@@ -8,7 +8,7 @@
       "url": "https://openai.com/news/rss.xml",
       "good": true,
       "count": 190,
-      "last": "2026-12-31"
+      "last": "2027-01-01"
     },
     {
       "id": "gsm",
@@ -17,7 +17,7 @@
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/rss/",
       "good": true,
       "count": 20,
-      "last": "2026-12-31"
+      "last": "2027-01-01"
     },
     {
       "id": "deepmind",
@@ -26,7 +26,7 @@
       "url": "https://deepmind.google/blog/rss.xml",
       "good": true,
       "count": 31,
-      "last": "2026-12-31"
+      "last": "2027-01-01"
     },
     {
       "id": "google",
@@ -35,7 +35,7 @@
       "url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
       "good": true,
       "count": 20,
-      "last": "2026-12-31"
+      "last": "2027-01-01"
     },
     {
       "id": "anthropic",
@@ -43,8 +43,8 @@
       "org": "Anthropic",
       "url": "https://www.anthropic.com/news",
       "good": true,
-      "count": 22,
-      "last": "2026-12-31"
+      "count": 21,
+      "last": "2027-01-01"
     },
     {
       "id": "deepseek",
@@ -53,7 +53,7 @@
       "url": "https://api-docs.deepseek.com/zh-cn/updates/",
       "good": true,
       "count": 3,
-      "last": "2026-12-31"
+      "last": "2027-01-01"
     },
     {
       "id": "glm",
@@ -62,7 +62,7 @@
       "url": "https://docs.bigmodel.cn/cn/update/new-releases",
       "good": true,
       "count": 3,
-      "last": "2026-12-31"
+      "last": "2027-01-01"
     },
     {
       "id": "kimi",
@@ -71,7 +71,7 @@
       "url": "https://www.kimi.com/en/blog/",
       "good": true,
       "count": 2,
-      "last": "2026-12-31"
+      "last": "2027-01-01"
     },
     {
       "id": "kw",
@@ -80,7 +80,7 @@
       "url": "https://www.kimi.com/en/product-updates/",
       "good": true,
       "count": 5,
-      "last": "2026-12-31"
+      "last": "2027-01-01"
     }
   ],
   "rows": [
@@ -838,11 +838,11 @@
       "org": "Anthropic",
       "family": "Claude",
       "feed": "anthropic",
-      "url": "https://www.anthropic.com/news/public-benefit-fund",
-      "title": "Investing in the public benefit",
-      "date": "2026-10-18",
+      "url": "https://www.anthropic.com/news/expanding-partnership-gsa",
+      "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
+      "date": "2026-10-27",
       "category": "大语言模型",
-      "priority": 1
+      "priority": 0
     },
     {
       "org": "OpenAI",
@@ -863,16 +863,6 @@
       "date": "2026-11-05",
       "category": "大语言模型",
       "priority": 2
-    },
-    {
-      "org": "Anthropic",
-      "family": "Claude",
-      "feed": "anthropic",
-      "url": "https://www.anthropic.com/news/expanding-partnership-gsa",
-      "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
-      "date": "2026-10-27",
-      "category": "大语言模型",
-      "priority": 0
     },
     {
       "org": "OpenAI",
@@ -3047,7 +3037,7 @@
   ],
   "pour": {
     "good": true,
-    "last": "2026-12-31",
+    "last": "2027-01-01",
     "rows": [
       {
         "name": "FLUX 3",
@@ -3115,9 +3105,75 @@
       }
     ]
   },
+  "street": {
+    "good": true,
+    "last": "2027-01-01",
+    "rows": [
+      {
+        "name": "Kling 4.0",
+        "src": "https://clips.genativity.com/runs/v1-2026-10/kling-4-0__multishot-street-follow.mp4"
+      },
+      {
+        "name": "Wan 3.0",
+        "src": "https://clips.genativity.com/runs/v1-2026-10/wan-3-0__multishot-street-follow.mp4"
+      },
+      {
+        "name": "Vivix W1",
+        "src": "https://clips.genativity.com/runs/v1-vivix-2026-10/vivix-w1__multishot-street-follow.mp4"
+      },
+      {
+        "name": "FLUX 3",
+        "src": "https://clips.genativity.com/runs/v1-2026-10/flux-3__multishot-street-follow.mp4"
+      },
+      {
+        "name": "Kling 3.0 Turbo",
+        "src": "https://clips.genativity.com/runs/v1-2026-09/kling-3-0-turbo__multishot-street-follow.mp4"
+      },
+      {
+        "name": "MiniMax H3",
+        "src": "https://clips.genativity.com/runs/v1-2026-09/hailuo-h3__multishot-street-follow.mp4"
+      },
+      {
+        "name": "MiniMax Hailuo 02",
+        "src": "https://clips.genativity.com/runs/v1-2026-09/hailuo-02__multishot-street-follow.mp4"
+      },
+      {
+        "name": "Google Veo 3.1",
+        "src": "https://clips.genativity.com/runs/v1-2026-09/veo-3-1__multishot-street-follow.mp4"
+      },
+      {
+        "name": "Seedance 2.0",
+        "src": "https://clips.genativity.com/runs/v1-2026-09/seedance-2-0__multishot-street-follow.mp4"
+      },
+      {
+        "name": "Grok Video",
+        "src": "https://clips.genativity.com/runs/v1-2026-09/grok-video__multishot-street-follow.mp4"
+      },
+      {
+        "name": "Kling 3.0",
+        "src": "https://clips.genativity.com/runs/v1-2026-09/kling-3-0__multishot-street-follow.mp4"
+      },
+      {
+        "name": "OpenAI Sora 2",
+        "src": "https://clips.genativity.com/runs/v1-2026-09/sora-2__multishot-street-follow.mp4"
+      },
+      {
+        "name": "Google Gemini Omni",
+        "src": "https://clips.genativity.com/runs/v1-2026-09/gemini-omni__multishot-street-follow.mp4"
+      },
+      {
+        "name": "Runway Gen-4.5",
+        "src": "https://clips.genativity.com/runs/v1-2026-09/runway-gen-4__multishot-street-follow.mp4"
+      },
+      {
+        "name": "PixVerse v5.5",
+        "src": "https://clips.genativity.com/runs/v1-2026-09/pixverse-v5-5__multishot-street-follow.mp4"
+      }
+    ]
+  },
   "turn": {
     "good": true,
-    "last": "2026-12-31",
+    "last": "2027-01-01",
     "rows": [
       {
         "name": "Kling 4.0",
@@ -3182,72 +3238,6 @@
       {
         "name": "Grok Video",
         "src": "https://clips.genativity.com/runs/v1-2026-09/grok-video__face-turn-smile.mp4"
-      }
-    ]
-  },
-  "street": {
-    "good": true,
-    "last": "2026-12-31",
-    "rows": [
-      {
-        "name": "Kling 4.0",
-        "src": "https://clips.genativity.com/runs/v1-2026-10/kling-4-0__multishot-street-follow.mp4"
-      },
-      {
-        "name": "Wan 3.0",
-        "src": "https://clips.genativity.com/runs/v1-2026-10/wan-3-0__multishot-street-follow.mp4"
-      },
-      {
-        "name": "Vivix W1",
-        "src": "https://clips.genativity.com/runs/v1-vivix-2026-10/vivix-w1__multishot-street-follow.mp4"
-      },
-      {
-        "name": "FLUX 3",
-        "src": "https://clips.genativity.com/runs/v1-2026-10/flux-3__multishot-street-follow.mp4"
-      },
-      {
-        "name": "Kling 3.0 Turbo",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/kling-3-0-turbo__multishot-street-follow.mp4"
-      },
-      {
-        "name": "MiniMax H3",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/hailuo-h3__multishot-street-follow.mp4"
-      },
-      {
-        "name": "MiniMax Hailuo 02",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/hailuo-02__multishot-street-follow.mp4"
-      },
-      {
-        "name": "Google Veo 3.1",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/veo-3-1__multishot-street-follow.mp4"
-      },
-      {
-        "name": "Seedance 2.0",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/seedance-2-0__multishot-street-follow.mp4"
-      },
-      {
-        "name": "Grok Video",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/grok-video__multishot-street-follow.mp4"
-      },
-      {
-        "name": "Kling 3.0",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/kling-3-0__multishot-street-follow.mp4"
-      },
-      {
-        "name": "OpenAI Sora 2",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/sora-2__multishot-street-follow.mp4"
-      },
-      {
-        "name": "Google Gemini Omni",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/gemini-omni__multishot-street-follow.mp4"
-      },
-      {
-        "name": "Runway Gen-4.5",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/runway-gen-4__multishot-street-follow.mp4"
-      },
-      {
-        "name": "PixVerse v5.5",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/pixverse-v5-5__multishot-street-follow.mp4"
       }
     ]
   }
