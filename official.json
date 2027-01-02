@@ -3063,7 +3063,11 @@
         "observed": true,
         "value": 1051,
         "unit": "今日新增星标",
-        "rank": 2
+        "rank": 2,
+        "topic": {
+          "name": "agent",
+          "count": 10
+        }
       },
       {
         "channel": "GitHub",
@@ -3076,7 +3080,11 @@
         "observed": true,
         "value": 909,
         "unit": "今日新增星标",
-        "rank": 3
+        "rank": 3,
+        "topic": {
+          "name": "agent",
+          "count": 10
+        }
       },
       {
         "channel": "GitHub",
@@ -3141,7 +3149,11 @@
         "observed": true,
         "value": 309,
         "unit": "今日新增星标",
-        "rank": 5
+        "rank": 5,
+        "topic": {
+          "name": "agent",
+          "count": 10
+        }
       },
       {
         "channel": "GitHub",
@@ -3153,7 +3165,11 @@
         "last": "2027-01-02",
         "observed": true,
         "value": 200,
-        "unit": "今日新增星标"
+        "unit": "今日新增星标",
+        "topic": {
+          "name": "llm",
+          "count": 5
+        }
       },
       {
         "channel": "GitHub",
@@ -3165,7 +3181,11 @@
         "last": "2027-01-02",
         "observed": true,
         "value": 195,
-        "unit": "今日新增星标"
+        "unit": "今日新增星标",
+        "topic": {
+          "name": "agent",
+          "count": 10
+        }
       },
       {
         "channel": "GitHub",
@@ -3177,7 +3197,11 @@
         "last": "2027-01-02",
         "observed": true,
         "value": 177,
-        "unit": "今日新增星标"
+        "unit": "今日新增星标",
+        "topic": {
+          "name": "agent",
+          "count": 10
+        }
       },
       {
         "channel": "GitHub",
@@ -3229,6 +3253,45 @@
         "value": 45,
         "unit": "今日新增星标",
         "open": true
+      },
+      {
+        "channel": "IT之家",
+        "type": "报道",
+        "title": "vivo Y700 Pro 轻享版上架预约：天玑 7400 满血版，1 月 5 日发布",
+        "url": "https://www.ithome.com/1/050/965.htm",
+        "date": "2027-01-02",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "open": true
+      },
+      {
+        "channel": "IT之家",
+        "type": "报道",
+        "title": "通用汽车新专利主打“我的方向盘我做主”：可更换模块让油门、刹车都能用手控制",
+        "url": "https://www.ithome.com/1/050/964.htm",
+        "date": "2027-01-02",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "open": true
+      },
+      {
+        "channel": "IT之家",
+        "type": "报道",
+        "title": "飞利浦 15.6 英寸便携显示器 16B1P3300A 开售：1080P 60Hz，549 元",
+        "url": "https://www.ithome.com/1/050/963.htm",
+        "date": "2027-01-02",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "open": true
+      },
+      {
+        "channel": "IT之家",
+        "type": "报道",
+        "title": "美国俄亥俄州立大学大力加码 AI，校长坦言学生是时代的“小白鼠”",
+        "url": "https://www.ithome.com/1/050/962.htm",
+        "date": "2027-01-02",
+        "first": "2027-01-02",
+        "last": "2027-01-02"
       },
       {
         "channel": "IT之家",
@@ -3354,41 +3417,11 @@
       {
         "channel": "IT之家",
         "type": "报道",
-        "title": "小米 2027 年 1 月超级服务周开启，104 款手机可 8 折换电池",
-        "url": "https://www.ithome.com/1/050/944.htm",
-        "date": "2027-01-02",
-        "first": "2027-01-02",
-        "last": "2027-01-02",
-        "open": true
-      },
-      {
-        "channel": "IT之家",
-        "type": "报道",
-        "title": "一键生成专属歌单：代码显示苹果正计划为 iOS 平台 Apple Music 引入 AI 荐歌功能",
+        "title": "一键生成专属歌单：代码显示苹果正计划为 iOS 27 Apple Music 引入 AI 荐歌功能",
         "url": "https://www.ithome.com/1/050/943.htm",
         "date": "2027-01-02",
         "first": "2027-01-02",
         "last": "2027-01-02"
-      },
-      {
-        "channel": "IT之家",
-        "type": "报道",
-        "title": "达摩鲨推出旗舰超大手鼠标 M9 PRO：升级 PAW3955 传感器，459 元",
-        "url": "https://www.ithome.com/1/050/942.htm",
-        "date": "2027-01-02",
-        "first": "2027-01-02",
-        "last": "2027-01-02",
-        "open": true
-      },
-      {
-        "channel": "IT之家",
-        "type": "报道",
-        "title": "mophie 为苹果 iPhone 18 Pro 推出防摔背夹电池壳：3800mAh 容量、集成支架设计",
-        "url": "https://www.ithome.com/1/050/941.htm",
-        "date": "2027-01-02",
-        "first": "2027-01-02",
-        "last": "2027-01-02",
-        "open": true
       },
       {
         "channel": "IT之家",
@@ -3490,21 +3523,52 @@
       {
         "channel": "Google 新闻",
         "type": "报道",
+        "title": "当主持人、演员、观众全都是AI…… | 风向标工作室 - 新京报",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5mMlUxbGJoNjFxNnlfVXdpbFBhWWloNXFjRWRNd280enBmU2tmWHFnVzVoVURFellITHpyX1hsOHBzdDVmSURISXJ2YkVVZTV6eGFGOGQ0SXRTVmNzbzB4M0hsM0U?oc=5",
+        "date": "2027-01-02",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "author": "新京报"
+      },
+      {
+        "channel": "IT之家",
+        "type": "报道",
+        "title": "小米 2027 年 1 月超级服务周开启，104 款手机可 8 折换电池",
+        "url": "https://www.ithome.com/1/050/944.htm",
+        "date": "2027-01-02",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "open": true
+      },
+      {
+        "channel": "IT之家",
+        "type": "报道",
+        "title": "达摩鲨推出旗舰超大手鼠标 M9 PRO：升级 PAW3955 传感器，459 元",
+        "url": "https://www.ithome.com/1/050/942.htm",
+        "date": "2027-01-02",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "open": true
+      },
+      {
+        "channel": "IT之家",
+        "type": "报道",
+        "title": "mophie 为苹果 iPhone 18 Pro 推出防摔背夹电池壳：3800mAh 容量、集成支架设计",
+        "url": "https://www.ithome.com/1/050/941.htm",
+        "date": "2027-01-02",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "open": true
+      },
+      {
+        "channel": "Google 新闻",
+        "type": "报道",
         "title": "安徽卫视全AI跨年晚会上了热搜，再热闹终究缺点人味儿 - 北京日报",
         "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcDFWN0RtSlVYd3lJLWZOZ1I1NUdJbmppN0pIRFFVSk9pbXNVVHdIbExocm9zQlN1WGJQLTJXd2ZWNEZ1Y2ZQWm1MWlZVZnlRZDA2U3l6MDRvdnRDYjkzMWxmNk9LR0VEeGs0Z0ZhTUFzWC1rUGktX0Q0THJqRlpaYg?oc=5",
         "date": "2027-01-02",
         "first": "2027-01-02",
         "last": "2027-01-02",
         "author": "北京日报"
-      },
-      {
-        "channel": "IT之家",
-        "type": "报道",
-        "title": "美国俄亥俄州立大学大力加码 AI，校长坦言学生是时代的“小白鼠”",
-        "url": "https://www.ithome.com/1/050/962.htm",
-        "date": "2027-01-02",
-        "first": "2027-01-02",
-        "last": "2027-01-02"
       },
       {
         "channel": "Hacker News",
@@ -3515,7 +3579,7 @@
         "first": "2027-01-02",
         "last": "2027-01-02",
         "discussion": "https://news.ycombinator.com/item?id=51146328",
-        "value": 522,
+        "value": 527,
         "unit": "积分"
       },
       {
@@ -3527,7 +3591,7 @@
         "first": "2027-01-02",
         "last": "2027-01-02",
         "discussion": "https://news.ycombinator.com/item?id=51147014",
-        "value": 491,
+        "value": 496,
         "unit": "积分"
       },
       {
@@ -3551,7 +3615,7 @@
         "first": "2027-01-02",
         "last": "2027-01-02",
         "discussion": "https://news.ycombinator.com/item?id=51147905",
-        "value": 362,
+        "value": 363,
         "unit": "积分",
         "example": true
       },
@@ -4029,6 +4093,17 @@
       {
         "channel": "Google 新闻",
         "type": "报道",
+        "title": "吉视传媒：打造本土精品视听IP “AI尚吉林”首批三部作品启动漫剧转化 - 东方财富",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1TU1F5Q3dzUW5iNUVlazZUYVc0TEpPN2ZjdU5FOTJRUUpVejgyc29lOUI5NUNWTHlhT1E2MU5JeEFHZU5oR0tLNnZoQjBOREVydXFyNjFnRDhJblItSUhScDIwRGRVdw?oc=5",
+        "date": "2026-12-31",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "author": "东方财富",
+        "example": true
+      },
+      {
+        "channel": "Google 新闻",
+        "type": "报道",
         "title": "groundcover 推出面向值班工程师和 AI 代理的 Investigations 功能 - InfoQ.cn",
         "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5RQVRJYkJhTDN5V2VPWTNPTUxNRmNqbklQcDVwWTBvT2xUbHN2Q09LSWFIVHhLZER1MlJNbnBrTW9mVEhiRHRiX0NQbmtpMk8tbEphYXBkMjJMUWlldlE?oc=5",
         "date": "2026-12-31",
@@ -4046,7 +4121,11 @@
         "last": "2027-01-02",
         "discussion": "https://news.ycombinator.com/item?id=51120884",
         "value": 1150,
-        "unit": "积分"
+        "unit": "积分",
+        "topic": {
+          "name": "llm",
+          "count": 5
+        }
       },
       {
         "channel": "Hacker News",
@@ -4058,7 +4137,11 @@
         "last": "2027-01-02",
         "discussion": "https://news.ycombinator.com/item?id=51120843",
         "value": 714,
-        "unit": "积分"
+        "unit": "积分",
+        "topic": {
+          "name": "agent",
+          "count": 10
+        }
       },
       {
         "channel": "Hacker News",
@@ -4109,7 +4192,11 @@
         "first": "2027-01-02",
         "last": "2027-01-02",
         "value": 28,
-        "unit": "赞同"
+        "unit": "赞同",
+        "topic": {
+          "name": "llm",
+          "count": 5
+        }
       },
       {
         "channel": "Hugging Face",
@@ -4120,7 +4207,11 @@
         "first": "2027-01-02",
         "last": "2027-01-02",
         "value": 22,
-        "unit": "赞同"
+        "unit": "赞同",
+        "topic": {
+          "name": "robot",
+          "count": 3
+        }
       },
       {
         "channel": "Hugging Face",
@@ -4430,7 +4521,11 @@
         "date": "2026-12-30",
         "first": "2027-01-02",
         "last": "2027-01-02",
-        "author": "21财经"
+        "author": "21财经",
+        "topic": {
+          "name": "agent",
+          "count": 10
+        }
       },
       {
         "channel": "Google 新闻",
@@ -4536,7 +4631,11 @@
         "last": "2027-01-02",
         "value": 100,
         "unit": "赞同",
-        "rank": 1
+        "rank": 1,
+        "topic": {
+          "name": "agent",
+          "count": 10
+        }
       },
       {
         "channel": "Hugging Face",
@@ -4548,7 +4647,11 @@
         "last": "2027-01-02",
         "value": 46,
         "unit": "赞同",
-        "rank": 3
+        "rank": 3,
+        "topic": {
+          "name": "agent",
+          "count": 10
+        }
       },
       {
         "channel": "Hugging Face",
@@ -4558,9 +4661,13 @@
         "date": "2026-12-29",
         "first": "2027-01-02",
         "last": "2027-01-02",
-        "value": 35,
+        "value": 36,
         "unit": "赞同",
-        "rank": 5
+        "rank": 5,
+        "topic": {
+          "name": "agent",
+          "count": 10
+        }
       },
       {
         "channel": "Hugging Face",
@@ -4570,7 +4677,7 @@
         "date": "2026-12-29",
         "first": "2027-01-02",
         "last": "2027-01-02",
-        "value": 27,
+        "value": 28,
         "unit": "赞同"
       },
       {
@@ -4582,7 +4689,11 @@
         "first": "2027-01-02",
         "last": "2027-01-02",
         "value": 13,
-        "unit": "赞同"
+        "unit": "赞同",
+        "topic": {
+          "name": "agent",
+          "count": 10
+        }
       },
       {
         "channel": "Hugging Face",
@@ -4725,7 +4836,11 @@
         "first": "2027-01-02",
         "last": "2027-01-02",
         "value": 1,
-        "unit": "赞同"
+        "unit": "赞同",
+        "topic": {
+          "name": "llm",
+          "count": 5
+        }
       },
       {
         "channel": "Hugging Face",
@@ -4747,7 +4862,11 @@
         "first": "2027-01-02",
         "last": "2027-01-02",
         "value": 1,
-        "unit": "赞同"
+        "unit": "赞同",
+        "topic": {
+          "name": "agent",
+          "count": 10
+        }
       },
       {
         "channel": "Hugging Face",
@@ -4787,7 +4906,11 @@
         "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
         "date": "2026-12-29",
         "first": "2027-01-02",
-        "last": "2027-01-02"
+        "last": "2027-01-02",
+        "topic": {
+          "name": "robot",
+          "count": 3
+        }
       },
       {
         "channel": "TechCrunch",
@@ -4796,7 +4919,11 @@
         "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
         "date": "2026-12-29",
         "first": "2027-01-02",
-        "last": "2027-01-02"
+        "last": "2027-01-02",
+        "topic": {
+          "name": "robot",
+          "count": 3
+        }
       },
       {
         "channel": "TechCrunch",
@@ -5010,16 +5137,6 @@
         "author": "21财经"
       },
       {
-        "channel": "Google 新闻",
-        "type": "报道",
-        "title": "科学家构建22个模拟宇宙“考验”AI科研能力 - 中国科技网",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9oSDVwdDN1cDE5cmY2R0hORkh6U1Zyb2NaRGRMNTdldHFlR0R0Q3U2M0xUOVFMOUtJSjJkVXRQMUd5UmdGZWpObTJtQUQ4MHJqdXp4eTVIbGxpN1UxRk9OMld0b1NXLXRXWTRodGtMYks?oc=5",
-        "date": "2026-12-29",
-        "first": "2027-01-02",
-        "last": "2027-01-02",
-        "author": "中国科技网"
-      },
-      {
         "channel": "Google",
         "type": "官方",
         "title": "The latest AI news we announced in December 2026",
@@ -5036,6 +5153,16 @@
         "date": "2026-12-29",
         "first": "2027-01-02",
         "last": "2027-01-02"
+      },
+      {
+        "channel": "Google 新闻",
+        "type": "报道",
+        "title": "科学家构建22个模拟宇宙“考验”AI科研能力 - 中国科技网",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9oSDVwdDN1cDE5cmY2R0hORkh6U1Zyb2NaRGRMNTdldHFlR0R0Q3U2M0xUOVFMOUtJSjJkVXRQMUd5UmdGZWpObTJtQUQ4MHJqdXp4eTVIbGxpN1UxRk9OMld0b1NXLXRXWTRodGtMYks?oc=5",
+        "date": "2026-12-29",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "author": "中国科技网"
       },
       {
         "channel": "Google 新闻",
@@ -5146,7 +5273,11 @@
         "first": "2027-01-02",
         "last": "2027-01-02",
         "value": 25,
-        "unit": "赞同"
+        "unit": "赞同",
+        "topic": {
+          "name": "agent",
+          "count": 10
+        }
       },
       {
         "channel": "Hugging Face",
@@ -5212,7 +5343,11 @@
         "first": "2027-01-02",
         "last": "2027-01-02",
         "value": 0,
-        "unit": "赞同"
+        "unit": "赞同",
+        "topic": {
+          "name": "agent",
+          "count": 10
+        }
       },
       {
         "channel": "TechCrunch",
@@ -5294,7 +5429,11 @@
         "first": "2027-01-02",
         "last": "2027-01-02",
         "value": 3,
-        "unit": "赞同"
+        "unit": "赞同",
+        "topic": {
+          "name": "agent",
+          "count": 10
+        }
       },
       {
         "channel": "Hugging Face",
@@ -5397,7 +5536,11 @@
         "last": "2027-01-02",
         "discussion": "https://news.ycombinator.com/item?id=51062008",
         "value": 278,
-        "unit": "积分"
+        "unit": "积分",
+        "topic": {
+          "name": "agent",
+          "count": 10
+        }
       },
       {
         "channel": "Hacker News",
@@ -5451,7 +5594,11 @@
         "last": "2027-01-02",
         "discussion": "https://news.ycombinator.com/item?id=51054983",
         "value": 254,
-        "unit": "积分"
+        "unit": "积分",
+        "topic": {
+          "name": "llm",
+          "count": 5
+        }
       },
       {
         "channel": "Hugging Face",
@@ -5529,7 +5676,11 @@
         "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
         "date": "2026-12-24",
         "first": "2027-01-02",
-        "last": "2027-01-02"
+        "last": "2027-01-02",
+        "topic": {
+          "name": "agent",
+          "count": 10
+        }
       },
       {
         "channel": "TechCrunch",
@@ -5572,7 +5723,11 @@
         "last": "2027-01-02",
         "discussion": "https://news.ycombinator.com/item?id=51016411",
         "value": 841,
-        "unit": "积分"
+        "unit": "积分",
+        "topic": {
+          "name": "llm",
+          "count": 5
+        }
       },
       {
         "channel": "Hacker News",
@@ -5852,7 +6007,11 @@
         "last": "2027-01-02",
         "value": 47,
         "unit": "赞同",
-        "rank": 2
+        "rank": 2,
+        "topic": {
+          "name": "agent",
+          "count": 10
+        }
       },
       {
         "channel": "Hugging Face",
@@ -5938,7 +6097,11 @@
         "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
         "date": "2026-12-22",
         "first": "2027-01-02",
-        "last": "2027-01-02"
+        "last": "2027-01-02",
+        "topic": {
+          "name": "agent",
+          "count": 10
+        }
       },
       {
         "channel": "哔哩哔哩",
@@ -5989,7 +6152,11 @@
         "last": "2027-01-02",
         "discussion": "https://news.ycombinator.com/item?id=50996047",
         "value": 951,
-        "unit": "积分"
+        "unit": "积分",
+        "topic": {
+          "name": "agent",
+          "count": 10
+        }
       },
       {
         "channel": "Hacker News",
@@ -6041,7 +6208,11 @@
         "last": "2027-01-02",
         "discussion": "https://news.ycombinator.com/item?id=50992330",
         "value": 334,
-        "unit": "积分"
+        "unit": "积分",
+        "topic": {
+          "name": "agent",
+          "count": 10
+        }
       },
       {
         "channel": "Hugging Face",
@@ -6063,7 +6234,11 @@
         "first": "2027-01-02",
         "last": "2027-01-02",
         "value": 0,
-        "unit": "赞同"
+        "unit": "赞同",
+        "topic": {
+          "name": "robot",
+          "count": 3
+        }
       },
       {
         "channel": "Hugging Face",
@@ -6234,7 +6409,11 @@
         "first": "2027-01-02",
         "last": "2027-01-02",
         "value": 1,
-        "unit": "赞同"
+        "unit": "赞同",
+        "topic": {
+          "name": "robot",
+          "count": 3
+        }
       },
       {
         "channel": "Hugging Face",
@@ -6321,8 +6500,7 @@
         "author": "编导爱德华",
         "value": 507671,
         "unit": "赞",
-        "example": true,
-        "rank": 5
+        "example": true
       },
       {
         "channel": "OpenAI",
@@ -6331,7 +6509,11 @@
         "url": "https://openai.com/index/human-oversight-of-ai-research/",
         "date": "2026-12-18",
         "first": "2027-01-02",
-        "last": "2027-01-02"
+        "last": "2027-01-02",
+        "topic": {
+          "name": "agent",
+          "count": 10
+        }
       },
       {
         "channel": "OpenAI",
@@ -6438,8 +6620,7 @@
         "author": "Flicker2045",
         "value": 590914,
         "unit": "赞",
-        "example": true,
-        "rank": 4
+        "example": true
       },
       {
         "channel": "MIT Technology Review",
@@ -6528,8 +6709,7 @@
         "author": "Flicker2045",
         "value": 610317,
         "unit": "赞",
-        "example": true,
-        "rank": 3
+        "example": true
       },
       {
         "channel": "Hugging Face",
@@ -6668,7 +6848,11 @@
         "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
         "date": "2026-12-15",
         "first": "2027-01-02",
-        "last": "2027-01-02"
+        "last": "2027-01-02",
+        "topic": {
+          "name": "robot",
+          "count": 3
+        }
       },
       {
         "channel": "OpenAI",
@@ -6726,7 +6910,11 @@
         "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
         "date": "2026-12-15",
         "first": "2027-01-02",
-        "last": "2027-01-02"
+        "last": "2027-01-02",
+        "topic": {
+          "name": "agent",
+          "count": 10
+        }
       },
       {
         "channel": "Google",
@@ -6876,7 +7064,11 @@
         "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
         "date": "2026-12-14",
         "first": "2027-01-02",
-        "last": "2027-01-02"
+        "last": "2027-01-02",
+        "topic": {
+          "name": "agent",
+          "count": 10
+        }
       },
       {
         "channel": "OpenAI",
@@ -7086,8 +7278,7 @@
         "author": "疯狂AI阁",
         "value": 652522,
         "unit": "赞",
-        "example": true,
-        "rank": 2
+        "example": true
       },
       {
         "channel": "哔哩哔哩",
@@ -7158,8 +7349,7 @@
         "author": "岩罗Crv",
         "value": 1611498,
         "unit": "赞",
-        "example": true,
-        "rank": 1
+        "example": true
       },
       {
         "channel": "OpenAI",
@@ -7835,27 +8025,58 @@
     ],
     "topics": [
       {
+        "name": "agent",
+        "ids": [
+          1,
+          136,
+          145,
+          225,
+          237,
+          271,
+          275,
+          279,
+          304,
+          342
+        ],
+        "recent": 10,
+        "prev": 0,
+        "growing": false
+      },
+      {
         "name": "claude",
         "ids": [
-          171,
-          191,
-          249,
-          272,
-          286,
-          295,
-          297
+          176,
+          196,
+          254,
+          277,
+          291,
+          300,
+          302
         ],
         "recent": 7,
         "prev": 0,
         "growing": false
       },
       {
+        "name": "llm",
+        "ids": [
+          8,
+          99,
+          104,
+          230,
+          241
+        ],
+        "recent": 5,
+        "prev": 0,
+        "growing": false
+      },
+      {
         "name": "gemini",
         "ids": [
-          105,
-          215,
-          217,
-          264
+          110,
+          220,
+          222,
+          269
         ],
         "recent": 4,
         "prev": 0,
@@ -7864,9 +8085,9 @@
       {
         "name": "kimi",
         "ids": [
-          228,
-          239,
-          253
+          233,
+          244,
+          258
         ],
         "recent": 3,
         "prev": 0,
@@ -7875,9 +8096,9 @@
       {
         "name": "flash",
         "ids": [
-          228,
-          239,
-          253
+          233,
+          244,
+          258
         ],
         "recent": 3,
         "prev": 0,
@@ -7886,9 +8107,20 @@
       {
         "name": "opus",
         "ids": [
-          237,
-          286,
-          296
+          242,
+          291,
+          301
+        ],
+        "recent": 3,
+        "prev": 0,
+        "growing": false
+      },
+      {
+        "name": "robot",
+        "ids": [
+          105,
+          168,
+          336
         ],
         "recent": 3,
         "prev": 0,
@@ -7897,8 +8129,8 @@
       {
         "name": "plaud",
         "ids": [
-          21,
-          48
+          25,
+          52
         ],
         "recent": 2,
         "prev": 0,
@@ -7907,8 +8139,8 @@
       {
         "name": "grok",
         "ids": [
-          36,
-          96
+          37,
+          101
         ],
         "recent": 2,
         "prev": 0,
@@ -7917,8 +8149,8 @@
       {
         "name": "chatgpt",
         "ids": [
-          65,
-          261
+          69,
+          266
         ],
         "recent": 2,
         "prev": 0,
@@ -7927,8 +8159,8 @@
       {
         "name": "vibe",
         "ids": [
-          226,
-          256
+          231,
+          261
         ],
         "recent": 2,
         "prev": 0,
@@ -7937,8 +8169,8 @@
       {
         "name": "k3.2",
         "ids": [
-          228,
-          253
+          233,
+          258
         ],
         "recent": 2,
         "prev": 0,
@@ -7947,8 +8179,8 @@
       {
         "name": "sonnet",
         "ids": [
-          247,
-          286
+          252,
+          291
         ],
         "recent": 2,
         "prev": 0,
@@ -11509,76 +11741,6 @@
       }
     ]
   },
-  "turn": {
-    "good": true,
-    "last": "2027-01-02",
-    "rows": [
-      {
-        "name": "Kling 4.0",
-        "src": "https://clips.genativity.com/runs/v1-2026-10/kling-4-0__face-turn-smile.mp4"
-      },
-      {
-        "name": "Wan 3.0",
-        "src": "https://clips.genativity.com/runs/v1-2026-10/wan-3-0__face-turn-smile.mp4"
-      },
-      {
-        "name": "Vivix W1",
-        "src": "https://clips.genativity.com/runs/v1-vivix-2026-10/vivix-w1__face-turn-smile.mp4"
-      },
-      {
-        "name": "FLUX 3",
-        "src": "https://clips.genativity.com/runs/v1-2026-10/flux-3__face-turn-smile.mp4"
-      },
-      {
-        "name": "PixVerse v5.5",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/pixverse-v5-5__face-turn-smile.mp4"
-      },
-      {
-        "name": "Runway Gen-4.5",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/runway-gen-4__face-turn-smile.mp4"
-      },
-      {
-        "name": "Kling 3.0 Turbo",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/kling-3-0-turbo__face-turn-smile.mp4"
-      },
-      {
-        "name": "MiniMax H3",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/hailuo-h3__face-turn-smile.mp4"
-      },
-      {
-        "name": "MiniMax Hailuo 02",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/hailuo-02__face-turn-smile.mp4"
-      },
-      {
-        "name": "Google Veo 3.1",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/veo-3-1__face-turn-smile.mp4"
-      },
-      {
-        "name": "Seedance 2.5",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/seedance-2-5__face-turn-smile.mp4"
-      },
-      {
-        "name": "Seedance 2.0",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/seedance-2-0__face-turn-smile.mp4"
-      },
-      {
-        "name": "Kling 3.0",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/kling-3-0__face-turn-smile.mp4"
-      },
-      {
-        "name": "OpenAI Sora 2",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/sora-2__face-turn-smile.mp4"
-      },
-      {
-        "name": "Google Gemini Omni",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/gemini-omni__face-turn-smile.mp4"
-      },
-      {
-        "name": "Grok Video",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/grok-video__face-turn-smile.mp4"
-      }
-    ]
-  },
   "pour": {
     "good": true,
     "last": "2027-01-02",
@@ -11712,6 +11874,76 @@
       {
         "name": "PixVerse v5.5",
         "src": "https://clips.genativity.com/runs/v1-2026-09/pixverse-v5-5__multishot-street-follow.mp4"
+      }
+    ]
+  },
+  "turn": {
+    "good": true,
+    "last": "2027-01-02",
+    "rows": [
+      {
+        "name": "Kling 4.0",
+        "src": "https://clips.genativity.com/runs/v1-2026-10/kling-4-0__face-turn-smile.mp4"
+      },
+      {
+        "name": "Wan 3.0",
+        "src": "https://clips.genativity.com/runs/v1-2026-10/wan-3-0__face-turn-smile.mp4"
+      },
+      {
+        "name": "Vivix W1",
+        "src": "https://clips.genativity.com/runs/v1-vivix-2026-10/vivix-w1__face-turn-smile.mp4"
+      },
+      {
+        "name": "FLUX 3",
+        "src": "https://clips.genativity.com/runs/v1-2026-10/flux-3__face-turn-smile.mp4"
+      },
+      {
+        "name": "PixVerse v5.5",
+        "src": "https://clips.genativity.com/runs/v1-2026-09/pixverse-v5-5__face-turn-smile.mp4"
+      },
+      {
+        "name": "Runway Gen-4.5",
+        "src": "https://clips.genativity.com/runs/v1-2026-09/runway-gen-4__face-turn-smile.mp4"
+      },
+      {
+        "name": "Kling 3.0 Turbo",
+        "src": "https://clips.genativity.com/runs/v1-2026-09/kling-3-0-turbo__face-turn-smile.mp4"
+      },
+      {
+        "name": "MiniMax H3",
+        "src": "https://clips.genativity.com/runs/v1-2026-09/hailuo-h3__face-turn-smile.mp4"
+      },
+      {
+        "name": "MiniMax Hailuo 02",
+        "src": "https://clips.genativity.com/runs/v1-2026-09/hailuo-02__face-turn-smile.mp4"
+      },
+      {
+        "name": "Google Veo 3.1",
+        "src": "https://clips.genativity.com/runs/v1-2026-09/veo-3-1__face-turn-smile.mp4"
+      },
+      {
+        "name": "Seedance 2.5",
+        "src": "https://clips.genativity.com/runs/v1-2026-09/seedance-2-5__face-turn-smile.mp4"
+      },
+      {
+        "name": "Seedance 2.0",
+        "src": "https://clips.genativity.com/runs/v1-2026-09/seedance-2-0__face-turn-smile.mp4"
+      },
+      {
+        "name": "Kling 3.0",
+        "src": "https://clips.genativity.com/runs/v1-2026-09/kling-3-0__face-turn-smile.mp4"
+      },
+      {
+        "name": "OpenAI Sora 2",
+        "src": "https://clips.genativity.com/runs/v1-2026-09/sora-2__face-turn-smile.mp4"
+      },
+      {
+        "name": "Google Gemini Omni",
+        "src": "https://clips.genativity.com/runs/v1-2026-09/gemini-omni__face-turn-smile.mp4"
+      },
+      {
+        "name": "Grok Video",
+        "src": "https://clips.genativity.com/runs/v1-2026-09/grok-video__face-turn-smile.mp4"
       }
     ]
   }
