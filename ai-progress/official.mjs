@@ -141,7 +141,15 @@ export async function scan(previous={},fixture=''){
 if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
  const output=process.argv[2]||'official.json'
  const previous=existsSync(output)?JSON.parse(readFileSync(output)):{}
- const feed=await scan(previous,process.argv[3])
+ const {discover}=await import('./signals.mjs')
+ const feed=await scan(previous,process.argv[3]).catch(e=>{
+  if(!previous.rows?.length)throw e
+  return {...previous,checked:new Date().toISOString().slice(0,10),status:previous.status.map(s=>({...s,good:false}))}
+ })
+ const bundled=existsSync('official.json')?JSON.parse(readFileSync('official.json')):{}
+ const radar=await discover(feed.rows,previous.radar||bundled.radar||{})
+ feed.radar=radar
+ console.log('Discovery',radar.items.length,radar.topics.length,radar.status.filter(s=>!s.good).map(s=>s.channel))
  await Promise.all(Object.keys(prompts).map(async scene=>{
   feed[scene]=await sceneIndex(previous[scene],scene)
   console.log(scene,feed[scene].good,feed[scene].rows.length)
