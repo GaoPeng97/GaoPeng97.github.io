@@ -17,7 +17,7 @@ export const feeds=[
 ]
 const categories=[['具身智能',/robot|embodied|机器人|具身/i],['世界模型',/genie|world model|世界模型/i],['智能体',/computer use|computer control|desktop agent|skydive|use.{0,12}computer|browser use|电脑操作|智能体|读屏/i],['视频生成',/video generation|veo\b|视频生成/i],['AI 音频',/audio|voice|speech|live translate|语音/i],['AI 编程',/codex|coding|programming|编程/i],['AI 科学',/scien|math|physic|telescope|科研/i],['智能体',/agent/i]]
 const text=v=>(v||'').replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').replace(/\u200b/g,'').trim()
-export function parse(feed,html,now=Date.now()){
+export function parse(feed,html,now=Date.now(),days=75){
  const [id,family,org,base]=feed,items=new Map()
  const dom=new JSDOM(html,{url:base,contentType:/rss(?:\.xml|\/)$/.test(base)?'text/xml':'text/html'})
  const doc=dom.window.document,all=s=>Array.from(doc.querySelectorAll(s))
@@ -31,7 +31,7 @@ export function parse(feed,html,now=Date.now()){
   title=text(title);excerpt=text(excerpt)
   if(!title||!Number.isFinite(when))return
   parsed++
-  if(when>now+86400000||now-when>86400000*75)return
+  if(when>now+86400000||now-when>86400000*days)return
   u.search=''
   if(!['deepseek','glm'].includes(id))u.hash=''
   if(id==='openai'&&u.pathname.startsWith('/index/')&&!u.pathname.endsWith('/'))u.pathname+='/'
@@ -126,7 +126,7 @@ export async function scan(previous={},fixture=''){
  const collected=new Map(),status=[]
  const results=await Promise.allSettled(feeds.map(async feed=>{
   const html=fixture?readFileSync(fixture+'/'+feed[0]+'.txt','utf8'):(await exec('curl',['-fsSL','--compressed','--max-time','28','--retry','1','--proto','=https',feed[3]],{maxBuffer:16*1024*1024})).stdout
-  return parse(feed,html)
+  return parse(feed,html,Date.now(),400)
  }))
  const today=new Date().toISOString().slice(0,10)
  results.forEach((v,i)=>{
@@ -136,7 +136,9 @@ export async function scan(previous={},fixture=''){
  })
  if(!status.some(s=>s.good))throw Error('全部官网暂不可用，保留上次结果')
  for(const old of previous.rows||[])if(!collected.has(old.url)&&Date.now()-Date.parse(old.date)<75*86400000)collected.set(old.url,old)
- return {checked:today,status,rows:rotate([...collected.values()])}
+ const candidates=[...collected.values()]
+ const {mergeResearch}=await import('./research.mjs')
+ return {checked:today,status,rows:rotate(candidates.filter(v=>Date.now()-Date.parse(v.date)<=75*86400000)),research:{rows:mergeResearch(candidates,previous.research?.rows)}}
 }
 if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
  const output=process.argv[2]||'official.json'
@@ -148,7 +150,15 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
  })
  const bundled=existsSync('official.json')?JSON.parse(readFileSync('official.json')):{}
  const radar=await discover(feed.rows,previous.radar||bundled.radar||{})
+ for(const [month,seed] of Object.entries(bundled.radar?.archive||{})){
+  const history=radar.archive[month]||=[]
+  const urls=new Set(history.map(r=>r.url))
+  for(const x of seed)if(!urls.has(x.url))history.push(x)
+ }
  feed.radar=radar
+ const {collectResearch}=await import('./research.mjs')
+ feed.research=await collectResearch(feed.research?.rows||[],previous.research||bundled.research)
+ for(const s of feed.research.status)if(!s.good)console.log('::warning::No fresh research from '+s.id)
  feed.bili=await checkBili(bundled.bili?.stats||{},previous.bili?.stats)
  console.log('Bilibili video snapshots',feed.bili.total,'stale',feed.bili.stale)
  if(!feed.bili.listed||feed.bili.stale)console.log('::warning::Some published videos could not be refreshed')

@@ -196,6 +196,10 @@ export function archiveMonth(body,month){
  for(const x of [...extra.values()].sort((a,b)=>b.value-a.value).slice(0,16)){
   if(!selected.some(y=>y.url===x.url))selected.push({...x,title:clean(x.title).slice(0,125),date:iso(Date.parse(x.date)),channel:'Hacker News',type:'讨论',open:true})
  }
+ // Preserve source-linked discussions even when both title and domain lack the word AI.
+ for(const x of monthRows.filter(x=>/^(www[.])?(openai[.]com|anthropic[.]com|deepmind[.]google|research[.]google|deepseek[.]com|kimi[.]com|bigmodel[.]cn|quantamagazine[.]org)$/.test(new URL(x.url).hostname))){
+  if(!selected.some(y=>y.url===x.url))selected.push({...x,title:clean(x.title).slice(0,125),date:iso(Date.parse(x.date)),channel:'Hacker News',type:'讨论',signal:'原始来源回查'})
+ }
  return selected
 }
 export async function discover(official,old={},now=Date.now()){
