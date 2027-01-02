@@ -18,6 +18,23 @@ function tokens(title){
  }
  return [...new Set(words.filter(x=>/[a-z][A-Z]|[A-Z][a-z]+|[0-9]|[\u3400-\u9fff]|^[A-Z]{3,}$/.test(x)&&x.length>=3&&x.length<=35&&(x.length>3||/[A-Z]{2}|[\u3400-\u9fff]/.test(x))).map(x=>x.toLowerCase()).filter(x=>!skip.has(x)&&!ai.test(x)))]
 }
+// Repeated phrases can describe a new use even before it has a product name.
+function phrases(title){
+ const bag=new Set()
+ for(const part of clean(title).normalize('NFKC').match(/[a-zA-Z]+(?:[ -][a-zA-Z]+)+|[\u3400-\u9fff]+/g)||[]){
+  if(/^[a-zA-Z]/.test(part)){
+   const terms=part.toLowerCase().split(/[ -]/)
+   for(const word of terms)if(word.length>=4&&ai.test(word))bag.add(word.replace(/s$/,''))
+   for(let i=1;i<terms.length;i++){
+    const a=terms[i-1],b=terms[i]
+    if(a.length>=3&&b.length>=3&&(!skip.has(a)||ai.test(a))&&(!skip.has(b)||ai.test(b)))bag.add(a+' '+b)
+   }
+  }else{
+   for(const x of segment.segment(part))if(x.segment.length>=2&&(!skip.has(x.segment)||ai.test(x.segment)))bag.add(x.segment)
+  }
+ }
+ return bag
+}
 function link(raw){
  try{
   const u=new URL(raw)
@@ -95,13 +112,17 @@ export function summarize(batches,old={},now=Date.now()){
  }
  for(const [key,x] of prior)if(!pool.has(key)&&now-Date.parse(x.last)<15*day&&now-Date.parse(x.date)<45*day)pool.set(key,x)
  const items=[...pool.values()].sort((a,b)=>b.last.localeCompare(a.last)||b.date.localeCompare(a.date)).slice(0,1250)
- const topics=[],clusters=new Map(),byChannel=new Map()
+ const topics=[],clusters=new Map(),byChannel=new Map(),concepts=new Map()
  for(const r of items){
   if(r.unit&&r.last===today&&!r.open){
    const list=byChannel.get(r.channel)||[]
    list.push(r);byChannel.set(r.channel,list)
   }
   if(now-Date.parse(r.date)>21*day&&!r.observed)continue
+  for(const name of phrases(r.title)){
+   if(!concepts.has(name))concepts.set(name,[])
+   concepts.get(name).push(r)
+  }
   for(const name of tokens(r.title)){
    if(!clusters.has(name))clusters.set(name,[])
    clusters.get(name).push(r)
@@ -114,9 +135,11 @@ export function summarize(batches,old={},now=Date.now()){
  for(const list of byChannel.values()){
   list.sort((a,b)=>b.value-a.value).forEach((r,i)=>{if(i<5&&r.value>0)r.rank=i+1})
  }
+ for(const [name,list] of concepts)if(!clusters.has(name)&&new Set(list.map(r=>r.channel)).size>=3)clusters.set(name,list)
  for(const [name,list] of clusters){
   const independent=new Map(),titles=new Set(),urls=new Set()
-  for(const r of list){
+  // Count a publisher from its first mention, so follow-ups cannot fake a surge.
+  for(const r of [...list].sort((a,b)=>a.first.localeCompare(b.first))){
    const t=r.title.toLowerCase().replace(/ - [^-]+$/,'').replace(/[^\p{L}\p{N}]/gu,'')
    const host=r.channel==='Google 新闻'?r.author:new URL(r.url).hostname.replace(/^www\./,'')
    if(!host||titles.has(t)||urls.has(r.url)||independent.has(host))continue
@@ -126,7 +149,7 @@ export function summarize(batches,old={},now=Date.now()){
   if(unique.length<2||new Set(unique.map(x=>x.channel)).size<2)continue
   const recent=unique.filter(x=>now-Date.parse(x.first)<3*day).length
   const prev=unique.filter(x=>now-Date.parse(x.first)>=3*day&&now-Date.parse(x.first)<10*day).length
-  const growing=old.start&&now-Date.parse(old.start)>10*day&&recent>=3&&recent>prev
+  const growing=old.start&&now-Date.parse(old.start)>=10*day&&recent>=3&&recent>prev
   topics.push({name,ids:unique.map(r=>items.indexOf(r)),recent,prev,growing:!!growing})
   for(const r of list)if(!r.topic||r.topic.count<unique.length){
    r.topic={name,count:unique.length}
@@ -182,6 +205,9 @@ export async function discover(official,old={},now=Date.now()){
  }))
  for(const org of new Set(official.map(x=>x.org)))batches.push({channel:org,type:'官方',entries:official.filter(x=>x.org===org)})
  const result=summarize(batches,old,now)
+ for(const s of status)if(!s.good){
+  for(const x of result.items)if(x.channel===s.channel)delete x.rank
+ }
  const archive={...old.archive}
  const end=new Date(iso(now).slice(0,7)+'-01T00:00:00Z'),start=new Date(end)
  start.setUTCMonth(start.getUTCMonth()-1)

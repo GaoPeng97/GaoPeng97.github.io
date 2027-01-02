@@ -149,7 +149,8 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
  const bundled=existsSync('official.json')?JSON.parse(readFileSync('official.json')):{}
  const radar=await discover(feed.rows,previous.radar||bundled.radar||{})
  feed.radar=radar
- console.log('Discovery',radar.items.length,radar.topics.length,radar.status.filter(s=>!s.good).map(s=>s.channel))
+ console.log('Discovery',radar.items.length,radar.topics.length)
+ for(const s of radar.status)if(!s.good)console.log('::warning::No fresh results from '+s.channel)
  await Promise.all(Object.keys(prompts).map(async scene=>{
   feed[scene]=await sceneIndex(previous[scene],scene)
   console.log(scene,feed[scene].good,feed[scene].rows.length)

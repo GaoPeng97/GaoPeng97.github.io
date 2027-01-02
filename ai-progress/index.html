@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="从 2023 到 2026，观察 AI 生成的倒咖啡、转头微笑和街巷转角。并排播放各家模型的同题样片，核对发布时间和独立评测。">
+<meta name="description" content="从 AI 大事记和真实作品看人工智能的变化，查看原始报道、创作者演示、社区讨论和专业评测。">
 <title>各领域AI进展</title>
 <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MiAzNiIgZmlsbD0iI2MxZmE1MiI+PHBhdGggZD0iTTAgMzIgMTUgNGg3TDcgMzJ6TTExIDMyIDI2IDRsMTUgMTQtMjYgMTRoLTR6IiAvPjwvc3ZnPgo=">
 <style>:root {
@@ -1872,6 +1872,66 @@ dialog .toast{position:absolute;bottom:auto;top:16px;max-width:calc(100% - 110px
 }
 @media(max-width:375px){.scene-nav svg,.v-years b svg{display:none}}
 
+
+.pulse{padding-top:12px}
+.pulse p,.pulse-hint{font-size:.96rem;line-height:1.85;color:#b9bec6;margin:9px 0 15px}
+.pulse a,.pulse-links button,.pulse-head button,.pulse button.focus-label{display:inline-flex;align-items:center;gap:4px;color:var(--green);text-decoration:none;font-size:.87rem}
+.pulse a:hover,.pulse button:not(.primary):hover{color:white}
+.pulse .focus-hero>div,.pulse-grid>div,.pulse article{min-width:0;overflow-wrap:anywhere}
+.pulse-head,.pulse-caption,.pulse-links,.pulse-filters,.radar-find{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.pulse-head{margin:38px 0 19px}
+.pulse-head h2,.pulse.methods h2{font-size:clamp(1.3rem,2vw,1.65rem);margin:0}
+.pulse-head h3{margin:0}
+.pulse-links{gap:17px;justify-content:flex-start}
+.pulse-links a,.pulse-head .pulse-links button{color:#b8bec5}
+.pulse-media{overflow:hidden;position:relative;border-radius:15px;background:linear-gradient(115deg,#293f4b,#445431);aspect-ratio:16/9}
+.pulse-media iframe,.pulse-media button,.pulse-media img{width:100%;height:100%;border:0;position:absolute;inset:0;object-fit:cover}
+.pulse-media button{display:grid;place-items:center;gap:4px}
+.pulse-media button span{position:absolute;bottom:10%;font-size:.83rem}
+.pulse-media i{background:#101214b8;border-radius:50%;width:52px;height:52px;display:grid;place-items:center;z-index:1;color:white;border:1px solid #ffffff50}
+.pulse-media button:hover i{background:var(--green);color:#101214}
+.pulse small,.radar-status{font-size:.83rem;color:#adb1bb}
+.pulse-caption{margin:13px 0 3px;gap:5px}
+.pulse-caption b{font-size:.94rem}
+.pulse-filters,.pulse-subnav{display:flex;justify-content:flex-start;gap:8px;flex-wrap:wrap}
+.pulse-filters{margin-bottom:22px}
+.pulse-filters button,nav.pulse-subnav button{font-size:.88rem;padding:8px 16px;background:#1c1e21;border-radius:28px;color:#c3c6ce}
+.pulse-filters button[aria-pressed=true],nav.pulse-subnav button[aria-pressed=true]{background:var(--green);color:#12140d}
+.pulse-filters button:last-child{margin-left:auto;background:none}
+nav.pulse-subnav{position:static;margin:0 auto 18px;max-width:1260px;min-height:0;height:auto;overflow:visible;width:100%;padding:0}
+.pulse-row{display:grid;grid-template-columns:145px minmax(0,1fr)}
+.pulse-row time{font-variant-numeric:tabular-nums;font-size:.96rem;padding-top:27px;color:#bec2ca;text-align:left}
+.pulse-row article{position:relative;padding-left:34px;border-left:1px solid #323538;max-width:900px}
+.pulse-row article:before{content:'';position:absolute;left:-5px;top:33px;width:9px;height:9px;background:var(--green);border-radius:100%;box-shadow:0 0 0 6px var(--bg)}
+.pulse article{padding-block:25px;border-bottom:1px solid var(--line)}
+.pulse article h3,.pulse-grid h3{margin:8px 0;line-height:1.5;font-size:clamp(1.08rem,1.6vw,1.32rem);letter-spacing:-.015em}
+.pulse article small{color:var(--green)}
+.pulse-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:34px;margin-bottom:50px}
+.pulse>article+button{margin-top:25px}
+.methods{max-width:800px}
+.methods h1{margin:20px 0}
+.methods h2,.methods .primary{margin-top:30px}
+.radar-status summary{cursor:pointer}
+.inbox .radar-find{flex-wrap:nowrap;gap:8px}
+.radar-find select,.radar-find input{border:1px solid #35383f;background:#101113;padding:8px 12px;min-width:0;border-radius:10px;color:white;font-size:.87rem;flex:1;margin:0;max-width:100%}
+.inbox .manage-info small{white-space:normal;overflow-wrap:anywhere}
+.inbox .manage-info small a{font-size:.8rem;color:var(--green)}
+.inbox .family-strip{flex-shrink:0;overflow:auto;max-width:100%;flex-wrap:nowrap}
+.inbox .family-strip button{flex-shrink:0}
+@media(max-width:780px){
+ .pulse .focus-hero,.pulse-grid{grid-template-columns:minmax(0,1fr);gap:22px}
+ .pulse-row{display:block;padding-left:16px;border-left:1px solid #323538}
+ .pulse-row time{display:block;font-size:.82rem;padding-top:17px}
+ .pulse .pulse-row article{padding:4px 0 18px;border-left:0}
+ .pulse-row article:before{top:-14px;left:-21px}
+ .pulse-head{margin-top:25px}
+ .pulse p{font-size:.9rem}
+ .pulse-filters button,nav.pulse-subnav button{font-size:.8rem;padding:7px 11px}
+ .pulse-links{gap:12px}
+ .pulse .pulse-links>*{font-size:.8rem}
+ .inbox.management{max-height:none}
+ .inbox .manage-list{min-height:175px}
+}
 </style>
 
 
@@ -1901,7 +1961,7 @@ function showEntrance(){
 }
 if(window.firebaseConfig){
  const script=document.createElement('script')
- script.src='./community.js?v=c9474daf6d'
+ script.src='./community.js?v=45e58eec8c'
  script.onerror=()=>{showEntrance();label.textContent='登录服务未能加载，请检查网络后重试。';retryButton.hidden=false}
  document.head.appendChild(script)
 }else{
