@@ -1,5 +1,5 @@
 {
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "status": [
     {
       "id": "openai",
@@ -8,7 +8,7 @@
       "url": "https://openai.com/news/rss.xml",
       "good": true,
       "count": 190,
-      "last": "2027-01-01"
+      "last": "2027-01-02"
     },
     {
       "id": "gsm",
@@ -17,7 +17,7 @@
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/rss/",
       "good": true,
       "count": 20,
-      "last": "2027-01-01"
+      "last": "2027-01-02"
     },
     {
       "id": "deepmind",
@@ -26,7 +26,7 @@
       "url": "https://deepmind.google/blog/rss.xml",
       "good": true,
       "count": 31,
-      "last": "2027-01-01"
+      "last": "2027-01-02"
     },
     {
       "id": "google",
@@ -35,7 +35,7 @@
       "url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
       "good": true,
       "count": 20,
-      "last": "2027-01-01"
+      "last": "2027-01-02"
     },
     {
       "id": "anthropic",
@@ -44,7 +44,7 @@
       "url": "https://www.anthropic.com/news",
       "good": true,
       "count": 21,
-      "last": "2027-01-01"
+      "last": "2027-01-02"
     },
     {
       "id": "deepseek",
@@ -53,7 +53,7 @@
       "url": "https://api-docs.deepseek.com/zh-cn/updates/",
       "good": true,
       "count": 3,
-      "last": "2027-01-01"
+      "last": "2027-01-02"
     },
     {
       "id": "glm",
@@ -62,7 +62,7 @@
       "url": "https://docs.bigmodel.cn/cn/update/new-releases",
       "good": true,
       "count": 3,
-      "last": "2027-01-01"
+      "last": "2027-01-02"
     },
     {
       "id": "kimi",
@@ -71,7 +71,7 @@
       "url": "https://www.kimi.com/en/blog/",
       "good": true,
       "count": 2,
-      "last": "2027-01-01"
+      "last": "2027-01-02"
     },
     {
       "id": "kw",
@@ -80,7 +80,7 @@
       "url": "https://www.kimi.com/en/product-updates/",
       "good": true,
       "count": 5,
-      "last": "2027-01-01"
+      "last": "2027-01-02"
     }
   ],
   "rows": [
@@ -3037,7 +3037,7 @@
   ],
   "pour": {
     "good": true,
-    "last": "2027-01-01",
+    "last": "2027-01-02",
     "rows": [
       {
         "name": "FLUX 3",
@@ -3107,7 +3107,7 @@
   },
   "street": {
     "good": true,
-    "last": "2027-01-01",
+    "last": "2027-01-02",
     "rows": [
       {
         "name": "Kling 4.0",
@@ -3173,7 +3173,7 @@
   },
   "turn": {
     "good": true,
-    "last": "2027-01-01",
+    "last": "2027-01-02",
     "rows": [
       {
         "name": "Kling 4.0",
