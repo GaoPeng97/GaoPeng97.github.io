@@ -160,7 +160,7 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
  feed.research=await collectResearch(feed.research?.rows||[],previous.research||bundled.research)
  for(const s of feed.research.status)if(!s.good)console.log('::warning::No fresh research from '+s.id)
  feed.bili=await checkBili(bundled.bili?.stats||{},previous.bili?.stats)
- console.log('Bilibili video snapshots',feed.bili.total,'stale',feed.bili.stale)
+ console.log('Published work snapshots',feed.bili.total,'stale',feed.bili.stale)
  if(!feed.bili.listed||feed.bili.stale)console.log('::warning::Some published videos could not be refreshed')
  console.log('Discovery',radar.items.length,radar.topics.length)
  for(const s of radar.status)if(!s.good)console.log('::warning::No fresh results from '+s.channel)

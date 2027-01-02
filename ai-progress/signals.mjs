@@ -1,3 +1,4 @@
+import {nonWork} from './work-policy.mjs'
 import {JSDOM} from 'jsdom'
 import {execFile} from 'node:child_process'
 import {promisify} from 'node:util'
@@ -121,7 +122,7 @@ export function summarize(batches,old={},now=Date.now()){
  const items=[...pool.values()].sort((a,b)=>b.last.localeCompare(a.last)||b.date.localeCompare(a.date)).slice(0,1250)
  const topics=[],clusters=new Map(),byChannel=new Map(),concepts=new Map()
  for(const r of items){
-  if(r.unit&&r.last===today&&!r.open){
+  if(r.unit&&r.last===today&&!r.open&&!(r.type==='作品'&&nonWork(r.title))){
    const list=byChannel.get(r.channel)||[]
    list.push(r);byChannel.set(r.channel,list)
   }
@@ -136,7 +137,7 @@ export function summarize(batches,old={},now=Date.now()){
   }
  }
  for(const r of items){
-  delete r.topic;delete r.rank;delete r.growing
+  delete r.topic;delete r.rank;delete r.growing;delete r.example
   if(typeCase(r))r.example=true
  }
  for(const list of byChannel.values()){
@@ -166,7 +167,7 @@ export function summarize(batches,old={},now=Date.now()){
  }
  return {start:old.start||today,checked:today,items,topics:topics.sort((a,b)=>Number(b.growing)-Number(a.growing)||b.ids.length-a.ids.length)}
 }
-function typeCase(x){return !x.open&&(x.type==='作品'||use.test(x.title))}
+function typeCase(x){return !x.open&&!nonWork(x.title)&&(x.type==='作品'||use.test(x.title))}
 // Keep a small, inspectable monthly sample independent of the current topic vocabulary.
 export function archiveMonth(body,month){
  const entries=readSource('hn',body)
