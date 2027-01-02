@@ -7,7 +7,7 @@
       "org": "OpenAI",
       "url": "https://openai.com/news/rss.xml",
       "good": true,
-      "count": 190,
+      "count": 727,
       "last": "2027-01-02"
     },
     {
@@ -25,7 +25,7 @@
       "org": "Google DeepMind",
       "url": "https://deepmind.google/blog/rss.xml",
       "good": true,
-      "count": 31,
+      "count": 100,
       "last": "2027-01-02"
     },
     {
@@ -43,7 +43,7 @@
       "org": "Anthropic",
       "url": "https://www.anthropic.com/news",
       "good": true,
-      "count": 21,
+      "count": 24,
       "last": "2027-01-02"
     },
     {
@@ -52,7 +52,7 @@
       "org": "深度求索",
       "url": "https://api-docs.deepseek.com/zh-cn/updates/",
       "good": true,
-      "count": 3,
+      "count": 10,
       "last": "2027-01-02"
     },
     {
@@ -61,7 +61,7 @@
       "org": "智谱",
       "url": "https://docs.bigmodel.cn/cn/update/new-releases",
       "good": true,
-      "count": 3,
+      "count": 20,
       "last": "2027-01-02"
     },
     {
@@ -70,7 +70,7 @@
       "org": "月之暗面",
       "url": "https://www.kimi.com/en/blog/",
       "good": true,
-      "count": 2,
+      "count": 9,
       "last": "2027-01-02"
     },
     {
@@ -2948,16 +2948,6 @@
       "org": "OpenAI",
       "family": "GPT",
       "feed": "openai",
-      "url": "https://openai.com/index/low-resource-programming-languages/",
-      "title": "Advancing coding in low‑resource programming languages",
-      "date": "2026-10-19",
-      "category": "AI 编程",
-      "priority": 1
-    },
-    {
-      "org": "OpenAI",
-      "family": "GPT",
-      "feed": "openai",
       "url": "https://openai.com/index/norad-tracks-santa-2026/",
       "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
       "date": "2026-12-14",
@@ -3035,6 +3025,1379 @@
       "priority": 0
     }
   ],
+  "research": {
+    "rows": [
+      {
+        "org": "Anthropic",
+        "date": "2026-12-23",
+        "url": "https://www.anthropic.com/research/tools-for-a-golden-library",
+        "title": "Tools for building a golden library for all of mathematics",
+        "feed": "science",
+        "math": true
+      },
+      {
+        "org": "Quanta",
+        "date": "2026-12-22",
+        "url": "https://www.quantamagazine.org/updates/transformation/a-look-back-at-maths-incredible-year/",
+        "title": "Looking back at math’s incredible year",
+        "feed": "qup",
+        "math": true
+      },
+      {
+        "org": "Anthropic",
+        "date": "2026-12-22",
+        "url": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
+        "title": "Will Claude discover dark matter? No, but it can help (a lot)",
+        "feed": "science",
+        "math": false
+      },
+      {
+        "org": "OpenAI",
+        "date": "2026-12-21",
+        "url": "https://openai.com/index/gpt-ada-physics/",
+        "title": "GPT-Ada helps physicists make progress on decades-old problems",
+        "feed": "openai",
+        "math": false
+      },
+      {
+        "org": "Anthropic",
+        "date": "2026-12-21",
+        "url": "https://www.anthropic.com/research/ai-changing-ai-research",
+        "title": "How AI is changing AI research",
+        "feed": "research",
+        "math": false
+      },
+      {
+        "org": "OpenAI",
+        "date": "2026-12-21",
+        "url": "https://openai.com/index/voyager/",
+        "title": "Introducing OpenAI Voyager",
+        "feed": "openai",
+        "math": false
+      },
+      {
+        "org": "Quanta",
+        "date": "2026-12-21",
+        "url": "https://www.quantamagazine.org/updates/transformation/openai-claims-another-millennium-prize-problem/",
+        "title": "OpenAI claims another Millennium Prize Problem",
+        "feed": "qup",
+        "math": true
+      },
+      {
+        "org": "Anthropic",
+        "date": "2026-12-21",
+        "url": "https://www.anthropic.com/research/team/alignment",
+        "title": "Sharing our current approach to aligning Claude",
+        "feed": "research",
+        "math": false
+      },
+      {
+        "org": "Google",
+        "date": "2026-12-18",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+        "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+        "feed": "google",
+        "math": false
+      },
+      {
+        "org": "OpenAI",
+        "date": "2026-12-18",
+        "url": "https://openai.com/index/human-oversight-of-ai-research/",
+        "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+        "feed": "openai",
+        "math": false
+      },
+      {
+        "org": "Google",
+        "date": "2026-12-17",
+        "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/",
+        "title": "A new fund to help scientists validate AI-generated ideas",
+        "feed": "gsm",
+        "math": false
+      },
+      {
+        "org": "Quanta",
+        "date": "2026-12-17",
+        "url": "https://www.quantamagazine.org/updates/transformation/among-a-new-set-of-huge-ai-generated-proofs-evidence-of-intentional-obfuscation/",
+        "title": "Among a new set of huge AI-generated proofs, evidence of intentional obfuscation",
+        "feed": "qup",
+        "math": true
+      },
+      {
+        "org": "Anthropic",
+        "date": "2026-12-17",
+        "url": "https://www.anthropic.com/conjectures",
+        "title": "Introducing Claude Conjectures",
+        "feed": "anthropic",
+        "math": true
+      },
+      {
+        "org": "OpenAI",
+        "date": "2026-12-17",
+        "url": "https://openai.com/business/customer-stories/perfectted",
+        "title": "PerfectTed is making AI everyone’s advantage",
+        "feed": "openai",
+        "math": false
+      },
+      {
+        "org": "Anthropic",
+        "date": "2026-12-17",
+        "url": "https://www.anthropic.com/research/progress-on-flashprove",
+        "title": "Progress on FlashProve: New features and improved efficiency",
+        "feed": "research",
+        "math": false
+      },
+      {
+        "org": "Anthropic",
+        "date": "2026-12-16",
+        "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+        "title": "Advancing the Model Hardware Standard with Arm",
+        "feed": "anthropic",
+        "math": false
+      },
+      {
+        "org": "OpenAI",
+        "date": "2026-12-16",
+        "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+        "title": "How Deutsche Telekom turns conversation into connection",
+        "feed": "openai",
+        "math": false
+      },
+      {
+        "org": "Anthropic",
+        "date": "2026-12-15",
+        "url": "https://www.anthropic.com/institute/scaling-agents",
+        "title": "Evidence from scaling agents at Anthropic",
+        "feed": "research",
+        "math": false
+      },
+      {
+        "org": "Google DeepMind",
+        "date": "2026-12-15",
+        "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+        "title": "How Gemini 4 is helping scientists accelerate their research",
+        "feed": "deepmind",
+        "math": false
+      },
+      {
+        "org": "Google",
+        "date": "2026-12-15",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+        "title": "How Gemini 4 is helping scientists accelerate their research",
+        "feed": "google",
+        "math": false
+      },
+      {
+        "org": "Google",
+        "date": "2026-12-15",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+        "title": "How scientists really use AI, according to new data",
+        "feed": "google",
+        "math": false
+      },
+      {
+        "org": "Quanta",
+        "date": "2026-12-11",
+        "url": "https://www.quantamagazine.org/updates/transformation/at-least-four-major-mathematical-results-fall-to-ai/",
+        "title": "Another week, another avalanche",
+        "feed": "qup",
+        "math": true
+      },
+      {
+        "org": "OpenAI",
+        "date": "2026-12-10",
+        "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai/",
+        "title": "Reconstructing molecular structures with AI",
+        "feed": "openai",
+        "math": false
+      },
+      {
+        "org": "Anthropic",
+        "date": "2026-12-08",
+        "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+        "title": "A new dwarf planet, hidden in public data",
+        "feed": "science",
+        "math": false
+      },
+      {
+        "org": "Anthropic",
+        "date": "2026-12-05",
+        "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+        "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+        "feed": "anthropic",
+        "math": false
+      },
+      {
+        "org": "OpenAI",
+        "date": "2026-12-05",
+        "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+        "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+        "feed": "openai",
+        "math": false
+      },
+      {
+        "org": "Anthropic",
+        "date": "2026-12-04",
+        "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+        "title": "Measuring model capabilities for pacing the frontier",
+        "feed": "research",
+        "math": false
+      },
+      {
+        "org": "Quanta",
+        "date": "2026-12-03",
+        "url": "https://www.quantamagazine.org/updates/transformation/dual-proofs-of-the-longstanding-vp-versus-vnp-conjecture/",
+        "title": "Dual proofs of the longstanding ‘VP versus VNP’ conjecture",
+        "feed": "qup",
+        "math": true
+      },
+      {
+        "org": "Anthropic",
+        "date": "2026-12-03",
+        "url": "https://www.anthropic.com/research/2026-midterms",
+        "title": "Looking back on the 2026 midterms",
+        "feed": "research",
+        "math": false
+      },
+      {
+        "org": "Anthropic",
+        "date": "2026-12-02",
+        "url": "https://www.anthropic.com/research/team/societal-impacts",
+        "title": "Wellbeing and AI use: A study of 2,000 Claude users",
+        "feed": "research",
+        "math": false
+      },
+      {
+        "org": "Google DeepMind",
+        "date": "2026-12-01",
+        "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+        "title": "Accurate scientific data curation and citation verification with Google Antigrav",
+        "feed": "deepmind",
+        "math": false
+      },
+      {
+        "org": "Google DeepMind",
+        "date": "2026-11-24",
+        "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+        "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Goog",
+        "feed": "deepmind",
+        "math": false
+      },
+      {
+        "org": "OpenAI",
+        "date": "2026-11-24",
+        "url": "https://openai.com/index/searching-for-distant-planets-with-astra/",
+        "title": "Searching for distant planets with Astra",
+        "feed": "openai",
+        "math": false
+      },
+      {
+        "org": "Quanta",
+        "date": "2026-11-24",
+        "url": "https://www.quantamagazine.org/updates/transformation/what-does-authorship-mean-in-the-age-of-ai/",
+        "title": "What does authorship mean in the age of AI?",
+        "feed": "qup",
+        "math": true
+      },
+      {
+        "org": "Google DeepMind",
+        "date": "2026-11-23",
+        "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+        "title": "Finding faster quantum algorithms with agents and formal verification",
+        "feed": "deepmind",
+        "math": false
+      },
+      {
+        "org": "Anthropic",
+        "date": "2026-11-23",
+        "url": "https://www.anthropic.com/research/team/economics",
+        "title": "Working with AI",
+        "feed": "research",
+        "math": false
+      },
+      {
+        "org": "Quanta",
+        "date": "2026-11-20",
+        "url": "https://www.quantamagazine.org/updates/transformation/a-claimed-proof-of-the-riemann-hypothesis/",
+        "title": "A claimed proof of the Riemann hypothesis",
+        "feed": "qup",
+        "math": true
+      },
+      {
+        "org": "Quanta",
+        "date": "2026-11-20",
+        "url": "https://www.quantamagazine.org/updates/transformation/as-mathematicians-race-to-verify-ai-riemann-proof-a-human-proof-emerges/",
+        "title": "As mathematicians race to verify AI Riemann proof, a human proof emerges",
+        "feed": "qup",
+        "math": true
+      },
+      {
+        "org": "OpenAI",
+        "date": "2026-11-20",
+        "url": "https://openai.com/index/introducing-medchembench/",
+        "title": "Can AI help scientists identify promising drug candidates?",
+        "feed": "openai",
+        "math": false
+      },
+      {
+        "org": "Anthropic",
+        "date": "2026-11-17",
+        "url": "https://www.anthropic.com/research/claude-black-hole-physics",
+        "title": "Claude solves two open problems in the physics of black holes",
+        "feed": "science",
+        "math": false
+      },
+      {
+        "org": "OpenAI",
+        "date": "2026-11-16",
+        "url": "https://openai.com/index/expanding-chatgpt-for-academic-researchers/",
+        "title": "Broadening access to AI for scientists",
+        "feed": "openai",
+        "math": false
+      },
+      {
+        "org": "OpenAI",
+        "date": "2026-11-16",
+        "url": "https://openai.com/business/customer-stories/revolut",
+        "title": "How Revolut raises ambition without lowering the bar",
+        "feed": "openai",
+        "math": false
+      },
+      {
+        "org": "OpenAI",
+        "date": "2026-11-16",
+        "url": "https://openai.com/index/science-at-the-frontier/",
+        "title": "Science at the Frontier: How scientists use ChatGPT",
+        "feed": "openai",
+        "math": false
+      },
+      {
+        "org": "Anthropic",
+        "date": "2026-11-16",
+        "url": "https://www.anthropic.com/research/team/frontier-red-team",
+        "title": "Updating our coordinated vulnerability disclosure policy timelines",
+        "feed": "research",
+        "math": false
+      },
+      {
+        "org": "OpenAI",
+        "date": "2026-11-15",
+        "url": "https://openai.com/index/step-toward-defining-the-standard-model/",
+        "title": "A step toward defining the Standard Model on a lattice",
+        "feed": "openai",
+        "math": true
+      },
+      {
+        "org": "OpenAI",
+        "date": "2026-11-15",
+        "url": "https://openai.com/index/our-new-blog-for-science/",
+        "title": "Our new blog for science",
+        "feed": "openai",
+        "math": false
+      },
+      {
+        "org": "OpenAI",
+        "date": "2026-11-11",
+        "url": "https://openai.com/index/jiostar-vijay-seshadri/",
+        "title": "JioStar’s chief architect on AI discovery at 500M-user scale",
+        "feed": "openai",
+        "math": false
+      },
+      {
+        "org": "Google DeepMind",
+        "date": "2026-11-10",
+        "url": "https://deepmind.google/blog/introducing-alphaproof-code/",
+        "title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at dep",
+        "feed": "deepmind",
+        "math": true
+      },
+      {
+        "org": "OpenAI",
+        "date": "2026-11-10",
+        "url": "https://openai.com/index/singapore-airlines-travel-work/",
+        "title": "Singapore Airlines elevates travel & work with OpenAI technology",
+        "feed": "openai",
+        "math": false
+      },
+      {
+        "org": "Google DeepMind",
+        "date": "2026-11-09",
+        "url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
+        "title": "Gemini Robotics 2.5 accelerates real-world general dexterity",
+        "feed": "deepmind",
+        "math": false
+      },
+      {
+        "org": "Anthropic",
+        "date": "2026-11-09",
+        "url": "https://www.anthropic.com/research/claude-electronics-design",
+        "title": "Testing Claude on real-world electronics design",
+        "feed": "science",
+        "math": false
+      },
+      {
+        "org": "OpenAI",
+        "date": "2026-11-06",
+        "url": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/",
+        "title": "Measuring how AI agents handle everyday wet-lab science",
+        "feed": "openai",
+        "math": false
+      },
+      {
+        "org": "Anthropic",
+        "date": "2026-11-06",
+        "url": "https://www.anthropic.com/research/teaching-ai-to-build-scientific-models",
+        "title": "Teaching AI to build scientific models",
+        "feed": "science",
+        "math": false
+      },
+      {
+        "org": "Anthropic",
+        "date": "2026-11-04",
+        "url": "https://www.anthropic.com/research/investigating-vault-particles-with-claude",
+        "title": "Investigating vault particles with Claude",
+        "feed": "science",
+        "math": false
+      },
+      {
+        "org": "OpenAI",
+        "date": "2026-11-03",
+        "url": "https://openai.com/index/accelerating-engineering-for-the-physical-world/",
+        "title": "Accelerating engineering for the physical world",
+        "feed": "openai",
+        "math": false
+      },
+      {
+        "org": "Google DeepMind",
+        "date": "2026-11-03",
+        "url": "https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/",
+        "title": "Agentic cheminformatics with Google Antigravity",
+        "feed": "deepmind",
+        "math": false
+      },
+      {
+        "org": "OpenAI",
+        "date": "2026-11-03",
+        "url": "https://openai.com/index/heimstaden/",
+        "title": "Heimstaden is changing residential real estate management with AI",
+        "feed": "openai",
+        "math": false
+      },
+      {
+        "org": "Anthropic",
+        "date": "2026-10-28",
+        "url": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions",
+        "title": "AI for Science expands to foundations and research institutions",
+        "feed": "anthropic",
+        "math": false
+      },
+      {
+        "org": "OpenAI",
+        "date": "2026-10-28",
+        "url": "https://openai.com/ads/customers/evernote",
+        "title": "Evernote turns AI-driven discovery into paid subscriptions",
+        "feed": "openai",
+        "math": false
+      },
+      {
+        "org": "Anthropic",
+        "date": "2026-10-27",
+        "url": "https://www.anthropic.com/research/early-progress-drug-development",
+        "title": "Early progress on accelerating drug development with Claude",
+        "feed": "science",
+        "math": false
+      },
+      {
+        "org": "OpenAI",
+        "date": "2026-10-26",
+        "url": "https://openai.com/index/building-scientific-understanding-with-academic-communities/",
+        "title": "Working with academic communities to build scientific understanding",
+        "feed": "openai",
+        "math": true
+      },
+      {
+        "org": "OpenAI",
+        "date": "2026-10-23",
+        "url": "https://openai.com/index/openai-nask-ai-safety-security-partnership/",
+        "title": "OpenAI and Poland’s NASK partner to advance AI safety and security",
+        "feed": "openai",
+        "math": false
+      },
+      {
+        "org": "Anthropic",
+        "date": "2026-10-22",
+        "url": "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences",
+        "title": "Open call for guest investigators in the life sciences",
+        "feed": "anthropic",
+        "math": false
+      },
+      {
+        "org": "OpenAI",
+        "date": "2026-10-21",
+        "url": "https://openai.com/index/cloudflare-cyber/",
+        "title": "Cloudflare links vulnerability discovery to defense with OpenAI",
+        "feed": "openai",
+        "math": false
+      },
+      {
+        "org": "Anthropic",
+        "date": "2026-10-21",
+        "url": "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust",
+        "title": "Physicist Christopher Stubbs joins Anthropic's Long-Term Benefit Trust",
+        "feed": "anthropic",
+        "math": false
+      },
+      {
+        "org": "Anthropic",
+        "date": "2026-10-20",
+        "url": "https://www.anthropic.com/research/claude-scorpion-toxin-binder-design",
+        "title": "How Claude designed protein binders against scorpion neurotoxins",
+        "feed": "science",
+        "math": false
+      },
+      {
+        "org": "OpenAI",
+        "date": "2026-10-20",
+        "url": "https://openai.com/index/openai-to-acquire-orchestra-bio/",
+        "title": "OpenAI acquires Orchestra Bio",
+        "feed": "openai",
+        "math": false
+      },
+      {
+        "org": "Anthropic",
+        "date": "2026-10-16",
+        "url": "https://www.anthropic.com/research/designing-efficient-quantum-circuits",
+        "title": "Designing more efficient quantum circuits with Claude",
+        "feed": "science",
+        "math": false
+      },
+      {
+        "org": "Google DeepMind",
+        "date": "2026-10-15",
+        "url": "https://deepmind.google/blog/accelerating-antimicrobial-discovery/",
+        "title": "Accelerating the search for antimicrobial peptides with Google Antigravity",
+        "feed": "deepmind",
+        "math": false
+      },
+      {
+        "org": "OpenAI",
+        "date": "2026-10-15",
+        "url": "https://openai.com/index/introducing-the-rosalind-academic-plan/",
+        "title": "Bringing GPT-Rosalind to academic research labs",
+        "feed": "openai",
+        "math": false
+      },
+      {
+        "org": "Google DeepMind",
+        "date": "2026-10-13",
+        "url": "https://deepmind.google/blog/introducing-gemini-4-argon/",
+        "title": "Gemini 4 Argon: Built to solve your hardest problems",
+        "feed": "deepmind",
+        "math": false
+      },
+      {
+        "org": "OpenAI",
+        "date": "2026-10-09",
+        "url": "https://openai.com/index/sophos/",
+        "title": "Sophos cuts threat investigation time by 96% with OpenAI Daybreak",
+        "feed": "openai",
+        "math": false
+      },
+      {
+        "org": "Anthropic",
+        "date": "2026-10-08",
+        "url": "https://www.anthropic.com/research/the-missing-map-of-the-sky",
+        "title": "The missing map of the sky",
+        "feed": "science",
+        "math": false
+      },
+      {
+        "org": "OpenAI",
+        "date": "2026-10-07",
+        "url": "https://openai.com/index/radisson/",
+        "title": "Radisson Hotel Group brings hotel discovery into ChatGPT",
+        "feed": "openai",
+        "math": false
+      },
+      {
+        "org": "OpenAI",
+        "date": "2026-10-06",
+        "url": "https://openai.com/index/advancing-computer-use-with-ironclad/",
+        "title": "Advancing computer use with Ironclad",
+        "feed": "openai",
+        "math": false
+      },
+      {
+        "org": "OpenAI",
+        "date": "2026-10-06",
+        "url": "https://openai.com/index/sharing-ai-progress-in-mathematics/",
+        "title": "Sharing AI progress in mathematics",
+        "feed": "openai",
+        "math": true
+      },
+      {
+        "org": "Anthropic",
+        "date": "2026-10-01",
+        "url": "https://www.anthropic.com/research/claude-shaped-science",
+        "title": "Claude-shaped science",
+        "feed": "science",
+        "math": false
+      },
+      {
+        "org": "OpenAI",
+        "date": "2026-10-01",
+        "url": "https://openai.com/index/the-eternal-complement/",
+        "title": "The eternal complement",
+        "feed": "openai",
+        "math": false
+      },
+      {
+        "org": "Google DeepMind",
+        "date": "2026-09-30",
+        "url": "https://deepmind.google/blog/introducing-synthid-bio/",
+        "title": "Introducing SynthID Bio",
+        "feed": "deepmind",
+        "math": true
+      },
+      {
+        "org": "Anthropic",
+        "date": "2026-09-25",
+        "url": "https://www.anthropic.com/research/yes-claude-can-do-nine-loops",
+        "title": "Yes, Claude can do Nine Loops",
+        "feed": "science",
+        "math": false
+      },
+      {
+        "org": "OpenAI",
+        "date": "2026-09-23",
+        "url": "https://openai.com/index/airbnb-gpt-6-astra/",
+        "title": "Airbnb widens access to GPT-6 Astra and OpenAI frontier models",
+        "feed": "openai",
+        "math": false
+      },
+      {
+        "org": "OpenAI",
+        "date": "2026-09-21",
+        "url": "https://openai.com/index/advisory-group-on-mathematics-and-ai/",
+        "title": "Advisory Group on Mathematics and Artificial Intelligence",
+        "feed": "openai",
+        "math": true
+      },
+      {
+        "org": "Anthropic",
+        "date": "2026-09-17",
+        "url": "https://www.anthropic.com/research/claude-uplifts-biomolecular-modeling",
+        "title": "How Claude is uplifting biomolecular modeling",
+        "feed": "science",
+        "math": false
+      },
+      {
+        "org": "OpenAI",
+        "date": "2026-09-08",
+        "url": "https://openai.com/index/codex-quantum-computing-experiments/",
+        "title": "How GPT-5.6 Sol helps run quantum computing experiments",
+        "feed": "openai",
+        "math": false
+      },
+      {
+        "org": "OpenAI",
+        "date": "2026-09-08",
+        "url": "https://openai.com/index/navier-stokes-solution/",
+        "title": "On the Navier–Stokes Millennium Prize Problem",
+        "feed": "openai",
+        "math": true
+      },
+      {
+        "org": "OpenAI",
+        "date": "2026-09-06",
+        "url": "https://openai.com/index/research-acceleration-view-inside-openai/",
+        "title": "Research acceleration: The view inside OpenAI",
+        "feed": "openai",
+        "math": false
+      },
+      {
+        "org": "Anthropic",
+        "date": "2026-09-04",
+        "url": "https://www.anthropic.com/research/formalizing-fermats-last-theorem",
+        "title": "Formalizing Fermat's Last Theorem",
+        "feed": "science",
+        "math": true
+      },
+      {
+        "org": "OpenAI",
+        "date": "2026-08-31",
+        "url": "https://openai.com/index/supporting-california-bill-advance-ai-youth-safety/",
+        "title": "OpenAI supports California’s bill to advance youth AI safety",
+        "feed": "openai",
+        "math": false
+      },
+      {
+        "org": "OpenAI",
+        "date": "2026-08-26",
+        "url": "https://openai.com/index/loveholidays/",
+        "title": "How loveholidays is making everyone a builder with Codex",
+        "feed": "openai",
+        "math": false
+      },
+      {
+        "org": "OpenAI",
+        "date": "2026-08-25",
+        "url": "https://openai.com/index/the-full-stack-behind-abundant-intelligence/",
+        "title": "The full stack behind abundant intelligence",
+        "feed": "openai",
+        "math": false
+      },
+      {
+        "org": "深度求索",
+        "date": "2026-08-21",
+        "url": "https://api-docs.deepseek.com/zh-cn/updates/#%E6%97%B6%E9%97%B4-2026-08-21",
+        "title": "DeepSeek-V4-Flash-Vision-Exp 发布",
+        "feed": "deepseek",
+        "math": true
+      },
+      {
+        "org": "Google DeepMind",
+        "date": "2026-08-21",
+        "url": "https://deepmind.google/blog/from-atari-to-eve-online-building-on-15-years-of-ai-research-in-games/",
+        "title": "From Atari to EVE Online: Building on 15 Years of AI Research in Games",
+        "feed": "deepmind",
+        "math": false
+      },
+      {
+        "org": "智谱",
+        "date": "2026-08-19",
+        "url": "https://docs.bigmodel.cn/cn/update/new-releases#2026-08-19",
+        "title": "GLM-5.3 新一代旗舰模型上线",
+        "feed": "glm",
+        "math": false
+      },
+      {
+        "org": "Anthropic",
+        "date": "2026-08-18",
+        "url": "https://www.anthropic.com/research/Claude-accelerates-protein-design",
+        "title": "How Claude is accelerating protein design and analytical chemistry",
+        "feed": "science",
+        "math": false
+      },
+      {
+        "org": "Google DeepMind",
+        "date": "2026-08-12",
+        "url": "https://deepmind.google/blog/putting-sign-language-ai-into-users-hands/",
+        "title": "Putting sign language AI into users’ hands",
+        "feed": "deepmind",
+        "math": false
+      },
+      {
+        "org": "Anthropic",
+        "date": "2026-08-10",
+        "url": "https://www.anthropic.com/research/riemann-zeta",
+        "title": "Learning more about Claude's mathematical capabilities",
+        "feed": "science",
+        "math": true
+      },
+      {
+        "org": "OpenAI",
+        "date": "2026-08-07",
+        "url": "https://openai.com/index/hsp-gruppe/",
+        "title": "How HSP GRUPPE builds AI capabilities for tax advisory",
+        "feed": "openai",
+        "math": false
+      },
+      {
+        "org": "Google DeepMind",
+        "date": "2026-08-06",
+        "url": "https://deepmind.google/blog/weathernext-ai-model-achieves-breakthrough-in-forecasting-cyclones/",
+        "title": "WeatherNext: AI model achieves breakthrough in forecasting cyclones",
+        "feed": "deepmind",
+        "math": false
+      },
+      {
+        "org": "OpenAI",
+        "date": "2026-08-06",
+        "url": "https://openai.com/index/openai-and-apa-partner-to-advance-responsible-ai/",
+        "title": "Working with the American Psychological Association on youth mental health and A",
+        "feed": "openai",
+        "math": false
+      },
+      {
+        "org": "OpenAI",
+        "date": "2026-08-01",
+        "url": "https://openai.com/index/ten-advances-in-mathematics/",
+        "title": "Ten advances in mathematics and theoretical computer science",
+        "feed": "openai",
+        "math": true
+      },
+      {
+        "org": "OpenAI",
+        "date": "2026-07-31",
+        "url": "https://openai.com/index/advancing-responsible-ai-across-europe/",
+        "title": "Advancing responsible AI across Europe",
+        "feed": "openai",
+        "math": false
+      },
+      {
+        "org": "Google DeepMind",
+        "date": "2026-07-30",
+        "url": "https://deepmind.google/blog/gemini-robotics-er-2-powering-robotics-with-video-understanding-task-orchestration-and-multi-robot-collaboration/",
+        "title": "Gemini Robotics ER 2: powering robotics with video understanding, task orchestra",
+        "feed": "deepmind",
+        "math": false
+      },
+      {
+        "org": "OpenAI",
+        "date": "2026-07-29",
+        "url": "https://openai.com/index/chatgpt-for-academic-researchers/",
+        "title": "Accelerating scientific discovery with ChatGPT for Academic Researchers",
+        "feed": "openai",
+        "math": false
+      },
+      {
+        "org": "Google DeepMind",
+        "date": "2026-07-29",
+        "url": "https://deepmind.google/blog/were-launching-lyria-35-in-google-flow-music-with-advances-across-musicality-lyrics-vocals-and-creative-control/",
+        "title": "We’re launching Lyria 3.5 in Google Flow Music, with advances across musicality,",
+        "feed": "deepmind",
+        "math": false
+      },
+      {
+        "org": "OpenAI",
+        "date": "2026-07-28",
+        "url": "https://openai.com/index/scientific-computing-agentic-ai/",
+        "title": "Scientific computing in the age of agentic AI",
+        "feed": "openai",
+        "math": false
+      },
+      {
+        "org": "Google DeepMind",
+        "date": "2026-07-22",
+        "url": "https://deepmind.google/blog/accelerating-the-frontiers-of-scientific-discovery-googles-40m-commitment-to-the-genesis-mission/",
+        "title": "Accelerating the frontiers of scientific discovery: Google’s $40M commitment to ",
+        "feed": "deepmind",
+        "math": false
+      },
+      {
+        "org": "OpenAI",
+        "date": "2026-07-22",
+        "url": "https://openai.com/index/advancing-the-next-era-of-national-science/",
+        "title": "Advancing the next era of national science",
+        "feed": "openai",
+        "math": false
+      },
+      {
+        "org": "OpenAI",
+        "date": "2026-07-22",
+        "url": "https://openai.com/index/how-news-organizations-are-using-ai/",
+        "title": "How news organizations are using AI to advance their vital missions",
+        "feed": "openai",
+        "math": false
+      },
+      {
+        "org": "OpenAI",
+        "date": "2026-07-14",
+        "url": "https://openai.com/academy/chatgpt-work/how-data-science-teams-use-codex",
+        "title": "Data science workflows with ChatGPT",
+        "feed": "openai",
+        "math": false
+      },
+      {
+        "org": "OpenAI",
+        "date": "2026-07-10",
+        "url": "https://openai.com/academy/getting-started",
+        "title": "Getting started with ChatGPT",
+        "feed": "openai",
+        "math": false
+      },
+      {
+        "org": "OpenAI",
+        "date": "2026-06-30",
+        "url": "https://openai.com/index/introducing-genebench-pro/",
+        "title": "Introducing GeneBench-Pro",
+        "feed": "openai",
+        "math": false
+      },
+      {
+        "org": "OpenAI",
+        "date": "2026-06-23",
+        "url": "https://openai.com/index/gpt-5-immunology-mystery/",
+        "title": "How GPT-5 helped immunologist Derya Unutmaz solve a 3-year-old mystery",
+        "feed": "openai",
+        "math": false
+      },
+      {
+        "org": "OpenAI",
+        "date": "2026-06-23",
+        "url": "https://openai.com/index/omio/",
+        "title": "How Omio is building the future of conversational travel",
+        "feed": "openai",
+        "math": false
+      },
+      {
+        "org": "OpenAI",
+        "date": "2026-06-18",
+        "url": "https://openai.com/index/improving-health-intelligence-in-chatgpt/",
+        "title": "Improving health intelligence in ChatGPT",
+        "feed": "openai",
+        "math": false
+      },
+      {
+        "org": "OpenAI",
+        "date": "2026-06-18",
+        "url": "https://openai.com/index/diagnose-rare-childhood-diseases/",
+        "title": "Using AI to help physicians diagnose rare genetic diseases affecting children",
+        "feed": "openai",
+        "math": false
+      },
+      {
+        "org": "OpenAI",
+        "date": "2026-06-17",
+        "url": "https://openai.com/index/ai-chemist-improves-reaction/",
+        "title": "A near-autonomous AI chemist improves a challenging reaction in medicinal chemis",
+        "feed": "openai",
+        "math": false
+      },
+      {
+        "org": "OpenAI",
+        "date": "2026-06-17",
+        "url": "https://openai.com/index/introducing-life-sci-bench/",
+        "title": "Introducing LifeSciBench",
+        "feed": "openai",
+        "math": false
+      },
+      {
+        "org": "OpenAI",
+        "date": "2026-06-11",
+        "url": "https://openai.com/index/using-codex-to-simulate-black-holes/",
+        "title": "How an astrophysicist uses Codex to help simulate black holes",
+        "feed": "openai",
+        "math": false
+      },
+      {
+        "org": "Anthropic",
+        "date": "2026-06-08",
+        "url": "https://www.anthropic.com/research/agents-in-biology",
+        "title": "Paving the way for agents in biology",
+        "feed": "science",
+        "math": false
+      },
+      {
+        "org": "Anthropic",
+        "date": "2026-06-05",
+        "url": "https://www.anthropic.com/research/making-claude-a-chemist",
+        "title": "Making Claude a chemist",
+        "feed": "science",
+        "math": false
+      },
+      {
+        "org": "OpenAI",
+        "date": "2026-06-03",
+        "url": "https://openai.com/index/introducing-new-capabilities-to-gpt-rosalind/",
+        "title": "Introducing new capabilities to GPT-Rosalind",
+        "feed": "openai",
+        "math": false
+      },
+      {
+        "org": "OpenAI",
+        "date": "2026-06-02",
+        "url": "https://openai.com/index/codex-for-every-role-tool-workflow/",
+        "title": "Codex for every role, tool, and workflow",
+        "feed": "openai",
+        "math": false
+      },
+      {
+        "org": "OpenAI",
+        "date": "2026-05-29",
+        "url": "https://openai.com/index/braintrust/",
+        "title": "How Braintrust turns customer requests into code with Codex",
+        "feed": "openai",
+        "math": false
+      },
+      {
+        "org": "OpenAI",
+        "date": "2026-05-21",
+        "url": "https://openai.com/index/adventhealth/",
+        "title": "AdventHealth advances whole-person care with OpenAI",
+        "feed": "openai",
+        "math": false
+      },
+      {
+        "org": "OpenAI",
+        "date": "2026-05-20",
+        "url": "https://openai.com/index/model-disproves-discrete-geometry-conjecture/",
+        "title": "An OpenAI model has disproved a central conjecture in discrete geometry",
+        "feed": "openai",
+        "math": true
+      },
+      {
+        "org": "OpenAI",
+        "date": "2026-05-20",
+        "url": "https://openai.com/index/the-next-phase-of-education-for-countries/",
+        "title": "The next phase of OpenAI’s Education for Countries",
+        "feed": "openai",
+        "math": false
+      },
+      {
+        "org": "OpenAI",
+        "date": "2026-05-19",
+        "url": "https://openai.com/index/advancing-content-provenance/",
+        "title": "Advancing content provenance for a safer, more transparent AI ecosystem",
+        "feed": "openai",
+        "math": false
+      },
+      {
+        "org": "Google DeepMind",
+        "date": "2026-05-18",
+        "url": "https://deepmind.google/blog/fast-tracking-genetic-leads-to-reverse-cellular-aging/",
+        "title": "Fast-tracking genetic leads to reverse cellular aging",
+        "feed": "deepmind",
+        "math": false
+      },
+      {
+        "org": "Google DeepMind",
+        "date": "2026-05-17",
+        "url": "https://deepmind.google/blog/gemini-for-science-ai-experiments-and-tools-for-a-new-era-of-discovery/",
+        "title": "Gemini for Science: AI experiments and tools for a new era of discovery",
+        "feed": "deepmind",
+        "math": false
+      },
+      {
+        "org": "Google DeepMind",
+        "date": "2026-05-16",
+        "url": "https://deepmind.google/blog/accelerating-discovery-of-liver-disease-mechanisms/",
+        "title": "Accelerating discovery of liver disease mechanisms",
+        "feed": "deepmind",
+        "math": false
+      },
+      {
+        "org": "Google DeepMind",
+        "date": "2026-05-16",
+        "url": "https://deepmind.google/blog/finding-the-molecular-switches-behind-new-infectious-diseases/",
+        "title": "Finding the molecular switches behind new infectious diseases",
+        "feed": "deepmind",
+        "math": false
+      },
+      {
+        "org": "Google DeepMind",
+        "date": "2026-05-16",
+        "url": "https://deepmind.google/blog/opening-new-paths-in-aging-research/",
+        "title": "Opening new paths in aging research",
+        "feed": "deepmind",
+        "math": false
+      },
+      {
+        "org": "Google DeepMind",
+        "date": "2026-05-16",
+        "url": "https://deepmind.google/blog/uncovering-repurposed-medicines-to-fight-liver-fibrosis/",
+        "title": "Uncovering repurposed medicines to fight liver fibrosis",
+        "feed": "deepmind",
+        "math": false
+      },
+      {
+        "org": "Google DeepMind",
+        "date": "2026-05-16",
+        "url": "https://deepmind.google/blog/uniting-biological-toolkits-for-a-new-approach-to-als/",
+        "title": "Uniting biological toolkits for a new approach to ALS",
+        "feed": "deepmind",
+        "math": false
+      },
+      {
+        "org": "Google DeepMind",
+        "date": "2026-05-12",
+        "url": "https://deepmind.google/blog/co-scientist-a-multi-agent-ai-partner-to-accelerate-research/",
+        "title": "Co-Scientist: A multi-agent AI partner to accelerate research",
+        "feed": "deepmind",
+        "math": false
+      },
+      {
+        "org": "OpenAI",
+        "date": "2026-05-12",
+        "url": "https://openai.com/index/nvidia/",
+        "title": "How NVIDIA engineers and researchers build with Codex",
+        "feed": "openai",
+        "math": false
+      },
+      {
+        "org": "OpenAI",
+        "date": "2026-05-11",
+        "url": "https://openai.com/business/guides-and-resources/how-enterprises-are-scaling-ai",
+        "title": "How enterprises are scaling AI",
+        "feed": "openai",
+        "math": false
+      },
+      {
+        "org": "OpenAI",
+        "date": "2026-05-06",
+        "url": "https://openai.com/index/introducing-chatgpt-futures-class-of-2026/",
+        "title": "Introducing ChatGPT Futures: Class of 2026",
+        "feed": "openai",
+        "math": false
+      },
+      {
+        "org": "Anthropic",
+        "date": "2026-04-29",
+        "url": "https://www.anthropic.com/research/Evaluating-Claude-For-Bioinformatics-With-BioMysteryBench",
+        "title": "Evaluating Claude’s bioinformatics research capabilities with BioMysteryBench",
+        "feed": "science",
+        "math": false
+      },
+      {
+        "org": "Google DeepMind",
+        "date": "2026-04-27",
+        "url": "https://deepmind.google/blog/announcing-our-partnership-with-the-republic-of-korea/",
+        "title": "Announcing our partnership with the Republic of Korea",
+        "feed": "deepmind",
+        "math": false
+      },
+      {
+        "org": "OpenAI",
+        "date": "2026-04-22",
+        "url": "https://openai.com/index/making-chatgpt-better-for-clinicians/",
+        "title": "Making ChatGPT better for clinicians",
+        "feed": "openai",
+        "math": false
+      },
+      {
+        "org": "OpenAI",
+        "date": "2026-04-20",
+        "url": "https://openai.com/index/hyatt-advances-ai-with-chatgpt-enterprise/",
+        "title": "OpenAI helps Hyatt advance AI among colleagues",
+        "feed": "openai",
+        "math": false
+      },
+      {
+        "org": "OpenAI",
+        "date": "2026-04-16",
+        "url": "https://openai.com/index/introducing-gpt-rosalind/",
+        "title": "Introducing GPT-Rosalind for life sciences research",
+        "feed": "openai",
+        "math": false
+      },
+      {
+        "org": "OpenAI",
+        "date": "2026-04-14",
+        "url": "https://openai.com/index/scaling-trusted-access-for-cyber-defense/",
+        "title": "Trusted access for the next era of cyber defense",
+        "feed": "openai",
+        "math": false
+      },
+      {
+        "org": "OpenAI",
+        "date": "2026-04-08",
+        "url": "https://openai.com/index/introducing-child-safety-blueprint/",
+        "title": "Introducing the Child Safety Blueprint",
+        "feed": "openai",
+        "math": false
+      },
+      {
+        "org": "OpenAI",
+        "date": "2026-03-25",
+        "url": "https://openai.com/index/our-approach-to-the-model-spec/",
+        "title": "Inside our approach to the Model Spec",
+        "feed": "openai",
+        "math": false
+      },
+      {
+        "org": "OpenAI",
+        "date": "2026-03-24",
+        "url": "https://openai.com/index/powering-product-discovery-in-chatgpt/",
+        "title": "Powering product discovery in ChatGPT",
+        "feed": "openai",
+        "math": false
+      },
+      {
+        "org": "Anthropic",
+        "date": "2026-03-23",
+        "url": "https://www.anthropic.com/research/introducing-anthropic-science",
+        "title": "Introducing our Science Blog",
+        "feed": "science",
+        "math": false
+      },
+      {
+        "org": "Anthropic",
+        "date": "2026-03-23",
+        "url": "https://www.anthropic.com/research/long-running-claude",
+        "title": "Long-running Claude for scientific computing",
+        "feed": "science",
+        "math": false
+      },
+      {
+        "org": "Anthropic",
+        "date": "2026-03-23",
+        "url": "https://www.anthropic.com/research/vibe-physics",
+        "title": "Vibe physics: The AI grad student",
+        "feed": "science",
+        "math": false
+      },
+      {
+        "org": "OpenAI",
+        "date": "2026-03-10",
+        "url": "https://openai.com/index/new-ways-to-learn-math-and-science-in-chatgpt/",
+        "title": "New ways to learn math and science in ChatGPT",
+        "feed": "openai",
+        "math": true
+      },
+      {
+        "org": "OpenAI",
+        "date": "2026-02-26",
+        "url": "https://openai.com/index/pacific-northwest-national-laboratory/",
+        "title": "Pacific Northwest National Laboratory and OpenAI partner to accelerate federal p",
+        "feed": "openai",
+        "math": false
+      },
+      {
+        "org": "OpenAI",
+        "date": "2026-02-20",
+        "url": "https://openai.com/index/first-proof-submissions/",
+        "title": "Our First Proof submissions",
+        "feed": "openai",
+        "math": true
+      },
+      {
+        "org": "OpenAI",
+        "date": "2026-02-13",
+        "url": "https://openai.com/index/new-result-theoretical-physics/",
+        "title": "GPT-5.2 derives a new result in theoretical physics",
+        "feed": "openai",
+        "math": false
+      },
+      {
+        "org": "OpenAI",
+        "date": "2026-02-13",
+        "url": "https://openai.com/index/scaling-social-science-research/",
+        "title": "Scaling social science research",
+        "feed": "openai",
+        "math": false
+      },
+      {
+        "org": "OpenAI",
+        "date": "2026-02-03",
+        "url": "https://openai.com/index/sora-feed-philosophy/",
+        "title": "The Sora feed philosophy",
+        "feed": "openai",
+        "math": false
+      },
+      {
+        "org": "OpenAI",
+        "date": "2026-01-27",
+        "url": "https://openai.com/index/trustbank/",
+        "title": "TRUSTBANK uses AI agents to personalize Furusato Nozei gifts",
+        "feed": "openai",
+        "math": false
+      },
+      {
+        "org": "OpenAI",
+        "date": "2026-01-21",
+        "url": "https://openai.com/index/higgsfield/",
+        "title": "How Higgsfield turns simple ideas into cinematic social videos",
+        "feed": "openai",
+        "math": false
+      },
+      {
+        "org": "OpenAI",
+        "date": "2026-01-07",
+        "url": "https://openai.com/index/introducing-chatgpt-health/",
+        "title": "Introducing ChatGPT Health",
+        "feed": "openai",
+        "math": false
+      },
+      {
+        "org": "OpenAI",
+        "date": "2025-12-22",
+        "url": "https://openai.com/index/hardening-atlas-against-prompt-injection/",
+        "title": "Continuously hardening ChatGPT Atlas against prompt injection",
+        "feed": "openai",
+        "math": false
+      },
+      {
+        "org": "OpenAI",
+        "date": "2025-12-18",
+        "url": "https://openai.com/index/us-department-of-energy-collaboration/",
+        "title": "Deepening our collaboration with the U.S. Department of Energy",
+        "feed": "openai",
+        "math": false
+      },
+      {
+        "org": "OpenAI",
+        "date": "2025-12-18",
+        "url": "https://openai.com/index/updating-model-spec-with-teen-protections/",
+        "title": "Updating our Model Spec with teen protections",
+        "feed": "openai",
+        "math": false
+      },
+      {
+        "org": "OpenAI",
+        "date": "2025-12-17",
+        "url": "https://openai.com/index/developers-can-now-submit-apps-to-chatgpt/",
+        "title": "Developers can now submit apps to ChatGPT",
+        "feed": "openai",
+        "math": false
+      },
+      {
+        "org": "OpenAI",
+        "date": "2025-12-16",
+        "url": "https://openai.com/index/frontierscience/",
+        "title": "Evaluating AI’s ability to perform scientific research tasks",
+        "feed": "openai",
+        "math": false
+      },
+      {
+        "org": "OpenAI",
+        "date": "2025-12-16",
+        "url": "https://openai.com/business/guides-and-resources/staying-ahead-in-the-age-of-ai",
+        "title": "Staying ahead in the age of AI",
+        "feed": "openai",
+        "math": false
+      },
+      {
+        "org": "OpenAI",
+        "date": "2025-12-11",
+        "url": "https://openai.com/index/gpt-5-2-for-science-and-math/",
+        "title": "Advancing science and math with GPT-5.2",
+        "feed": "openai",
+        "math": true
+      },
+      {
+        "org": "OpenAI",
+        "date": "2025-12-11",
+        "url": "https://openai.com/index/podium/",
+        "title": "How Podium is arming 10,000+ SMBs with AI agents",
+        "feed": "openai",
+        "math": false
+      },
+      {
+        "org": "OpenAI",
+        "date": "2025-12-10",
+        "url": "https://openai.com/index/strengthening-cyber-resilience/",
+        "title": "Strengthening cyber resilience as AI capabilities advance",
+        "feed": "openai",
+        "math": false
+      },
+      {
+        "org": "OpenAI",
+        "date": "2025-12-03",
+        "url": "https://openai.com/index/openai-to-acquire-neptune/",
+        "title": "OpenAI to acquire Neptune",
+        "feed": "openai",
+        "math": false
+      }
+    ],
+    "status": [
+      {
+        "id": "qup",
+        "good": true,
+        "count": 8
+      },
+      {
+        "id": "research",
+        "good": true,
+        "count": 15
+      },
+      {
+        "id": "science",
+        "good": true,
+        "count": 23
+      }
+    ]
+  },
   "radar": {
     "start": "2027-01-02",
     "checked": "2027-01-02",
@@ -3523,22 +4886,22 @@
       {
         "channel": "Google 新闻",
         "type": "报道",
-        "title": "安徽卫视全AI跨年晚会上了热搜，再热闹终究缺点人味儿 - 北京日报",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcDFWN0RtSlVYd3lJLWZOZ1I1NUdJbmppN0pIRFFVSk9pbXNVVHdIbExocm9zQlN1WGJQLTJXd2ZWNEZ1Y2ZQWm1MWlZVZnlRZDA2U3l6MDRvdnRDYjkzMWxmNk9LR0VEeGs0Z0ZhTUFzWC1rUGktX0Q0THJqRlpaYg?oc=5",
-        "date": "2027-01-02",
-        "first": "2027-01-02",
-        "last": "2027-01-02",
-        "author": "北京日报"
-      },
-      {
-        "channel": "Google 新闻",
-        "type": "报道",
         "title": "当主持人、演员、观众全都是AI…… | 风向标工作室 - 新京报",
         "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5mMlUxbGJoNjFxNnlfVXdpbFBhWWloNXFjRWRNd280enBmU2tmWHFnVzVoVURFellITHpyX1hsOHBzdDVmSURISXJ2YkVVZTV6eGFGOGQ0SXRTVmNzbzB4M0hsM0U?oc=5",
         "date": "2027-01-02",
         "first": "2027-01-02",
         "last": "2027-01-02",
         "author": "新京报"
+      },
+      {
+        "channel": "Google 新闻",
+        "type": "报道",
+        "title": "安徽卫视全AI跨年晚会上了热搜，再热闹终究缺点人味儿 - 北京日报",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcDFWN0RtSlVYd3lJLWZOZ1I1NUdJbmppN0pIRFFVSk9pbXNVVHdIbExocm9zQlN1WGJQLTJXd2ZWNEZ1Y2ZQWm1MWlZVZnlRZDA2U3l6MDRvdnRDYjkzMWxmNk9LR0VEeGs0Z0ZhTUFzWC1rUGktX0Q0THJqRlpaYg?oc=5",
+        "date": "2027-01-02",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "author": "北京日报"
       },
       {
         "channel": "IT之家",
@@ -3579,7 +4942,7 @@
         "first": "2027-01-02",
         "last": "2027-01-02",
         "discussion": "https://news.ycombinator.com/item?id=51146328",
-        "value": 534,
+        "value": 537,
         "unit": "积分"
       },
       {
@@ -3591,7 +4954,7 @@
         "first": "2027-01-02",
         "last": "2027-01-02",
         "discussion": "https://news.ycombinator.com/item?id=51147014",
-        "value": 503,
+        "value": 508,
         "unit": "积分"
       },
       {
@@ -3825,7 +5188,7 @@
         "first": "2027-01-02",
         "last": "2027-01-02",
         "discussion": "https://news.ycombinator.com/item?id=51136885",
-        "value": 1109,
+        "value": 1110,
         "unit": "积分"
       },
       {
@@ -4063,12 +5426,12 @@
       {
         "channel": "Google 新闻",
         "type": "报道",
-        "title": "腾讯WorkBuddy打开AI办公新入口 - 21财经",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOakhYSS1tbjMtOHdCZlNTOVZKSkNneTE5bV9XOWJJbG1qUnBLQXp0UXJ6dVFQQVpBV3dzaWZOaWNpVXAySDZPRXNIUDM3T2hxN1U0OExUWGFtdFZJd2d4SDlsY1NxdXZJN2w1d1BjX1JfeDk3SnRGT2Q1TTZKM0l5VlRMT2d4eDhSWjRseA?oc=5",
+        "title": "AI时代最稀缺的能力，不是“会生成”而是“会检验” - 新京报",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE56TURxenBMdTFaNi13QUFiVUpub1hZcmdKemlBUThoLXMzYUZ4R2l0Q3F4ZFdSTzhfdlJmQkpfemRHWTdHSUJlUE5uU0xFMVdGWWdNRlQ1b0VDYnUzQkM0Ti1PcFY?oc=5",
         "date": "2026-12-31",
         "first": "2027-01-02",
         "last": "2027-01-02",
-        "author": "21财经"
+        "author": "新京报"
       },
       {
         "channel": "Google 新闻",
@@ -4093,16 +5456,6 @@
       {
         "channel": "Google 新闻",
         "type": "报道",
-        "title": "AI时代最稀缺的能力，不是“会生成”而是“会检验” - 新京报",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE56TURxenBMdTFaNi13QUFiVUpub1hZcmdKemlBUThoLXMzYUZ4R2l0Q3F4ZFdSTzhfdlJmQkpfemRHWTdHSUJlUE5uU0xFMVdGWWdNRlQ1b0VDYnUzQkM0Ti1PcFY?oc=5",
-        "date": "2026-12-31",
-        "first": "2027-01-02",
-        "last": "2027-01-02",
-        "author": "新京报"
-      },
-      {
-        "channel": "Google 新闻",
-        "type": "报道",
         "title": "吉视传媒：打造本土精品视听IP “AI尚吉林”首批三部作品启动漫剧转化 - 东方财富",
         "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1TU1F5Q3dzUW5iNUVlazZUYVc0TEpPN2ZjdU5FOTJRUUpVejgyc29lOUI5NUNWTHlhT1E2MU5JeEFHZU5oR0tLNnZoQjBOREVydXFyNjFnRDhJblItSUhScDIwRGRVdw?oc=5",
         "date": "2026-12-31",
@@ -4110,6 +5463,16 @@
         "last": "2027-01-02",
         "author": "东方财富",
         "example": true
+      },
+      {
+        "channel": "Google 新闻",
+        "type": "报道",
+        "title": "腾讯WorkBuddy打开AI办公新入口 - 21财经",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOakhYSS1tbjMtOHdCZlNTOVZKSkNneTE5bV9XOWJJbG1qUnBLQXp0UXJ6dVFQQVpBV3dzaWZOaWNpVXAySDZPRXNIUDM3T2hxN1U0OExUWGFtdFZJd2d4SDlsY1NxdXZJN2w1d1BjX1JfeDk3SnRGT2Q1TTZKM0l5VlRMT2d4eDhSWjRseA?oc=5",
+        "date": "2026-12-31",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "author": "21财经"
       },
       {
         "channel": "Google 新闻",
@@ -4316,6 +5679,16 @@
       {
         "channel": "Google 新闻",
         "type": "报道",
+        "title": "2026，触摸AI的脉动 - 新华网",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSzMtSGRzV0E1Vk5XSWZld2xITjJEeU5CT1pZRTlwWmQtb1ZZZDJFUVlKOUNwUmcxWjl2emVxd3ZoWVJoem1mWmZTMEpBVU43UXFNQzRpNmV3NUdWbHQ2RTc5bXUxX2NrVFdza0RNY01OUWRMQ3FHaXJqaU9IbGVCbWJB?oc=5",
+        "date": "2026-12-30",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "author": "新华网"
+      },
+      {
+        "channel": "Google 新闻",
+        "type": "报道",
         "title": "现实版AI大劫案：17小时数百笔转账，1800万现金丢失 - 21财经",
         "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRmxOWUlmRFZsUXVfYkNqcE0zdWk5QmhVaGNYenlhM1VHSGgtMElUZmsyeXFXUFdPOFhrcjgwSHdsLWlXVV96V2E3Qms4aldPekRnc0gzZEs2RTZ5MnhETkptRGZuS1M5NmoxVlF2b0JITTdHeVB4SThnSTcweTNxbjM3Q3RwWElqWjZtXw?oc=5",
         "date": "2026-12-30",
@@ -4326,22 +5699,22 @@
       {
         "channel": "Google 新闻",
         "type": "报道",
-        "title": "AI产业强劲拉动全球投资贸易 - 新华网",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5VNEhMQzVjbnh6OFNscGtBUTlLTDlxc3lQdUxqRGwtOExEazNXTDdWYXczQmpOb1k4T0dTZnJCMnYyejZOdFdwaE9abFo2enp1ajRhUWtLYTF2WUdMLVlrQzZDTUZhTjlHdVRnZWRSTmdJMmROLWVpR0dWTGc?oc=5",
-        "date": "2026-12-30",
-        "first": "2027-01-02",
-        "last": "2027-01-02",
-        "author": "新华网"
-      },
-      {
-        "channel": "Google 新闻",
-        "type": "报道",
         "title": "AI 时代，我们该如何守住人类的主体性 - InfoQ.cn",
         "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5DMnRfYkx3UWo2Zk5mdnRwNklxeVhlajhFSnpGMjdkLVY1ZEh5YjZGSGZqMTkwRVNObWtHdHBrYTNrdUMxbWVGUVhUdzJJeFo0UzZnQXgtZjFoMFV6alE?oc=5",
         "date": "2026-12-30",
         "first": "2027-01-02",
         "last": "2027-01-02",
         "author": "InfoQ.cn"
+      },
+      {
+        "channel": "Google 新闻",
+        "type": "报道",
+        "title": "AI产业强劲拉动全球投资贸易 - 新华网",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5VNEhMQzVjbnh6OFNscGtBUTlLTDlxc3lQdUxqRGwtOExEazNXTDdWYXczQmpOb1k4T0dTZnJCMnYyejZOdFdwaE9abFo2enp1ajRhUWtLYTF2WUdMLVlrQzZDTUZhTjlHdVRnZWRSTmdJMmROLWVpR0dWTGc?oc=5",
+        "date": "2026-12-30",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "author": "新华网"
       },
       {
         "channel": "Google 新闻",
@@ -4516,26 +5889,6 @@
       {
         "channel": "Google 新闻",
         "type": "报道",
-        "title": "问路2027：AI行业的9个前瞻性共识 - 36Kr",
-        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5Jc1FNc2w2WkVNQTZReTVVZmU5V3hadGxURTM0OWl3NE5EczRpdXUwbS1QVEpnN19xSE5VYWF4NDVqc0duYlNBSWQ0endGQQ?oc=5",
-        "date": "2026-12-30",
-        "first": "2027-01-02",
-        "last": "2027-01-02",
-        "author": "36Kr"
-      },
-      {
-        "channel": "Google 新闻",
-        "type": "报道",
-        "title": "2026，触摸AI的脉动 - 新华网",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSzMtSGRzV0E1Vk5XSWZld2xITjJEeU5CT1pZRTlwWmQtb1ZZZDJFUVlKOUNwUmcxWjl2emVxd3ZoWVJoem1mWmZTMEpBVU43UXFNQzRpNmV3NUdWbHQ2RTc5bXUxX2NrVFdza0RNY01OUWRMQ3FHaXJqaU9IbGVCbWJB?oc=5",
-        "date": "2026-12-30",
-        "first": "2027-01-02",
-        "last": "2027-01-02",
-        "author": "新华网"
-      },
-      {
-        "channel": "Google 新闻",
-        "type": "报道",
         "title": "大睡还是学AI？Personal Agent给出第三种答案丨Y-Talk「歪说」第4期 - 21财经",
         "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYkpDRXpIU0JPWGI2UFMzbENZelZYOVpqVUk0d0ZFZ2NOVDBnRDdhd082ZGhkREVWdU1xa1JPWlY2M2NhbktkekU4TzFRdWpaRS1nSzZuUVZLMW82NWU5V0RERV80RXdzYUNWWmVhbVhlaTVXc2w2ZHBJV3RpdXlRX1FhQUZ5bzRhQ01NWg?oc=5",
         "date": "2026-12-30",
@@ -4546,6 +5899,16 @@
           "name": "agent",
           "count": 10
         }
+      },
+      {
+        "channel": "Google 新闻",
+        "type": "报道",
+        "title": "问路2027：AI行业的9个前瞻性共识 - 36Kr",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5Jc1FNc2w2WkVNQTZReTVVZmU5V3hadGxURTM0OWl3NE5EczRpdXUwbS1QVEpnN19xSE5VYWF4NDVqc0duYlNBSWQ0endGQQ?oc=5",
+        "date": "2026-12-30",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "author": "36Kr"
       },
       {
         "channel": "Google 新闻",
@@ -5137,16 +6500,6 @@
         "author": "36Kr"
       },
       {
-        "channel": "Google 新闻",
-        "type": "报道",
-        "title": "科技巨头加码、机器人进实验室，AI制药进入闭环竞速 - 21财经",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQndLNTFVUGFSbjJSZFdkbEg2d1VKZHhOUDN4WGROaFcxbVZ5cEdQSGhNbUU2WGh2NkVqWkdScDJzNHozb0RUOHNYZXBBVjU3bFNvaFBCdmNWNG5mSnVDUmlzYmNtcl8zVjVlbW9kMjNNaW93OXBnLVdfNTBySXhnM1hsYw?oc=5",
-        "date": "2026-12-29",
-        "first": "2027-01-02",
-        "last": "2027-01-02",
-        "author": "21财经"
-      },
-      {
         "channel": "Google",
         "type": "官方",
         "title": "The latest AI news we announced in December 2026",
@@ -5163,6 +6516,16 @@
         "date": "2026-12-29",
         "first": "2027-01-02",
         "last": "2027-01-02"
+      },
+      {
+        "channel": "Google 新闻",
+        "type": "报道",
+        "title": "科技巨头加码、机器人进实验室，AI制药进入闭环竞速 - 21财经",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQndLNTFVUGFSbjJSZFdkbEg2d1VKZHhOUDN4WGROaFcxbVZ5cEdQSGhNbUU2WGh2NkVqWkdScDJzNHozb0RUOHNYZXBBVjU3bFNvaFBCdmNWNG5mSnVDUmlzYmNtcl8zVjVlbW9kMjNNaW93OXBnLVdfNTBySXhnM1hsYw?oc=5",
+        "date": "2026-12-29",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "author": "21财经"
       },
       {
         "channel": "Google 新闻",
@@ -8038,7 +9401,7 @@
         "name": "agent",
         "ids": [
           1,
-          138,
+          137,
           146,
           226,
           238,
@@ -8462,6 +9825,50 @@
           "channel": "Hacker News",
           "type": "讨论",
           "open": true
+        },
+        {
+          "title": "Claude's new constitution",
+          "url": "https://www.anthropic.com/news/claude-new-constitution",
+          "date": "2026-01-21",
+          "value": 579,
+          "unit": "积分",
+          "discussion": "https://news.ycombinator.com/item?id=46707572",
+          "channel": "Hacker News",
+          "type": "讨论",
+          "signal": "原始来源回查"
+        },
+        {
+          "title": "How AI assistance impacts the formation of coding skills",
+          "url": "https://www.anthropic.com/research/AI-assistance-coding-skills",
+          "date": "2026-01-30",
+          "value": 482,
+          "unit": "积分",
+          "discussion": "https://news.ycombinator.com/item?id=46820924",
+          "channel": "Hacker News",
+          "type": "讨论",
+          "signal": "原始来源回查"
+        },
+        {
+          "title": "Unrolling the Codex agent loop",
+          "url": "https://openai.com/index/unrolling-the-codex-agent-loop/",
+          "date": "2026-01-23",
+          "value": 456,
+          "unit": "积分",
+          "discussion": "https://news.ycombinator.com/item?id=46737630",
+          "channel": "Hacker News",
+          "type": "讨论",
+          "signal": "原始来源回查"
+        },
+        {
+          "title": "ChatGPT Health",
+          "url": "https://openai.com/index/introducing-chatgpt-health/",
+          "date": "2026-01-07",
+          "value": 438,
+          "unit": "积分",
+          "discussion": "https://news.ycombinator.com/item?id=46531280",
+          "channel": "Hacker News",
+          "type": "讨论",
+          "signal": "原始来源回查"
         }
       ],
       "2026-02": [
@@ -8776,6 +10183,94 @@
           "channel": "Hacker News",
           "type": "讨论",
           "open": true
+        },
+        {
+          "title": "Claude Sonnet 4.6",
+          "url": "https://www.anthropic.com/news/claude-sonnet-4-6",
+          "date": "2026-02-17",
+          "value": 1346,
+          "unit": "积分",
+          "discussion": "https://news.ycombinator.com/item?id=47050488",
+          "channel": "Hacker News",
+          "type": "讨论",
+          "signal": "原始来源回查"
+        },
+        {
+          "title": "Statement on the comments from Secretary of War Pete Hegseth",
+          "url": "https://www.anthropic.com/news/statement-comments-secretary-war",
+          "date": "2026-02-28",
+          "value": 1170,
+          "unit": "积分",
+          "discussion": "https://news.ycombinator.com/item?id=47188697",
+          "channel": "Hacker News",
+          "type": "讨论",
+          "signal": "原始来源回查"
+        },
+        {
+          "title": "GPT‑5.3‑Codex‑Spark",
+          "url": "https://openai.com/index/introducing-gpt-5-3-codex-spark/",
+          "date": "2026-02-12",
+          "value": 890,
+          "unit": "积分",
+          "discussion": "https://news.ycombinator.com/item?id=46992553",
+          "channel": "Hacker News",
+          "type": "讨论",
+          "signal": "原始来源回查"
+        },
+        {
+          "title": "The Codex App",
+          "url": "https://openai.com/index/introducing-the-codex-app/",
+          "date": "2026-02-02",
+          "value": 805,
+          "unit": "积分",
+          "discussion": "https://news.ycombinator.com/item?id=46859054",
+          "channel": "Hacker News",
+          "type": "讨论",
+          "signal": "原始来源回查"
+        },
+        {
+          "title": "Gemini 3.1 Pro",
+          "url": "https://deepmind.google/models/model-cards/gemini-3-1-pro/",
+          "date": "2026-02-19",
+          "value": 612,
+          "unit": "积分",
+          "discussion": "https://news.ycombinator.com/item?id=47075318",
+          "channel": "Hacker News",
+          "type": "讨论",
+          "signal": "原始来源回查"
+        },
+        {
+          "title": "GPT-5.2 derives a new result in theoretical physics",
+          "url": "https://openai.com/index/new-result-theoretical-physics/",
+          "date": "2026-02-13",
+          "value": 574,
+          "unit": "积分",
+          "discussion": "https://news.ycombinator.com/item?id=47006594",
+          "channel": "Hacker News",
+          "type": "讨论",
+          "signal": "原始来源回查"
+        },
+        {
+          "title": "Claude is a space to think",
+          "url": "https://www.anthropic.com/news/claude-is-a-space-to-think",
+          "date": "2026-02-04",
+          "value": 493,
+          "unit": "积分",
+          "discussion": "https://news.ycombinator.com/item?id=46884883",
+          "channel": "Hacker News",
+          "type": "讨论",
+          "signal": "原始来源回查"
+        },
+        {
+          "title": "Anthropic raises $30B in Series G funding at $380B post-money valuation",
+          "url": "https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation",
+          "date": "2026-02-12",
+          "value": 446,
+          "unit": "积分",
+          "discussion": "https://news.ycombinator.com/item?id=46993345",
+          "channel": "Hacker News",
+          "type": "讨论",
+          "signal": "原始来源回查"
         }
       ],
       "2026-03": [
@@ -9066,6 +10561,39 @@
           "channel": "Hacker News",
           "type": "讨论",
           "open": true
+        },
+        {
+          "title": "Where things stand with the Department of War",
+          "url": "https://www.anthropic.com/news/where-stand-department-war",
+          "date": "2026-03-06",
+          "value": 630,
+          "unit": "积分",
+          "discussion": "https://news.ycombinator.com/item?id=47269263",
+          "channel": "Hacker News",
+          "type": "讨论",
+          "signal": "原始来源回查"
+        },
+        {
+          "title": "Hardening Firefox with Anthropic's Red Team",
+          "url": "https://www.anthropic.com/news/mozilla-firefox-security",
+          "date": "2026-03-06",
+          "value": 629,
+          "unit": "积分",
+          "discussion": "https://news.ycombinator.com/item?id=47273854",
+          "channel": "Hacker News",
+          "type": "讨论",
+          "signal": "原始来源回查"
+        },
+        {
+          "title": "TurboQuant: Redefining AI efficiency with extreme compression",
+          "url": "https://research.google/blog/turboquant-redefining-ai-efficiency-with-extreme-compression/",
+          "date": "2026-03-25",
+          "value": 576,
+          "unit": "积分",
+          "discussion": "https://news.ycombinator.com/item?id=47513475",
+          "channel": "Hacker News",
+          "type": "讨论",
+          "signal": "原始来源回查"
         }
       ],
       "2026-04": [
@@ -9368,6 +10896,83 @@
           "channel": "Hacker News",
           "type": "讨论",
           "open": true
+        },
+        {
+          "title": "Claude Opus 4.7",
+          "url": "https://www.anthropic.com/news/claude-opus-4-7",
+          "date": "2026-04-16",
+          "value": 1959,
+          "unit": "积分",
+          "discussion": "https://news.ycombinator.com/item?id=47793411",
+          "channel": "Hacker News",
+          "type": "讨论",
+          "signal": "原始来源回查"
+        },
+        {
+          "title": "Google releases Gemma 4 open models",
+          "url": "https://deepmind.google/models/gemma/gemma-4/",
+          "date": "2026-04-02",
+          "value": 1812,
+          "unit": "积分",
+          "discussion": "https://news.ycombinator.com/item?id=47616361",
+          "channel": "Hacker News",
+          "type": "讨论",
+          "signal": "原始来源回查"
+        },
+        {
+          "title": "Claude Design",
+          "url": "https://www.anthropic.com/news/claude-design-anthropic-labs",
+          "date": "2026-04-17",
+          "value": 1235,
+          "unit": "积分",
+          "discussion": "https://news.ycombinator.com/item?id=47806725",
+          "channel": "Hacker News",
+          "type": "讨论",
+          "signal": "原始来源回查"
+        },
+        {
+          "title": "Where the goblins came from",
+          "url": "https://openai.com/index/where-the-goblins-came-from/",
+          "date": "2026-04-30",
+          "value": 1072,
+          "unit": "积分",
+          "discussion": "https://news.ycombinator.com/item?id=47957688",
+          "channel": "Hacker News",
+          "type": "讨论",
+          "signal": "原始来源回查"
+        },
+        {
+          "title": "Codex for almost everything",
+          "url": "https://openai.com/index/codex-for-almost-everything/",
+          "date": "2026-04-16",
+          "value": 1001,
+          "unit": "积分",
+          "discussion": "https://news.ycombinator.com/item?id=47796469",
+          "channel": "Hacker News",
+          "type": "讨论",
+          "signal": "原始来源回查"
+        },
+        {
+          "title": "An update on recent Claude Code quality reports",
+          "url": "https://www.anthropic.com/engineering/april-23-postmortem",
+          "date": "2026-04-23",
+          "value": 942,
+          "unit": "积分",
+          "discussion": "https://news.ycombinator.com/item?id=47878905",
+          "channel": "Hacker News",
+          "type": "讨论",
+          "signal": "原始来源回查"
+        },
+        {
+          "title": "Kimi K2.6: Advancing open-source coding",
+          "url": "https://www.kimi.com/blog/kimi-k2-6",
+          "date": "2026-04-20",
+          "value": 710,
+          "unit": "积分",
+          "discussion": "https://news.ycombinator.com/item?id=47835735",
+          "channel": "Hacker News",
+          "type": "讨论",
+          "signal": "原始来源回查"
         }
       ],
       "2026-05": [
@@ -9658,6 +11263,83 @@
           "channel": "Hacker News",
           "type": "讨论",
           "open": true
+        },
+        {
+          "title": "An OpenAI model has disproved a central conjecture in discrete geometry",
+          "url": "https://openai.com/index/model-disproves-discrete-geometry-conjecture/",
+          "date": "2026-05-20",
+          "value": 1429,
+          "unit": "积分",
+          "discussion": "https://news.ycombinator.com/item?id=48212493",
+          "channel": "Hacker News",
+          "type": "讨论",
+          "signal": "原始来源回查"
+        },
+        {
+          "title": "Project Glasswing: An Initial Update",
+          "url": "https://www.anthropic.com/research/glasswing-initial-update",
+          "date": "2026-05-22",
+          "value": 561,
+          "unit": "积分",
+          "discussion": "https://news.ycombinator.com/item?id=48240419",
+          "channel": "Hacker News",
+          "type": "讨论",
+          "signal": "原始来源回查"
+        },
+        {
+          "title": "Claude for Small Business",
+          "url": "https://www.anthropic.com/news/claude-for-small-business",
+          "date": "2026-05-14",
+          "value": 541,
+          "unit": "积分",
+          "discussion": "https://news.ycombinator.com/item?id=48130950",
+          "channel": "Hacker News",
+          "type": "讨论",
+          "signal": "原始来源回查"
+        },
+        {
+          "title": "Anthropic acquires Stainless",
+          "url": "https://www.anthropic.com/news/anthropic-acquires-stainless",
+          "date": "2026-05-18",
+          "value": 531,
+          "unit": "积分",
+          "discussion": "https://news.ycombinator.com/item?id=48182281",
+          "channel": "Hacker News",
+          "type": "讨论",
+          "signal": "原始来源回查"
+        },
+        {
+          "title": "Higher usage limits for Claude and a compute deal with SpaceX",
+          "url": "https://www.anthropic.com/news/higher-limits-spacex",
+          "date": "2026-05-06",
+          "value": 512,
+          "unit": "积分",
+          "discussion": "https://news.ycombinator.com/item?id=48037986",
+          "channel": "Hacker News",
+          "type": "讨论",
+          "signal": "原始来源回查"
+        },
+        {
+          "title": "How OpenAI delivers low-latency voice AI at scale",
+          "url": "https://openai.com/index/delivering-low-latency-voice-ai-at-scale/",
+          "date": "2026-05-04",
+          "value": 510,
+          "unit": "积分",
+          "discussion": "https://news.ycombinator.com/item?id=48013919",
+          "channel": "Hacker News",
+          "type": "讨论",
+          "signal": "原始来源回查"
+        },
+        {
+          "title": "Codex is now in the ChatGPT mobile app",
+          "url": "https://openai.com/index/work-with-codex-from-anywhere/",
+          "date": "2026-05-14",
+          "value": 486,
+          "unit": "积分",
+          "discussion": "https://news.ycombinator.com/item?id=48140529",
+          "channel": "Hacker News",
+          "type": "讨论",
+          "signal": "原始来源回查"
         }
       ],
       "2026-06": [
@@ -9948,6 +11630,61 @@
           "channel": "Hacker News",
           "type": "讨论",
           "open": true
+        },
+        {
+          "title": "Claude Sonnet 5",
+          "url": "https://www.anthropic.com/news/claude-sonnet-5",
+          "date": "2026-06-30",
+          "value": 1266,
+          "unit": "积分",
+          "discussion": "https://news.ycombinator.com/item?id=48736605",
+          "channel": "Hacker News",
+          "type": "讨论",
+          "signal": "原始来源回查"
+        },
+        {
+          "title": "Previewing GPT‑5.6 Sol: a next-generation model",
+          "url": "https://openai.com/index/previewing-gpt-5-6-sol/",
+          "date": "2026-06-26",
+          "value": 1139,
+          "unit": "积分",
+          "discussion": "https://news.ycombinator.com/item?id=48689028",
+          "channel": "Hacker News",
+          "type": "讨论",
+          "signal": "原始来源回查"
+        },
+        {
+          "title": "When AI Builds Itself: Our progress toward recursive self-improvement",
+          "url": "https://www.anthropic.com/institute/recursive-self-improvement",
+          "date": "2026-06-04",
+          "value": 534,
+          "unit": "积分",
+          "discussion": "https://news.ycombinator.com/item?id=48400842",
+          "channel": "Hacker News",
+          "type": "讨论",
+          "signal": "原始来源回查"
+        },
+        {
+          "title": "Anthropic confidentially submits draft S-1 to the SEC",
+          "url": "https://www.anthropic.com/news/confidential-draft-s1-sec",
+          "date": "2026-06-01",
+          "value": 530,
+          "unit": "积分",
+          "discussion": "https://news.ycombinator.com/item?id=48358646",
+          "channel": "Hacker News",
+          "type": "讨论",
+          "signal": "原始来源回查"
+        },
+        {
+          "title": "Nano Banana 2 Lite",
+          "url": "https://deepmind.google/models/gemini-image/flash-lite/",
+          "date": "2026-06-30",
+          "value": 435,
+          "unit": "积分",
+          "discussion": "https://news.ycombinator.com/item?id=48735444",
+          "channel": "Hacker News",
+          "type": "讨论",
+          "signal": "原始来源回查"
         }
       ],
       "2026-07": [
@@ -10250,6 +11987,105 @@
           "channel": "Hacker News",
           "type": "讨论",
           "open": true
+        },
+        {
+          "title": "OpenAI and Hugging Face address security incident during model evaluation",
+          "url": "https://openai.com/index/hugging-face-model-evaluation-security-incident/",
+          "date": "2026-07-21",
+          "value": 1632,
+          "unit": "积分",
+          "discussion": "https://news.ycombinator.com/item?id=48997548",
+          "channel": "Hacker News",
+          "type": "讨论",
+          "signal": "原始来源回查"
+        },
+        {
+          "title": "Our position on open-weights models",
+          "url": "https://www.anthropic.com/news/position-open-weights-models",
+          "date": "2026-07-27",
+          "value": 1180,
+          "unit": "积分",
+          "discussion": "https://news.ycombinator.com/item?id=49076057",
+          "channel": "Hacker News",
+          "type": "讨论",
+          "signal": "原始来源回查"
+        },
+        {
+          "title": "For first time, a cell built from scratch grows and divides",
+          "url": "https://www.quantamagazine.org/for-the-first-time-a-cell-built-from-scratch-grows-and-divides-20260701/",
+          "date": "2026-07-01",
+          "value": 957,
+          "unit": "积分",
+          "discussion": "https://news.ycombinator.com/item?id=48747304",
+          "channel": "Hacker News",
+          "type": "讨论",
+          "signal": "原始来源回查"
+        },
+        {
+          "title": "GPT‑Live",
+          "url": "https://openai.com/index/introducing-gpt-live/",
+          "date": "2026-07-08",
+          "value": 750,
+          "unit": "积分",
+          "discussion": "https://news.ycombinator.com/item?id=48834405",
+          "channel": "Hacker News",
+          "type": "讨论",
+          "signal": "原始来源回查"
+        },
+        {
+          "title": "Kimi Work",
+          "url": "https://www.kimi.com/products/kimi-work",
+          "date": "2026-07-20",
+          "value": 678,
+          "unit": "积分",
+          "discussion": "https://news.ycombinator.com/item?id=48981703",
+          "channel": "Hacker News",
+          "type": "讨论",
+          "signal": "原始来源回查"
+        },
+        {
+          "title": "Gemini Robotics 2 brings whole body intelligence to robots",
+          "url": "https://deepmind.google/blog/gemini-robotics-2-brings-whole-body-intelligence-to-robots/",
+          "date": "2026-07-30",
+          "value": 620,
+          "unit": "积分",
+          "discussion": "https://news.ycombinator.com/item?id=49111237",
+          "channel": "Hacker News",
+          "type": "讨论",
+          "signal": "原始来源回查"
+        },
+        {
+          "title": "Advancing the price-performance frontier with GPT‑5.6",
+          "url": "https://openai.com/index/advancing-the-price-performance-frontier-with-gpt-5-6/",
+          "date": "2026-07-30",
+          "value": 610,
+          "unit": "积分",
+          "discussion": "https://news.ycombinator.com/item?id=49112867",
+          "channel": "Hacker News",
+          "type": "讨论",
+          "signal": "原始来源回查"
+        },
+        {
+          "title": "Kimi K3-256k",
+          "url": "https://www.kimi.com/code/docs/en/kimi-code/models",
+          "date": "2026-07-29",
+          "value": 492,
+          "unit": "积分",
+          "discussion": "https://news.ycombinator.com/item?id=49101852",
+          "channel": "Hacker News",
+          "type": "讨论",
+          "signal": "原始来源回查"
+        },
+        {
+          "title": "A global workspace in language models",
+          "url": "https://www.anthropic.com/research/global-workspace",
+          "date": "2026-07-06",
+          "value": 467,
+          "unit": "积分",
+          "discussion": "https://news.ycombinator.com/item?id=48808002",
+          "channel": "Hacker News",
+          "type": "讨论",
+          "signal": "原始来源回查"
         }
       ],
       "2026-08": [
@@ -10528,6 +12364,50 @@
           "channel": "Hacker News",
           "type": "讨论",
           "open": true
+        },
+        {
+          "title": "Our decision on Cursor following its acquisition by SpaceX",
+          "url": "https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex/",
+          "date": "2026-08-29",
+          "value": 852,
+          "unit": "积分",
+          "discussion": "https://news.ycombinator.com/item?id=49486172",
+          "channel": "Hacker News",
+          "type": "讨论",
+          "signal": "原始来源回查"
+        },
+        {
+          "title": "DeepSeek Harness developer preview",
+          "url": "https://deepseek.com/harness/en/",
+          "date": "2026-08-13",
+          "value": 747,
+          "unit": "积分",
+          "discussion": "https://news.ycombinator.com/item?id=49285244",
+          "channel": "Hacker News",
+          "type": "讨论",
+          "signal": "原始来源回查"
+        },
+        {
+          "title": "Ten advances in mathematics and theoretical computer science",
+          "url": "https://openai.com/index/ten-advances-in-mathematics/",
+          "date": "2026-08-03",
+          "value": 632,
+          "unit": "积分",
+          "discussion": "https://news.ycombinator.com/item?id=49157930",
+          "channel": "Hacker News",
+          "type": "讨论",
+          "signal": "原始来源回查"
+        },
+        {
+          "title": "DeepMind's WeatherNext model achieves breakthrough forecasting cyclones",
+          "url": "https://deepmind.google/blog/weathernext-ai-model-achieves-breakthrough-in-forecasting-cyclones/",
+          "date": "2026-08-08",
+          "value": 449,
+          "unit": "积分",
+          "discussion": "https://news.ycombinator.com/item?id=49220126",
+          "channel": "Hacker News",
+          "type": "讨论",
+          "signal": "原始来源回查"
         }
       ],
       "2026-09": [
@@ -10806,6 +12686,116 @@
           "channel": "Hacker News",
           "type": "讨论",
           "open": true
+        },
+        {
+          "title": "GPT-6 Sol and Luna",
+          "url": "https://openai.com/index/introducing-gpt-6-sol-and-luna/",
+          "date": "2026-09-22",
+          "value": 1779,
+          "unit": "积分",
+          "discussion": "https://news.ycombinator.com/item?id=49805509",
+          "channel": "Hacker News",
+          "type": "讨论",
+          "signal": "原始来源回查"
+        },
+        {
+          "title": "Claude Fable 5.1 and Claude Mythos 5.1",
+          "url": "https://www.anthropic.com/claude-fable-and-mythos-5-1",
+          "date": "2026-09-01",
+          "value": 1419,
+          "unit": "积分",
+          "discussion": "https://news.ycombinator.com/item?id=49525378",
+          "channel": "Hacker News",
+          "type": "讨论",
+          "signal": "原始来源回查"
+        },
+        {
+          "title": "On the Navier–Stokes Millennium Prize Problem",
+          "url": "https://openai.com/index/navier-stokes-solution/",
+          "date": "2026-09-08",
+          "value": 1346,
+          "unit": "积分",
+          "discussion": "https://news.ycombinator.com/item?id=49613262",
+          "channel": "Hacker News",
+          "type": "讨论",
+          "signal": "原始来源回查"
+        },
+        {
+          "title": "GPT 6.1 Sol: Near-Astra intelligence for a fifth of the price",
+          "url": "https://openai.com/index/introducing-gpt-6-1-sol/",
+          "date": "2026-09-29",
+          "value": 1067,
+          "unit": "积分",
+          "discussion": "https://news.ycombinator.com/item?id=49896586",
+          "channel": "Hacker News",
+          "type": "讨论",
+          "signal": "原始来源回查"
+        },
+        {
+          "title": "Sonnet 5.5",
+          "url": "https://www.anthropic.com/claude-sonnet-5-5",
+          "date": "2026-09-28",
+          "value": 884,
+          "unit": "积分",
+          "discussion": "https://news.ycombinator.com/item?id=49881850",
+          "channel": "Hacker News",
+          "type": "讨论",
+          "signal": "原始来源回查"
+        },
+        {
+          "title": "Claude discovers a novel enzyme system with CRISPR-like repeats",
+          "url": "https://www.anthropic.com/news/claude-discovers-novel-enzyme-system",
+          "date": "2026-09-23",
+          "value": 780,
+          "unit": "积分",
+          "discussion": "https://news.ycombinator.com/item?id=49820134",
+          "channel": "Hacker News",
+          "type": "讨论",
+          "signal": "原始来源回查"
+        },
+        {
+          "title": "Formalizing Fermat's Last Theorem",
+          "url": "https://www.anthropic.com/research/formalizing-fermats-last-theorem",
+          "date": "2026-09-04",
+          "value": 773,
+          "unit": "积分",
+          "discussion": "https://news.ycombinator.com/item?id=49568506",
+          "channel": "Hacker News",
+          "type": "讨论",
+          "signal": "原始来源回查"
+        },
+        {
+          "title": "Astra for Law",
+          "url": "https://openai.com/index/astra-for-law/",
+          "date": "2026-09-17",
+          "value": 589,
+          "unit": "积分",
+          "discussion": "https://news.ycombinator.com/item?id=49745940",
+          "channel": "Hacker News",
+          "type": "讨论",
+          "signal": "原始来源回查"
+        },
+        {
+          "title": "An Alien Mind",
+          "url": "https://openai.com/index/an-alien-mind/",
+          "date": "2026-09-06",
+          "value": 495,
+          "unit": "积分",
+          "discussion": "https://news.ycombinator.com/item?id=49588080",
+          "channel": "Hacker News",
+          "type": "讨论",
+          "signal": "原始来源回查"
+        },
+        {
+          "title": "WeatherNext 3",
+          "url": "https://deepmind.google/science/weathernext/",
+          "date": "2026-09-03",
+          "value": 406,
+          "unit": "积分",
+          "discussion": "https://news.ycombinator.com/item?id=49552299",
+          "channel": "Hacker News",
+          "type": "讨论",
+          "signal": "原始来源回查"
         }
       ],
       "2026-10": [
@@ -11120,6 +13110,94 @@
           "channel": "Hacker News",
           "type": "讨论",
           "open": true
+        },
+        {
+          "title": "Gemini 4 Argon",
+          "url": "https://deepmind.google/models/gemini/",
+          "date": "2026-10-13",
+          "value": 1467,
+          "unit": "积分",
+          "discussion": "https://news.ycombinator.com/item?id=50073879",
+          "channel": "Hacker News",
+          "type": "讨论",
+          "signal": "原始来源回查"
+        },
+        {
+          "title": "Three new discoveries in mathematics, computer science, and physics",
+          "url": "https://openai.com/index/building-scientific-understanding-with-academic-communities/",
+          "date": "2026-10-26",
+          "value": 1164,
+          "unit": "积分",
+          "discussion": "https://news.ycombinator.com/item?id=50251344",
+          "channel": "Hacker News",
+          "type": "讨论",
+          "signal": "原始来源回查"
+        },
+        {
+          "title": "Claude Haiku 5.5",
+          "url": "https://www.anthropic.com/claude-haiku-5-5",
+          "date": "2026-10-07",
+          "value": 1049,
+          "unit": "积分",
+          "discussion": "https://news.ycombinator.com/item?id=49996437",
+          "channel": "Hacker News",
+          "type": "讨论",
+          "signal": "原始来源回查"
+        },
+        {
+          "title": "Genie 4",
+          "url": "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/",
+          "date": "2026-10-27",
+          "value": 1044,
+          "unit": "积分",
+          "discussion": "https://news.ycombinator.com/item?id=50261319",
+          "channel": "Hacker News",
+          "type": "讨论",
+          "signal": "原始来源回查"
+        },
+        {
+          "title": "Redesigning source control at Anthropic",
+          "url": "https://www.anthropic.com/engineering/redesigning-source-control",
+          "date": "2026-10-13",
+          "value": 900,
+          "unit": "积分",
+          "discussion": "https://news.ycombinator.com/item?id=50073633",
+          "channel": "Hacker News",
+          "type": "讨论",
+          "signal": "原始来源回查"
+        },
+        {
+          "title": "GPT‑6 and Intelligent UI for everyone",
+          "url": "https://openai.com/index/gpt-6-for-everyone/",
+          "date": "2026-10-07",
+          "value": 761,
+          "unit": "积分",
+          "discussion": "https://news.ycombinator.com/item?id=49996425",
+          "channel": "Hacker News",
+          "type": "讨论",
+          "signal": "原始来源回查"
+        },
+        {
+          "title": "GPT-6.1 Terra",
+          "url": "https://openai.com/index/introducing-gpt-6-1-terra/",
+          "date": "2026-10-26",
+          "value": 638,
+          "unit": "积分",
+          "discussion": "https://news.ycombinator.com/item?id=50248124",
+          "channel": "Hacker News",
+          "type": "讨论",
+          "signal": "原始来源回查"
+        },
+        {
+          "title": "LLMs are making formal software verification feasible at a much larger scale",
+          "url": "https://www.anthropic.com/research/formal-verification",
+          "date": "2026-10-22",
+          "value": 476,
+          "unit": "积分",
+          "discussion": "https://news.ycombinator.com/item?id=50202217",
+          "channel": "Hacker News",
+          "type": "讨论",
+          "signal": "原始来源回查"
         }
       ],
       "2026-11": [
@@ -11410,6 +13488,83 @@
           "channel": "Hacker News",
           "type": "讨论",
           "open": true
+        },
+        {
+          "title": "GPT‑6.2 Astra and Sol",
+          "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
+          "date": "2026-11-17",
+          "value": 1348,
+          "unit": "积分",
+          "discussion": "https://news.ycombinator.com/item?id=50535230",
+          "channel": "Hacker News",
+          "type": "讨论",
+          "signal": "原始来源回查"
+        },
+        {
+          "title": "Claude Fable 5.2 and Mythos 5.2",
+          "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+          "date": "2026-11-09",
+          "value": 1000,
+          "unit": "积分",
+          "discussion": "https://news.ycombinator.com/item?id=50429906",
+          "channel": "Hacker News",
+          "type": "讨论",
+          "signal": "原始来源回查"
+        },
+        {
+          "title": "Perplexity and Intelligence",
+          "url": "https://openai.com/index/perplexity-and-intelligence/",
+          "date": "2026-11-22",
+          "value": 726,
+          "unit": "积分",
+          "discussion": "https://news.ycombinator.com/item?id=50601525",
+          "channel": "Hacker News",
+          "type": "讨论",
+          "signal": "原始来源回查"
+        },
+        {
+          "title": "AlphaProof Code",
+          "url": "https://deepmind.google/blog/introducing-alphaproof-code/",
+          "date": "2026-11-10",
+          "value": 679,
+          "unit": "积分",
+          "discussion": "https://news.ycombinator.com/item?id=50439193",
+          "channel": "Hacker News",
+          "type": "讨论",
+          "signal": "原始来源回查"
+        },
+        {
+          "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
+          "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
+          "date": "2026-11-27",
+          "value": 633,
+          "unit": "积分",
+          "discussion": "https://news.ycombinator.com/item?id=50672565",
+          "channel": "Hacker News",
+          "type": "讨论",
+          "signal": "原始来源回查"
+        },
+        {
+          "title": "Claude solves two open problems in the physics of black holes",
+          "url": "https://www.anthropic.com/research/claude-black-hole-physics",
+          "date": "2026-11-19",
+          "value": 580,
+          "unit": "积分",
+          "discussion": "https://news.ycombinator.com/item?id=50563148",
+          "channel": "Hacker News",
+          "type": "讨论",
+          "signal": "原始来源回查"
+        },
+        {
+          "title": "A thousand fewer paths to root",
+          "url": "https://openai.com/index/a-thousand-fewer-paths-to-root/",
+          "date": "2026-11-04",
+          "value": 491,
+          "unit": "积分",
+          "discussion": "https://news.ycombinator.com/item?id=50372929",
+          "channel": "Hacker News",
+          "type": "讨论",
+          "signal": "原始来源回查"
         }
       ],
       "2026-12": [
@@ -11700,6 +13855,94 @@
           "channel": "Hacker News",
           "type": "讨论",
           "open": true
+        },
+        {
+          "title": "GPT-6.3 Astra",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "date": "2026-12-11",
+          "value": 1782,
+          "unit": "积分",
+          "discussion": "https://news.ycombinator.com/item?id=50857431",
+          "channel": "Hacker News",
+          "type": "讨论",
+          "signal": "原始来源回查"
+        },
+        {
+          "title": "Opus 5.6 and Sonnet 5.6",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "date": "2026-12-21",
+          "value": 1294,
+          "unit": "积分",
+          "discussion": "https://news.ycombinator.com/item?id=50995718",
+          "channel": "Hacker News",
+          "type": "讨论",
+          "signal": "原始来源回查"
+        },
+        {
+          "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "date": "2026-12-05",
+          "value": 1262,
+          "unit": "积分",
+          "discussion": "https://news.ycombinator.com/item?id=50775641",
+          "channel": "Hacker News",
+          "type": "讨论",
+          "signal": "原始来源回查"
+        },
+        {
+          "title": "Expanding our safeguards on AI research",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+          "date": "2026-12-19",
+          "value": 828,
+          "unit": "积分",
+          "discussion": "https://news.ycombinator.com/item?id=50960304",
+          "channel": "Hacker News",
+          "type": "讨论",
+          "signal": "原始来源回查"
+        },
+        {
+          "title": "Claude Conjectures",
+          "url": "https://www.anthropic.com/conjectures",
+          "date": "2026-12-17",
+          "value": 678,
+          "unit": "积分",
+          "discussion": "https://news.ycombinator.com/item?id=50938868",
+          "channel": "Hacker News",
+          "type": "讨论",
+          "signal": "原始来源回查"
+        },
+        {
+          "title": "OpenAI Voyager",
+          "url": "https://openai.com/index/voyager/",
+          "date": "2026-12-21",
+          "value": 651,
+          "unit": "积分",
+          "discussion": "https://news.ycombinator.com/item?id=50990681",
+          "channel": "Hacker News",
+          "type": "讨论",
+          "signal": "原始来源回查"
+        },
+        {
+          "title": "Unexpected goal drift during use of an internal model",
+          "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+          "date": "2026-12-20",
+          "value": 590,
+          "unit": "积分",
+          "discussion": "https://news.ycombinator.com/item?id=50982847",
+          "channel": "Hacker News",
+          "type": "讨论",
+          "signal": "原始来源回查"
+        },
+        {
+          "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+          "url": "https://deepmind.google/models/gemma/cellgemma/",
+          "date": "2026-12-02",
+          "value": 583,
+          "unit": "积分",
+          "discussion": "https://news.ycombinator.com/item?id=50726701",
+          "channel": "Hacker News",
+          "type": "讨论",
+          "signal": "原始来源回查"
         }
       ]
     },
@@ -11823,73 +14066,69 @@
       }
     }
   },
-  "pour": {
+  "street": {
     "good": true,
     "last": "2027-01-02",
     "rows": [
       {
-        "name": "FLUX 3",
-        "src": "https://clips.genativity.com/runs/v1-2026-10/flux-3__liquid-coffee-pour.mp4"
-      },
-      {
-        "name": "MiniMax H3",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/hailuo-h3__liquid-coffee-pour.mp4"
-      },
-      {
-        "name": "MiniMax Hailuo 02",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/hailuo-02__liquid-coffee-pour.mp4"
-      },
-      {
-        "name": "Google Veo 3.1",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/veo-3-1__liquid-coffee-pour.mp4"
-      },
-      {
-        "name": "Seedance 2.5",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/seedance-2-5__liquid-coffee-pour.mp4"
-      },
-      {
-        "name": "Seedance 2.0",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/seedance-2-0__liquid-coffee-pour.mp4"
-      },
-      {
-        "name": "Grok Video",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/grok-video__liquid-coffee-pour.mp4"
-      },
-      {
-        "name": "Google Gemini Omni",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/gemini-omni__liquid-coffee-pour.mp4"
-      },
-      {
-        "name": "Vivix W1",
-        "src": "https://clips.genativity.com/runs/v1-vivix-2026-10/vivix-w1__liquid-coffee-pour.mp4"
+        "name": "Kling 4.0",
+        "src": "https://clips.genativity.com/runs/v1-2026-10/kling-4-0__multishot-street-follow.mp4"
       },
       {
         "name": "Wan 3.0",
-        "src": "https://clips.genativity.com/runs/v1-2026-10/wan-3-0__liquid-coffee-pour.mp4"
+        "src": "https://clips.genativity.com/runs/v1-2026-10/wan-3-0__multishot-street-follow.mp4"
+      },
+      {
+        "name": "Vivix W1",
+        "src": "https://clips.genativity.com/runs/v1-vivix-2026-10/vivix-w1__multishot-street-follow.mp4"
+      },
+      {
+        "name": "FLUX 3",
+        "src": "https://clips.genativity.com/runs/v1-2026-10/flux-3__multishot-street-follow.mp4"
       },
       {
         "name": "Kling 3.0 Turbo",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/kling-3-0-turbo__liquid-coffee-pour.mp4"
+        "src": "https://clips.genativity.com/runs/v1-2026-09/kling-3-0-turbo__multishot-street-follow.mp4"
       },
       {
-        "name": "Kling 4.0",
-        "src": "https://clips.genativity.com/runs/v1-2026-10/kling-4-0__liquid-coffee-pour.mp4"
+        "name": "MiniMax H3",
+        "src": "https://clips.genativity.com/runs/v1-2026-09/hailuo-h3__multishot-street-follow.mp4"
+      },
+      {
+        "name": "MiniMax Hailuo 02",
+        "src": "https://clips.genativity.com/runs/v1-2026-09/hailuo-02__multishot-street-follow.mp4"
+      },
+      {
+        "name": "Google Veo 3.1",
+        "src": "https://clips.genativity.com/runs/v1-2026-09/veo-3-1__multishot-street-follow.mp4"
+      },
+      {
+        "name": "Seedance 2.0",
+        "src": "https://clips.genativity.com/runs/v1-2026-09/seedance-2-0__multishot-street-follow.mp4"
+      },
+      {
+        "name": "Grok Video",
+        "src": "https://clips.genativity.com/runs/v1-2026-09/grok-video__multishot-street-follow.mp4"
       },
       {
         "name": "Kling 3.0",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/kling-3-0__liquid-coffee-pour.mp4"
-      },
-      {
-        "name": "PixVerse v5.5",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/pixverse-v5-5__liquid-coffee-pour.mp4"
-      },
-      {
-        "name": "Runway Gen-4.5",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/runway-gen-4__liquid-coffee-pour.mp4"
+        "src": "https://clips.genativity.com/runs/v1-2026-09/kling-3-0__multishot-street-follow.mp4"
       },
       {
         "name": "OpenAI Sora 2",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/sora-2__liquid-coffee-pour.mp4"
+        "src": "https://clips.genativity.com/runs/v1-2026-09/sora-2__multishot-street-follow.mp4"
+      },
+      {
+        "name": "Google Gemini Omni",
+        "src": "https://clips.genativity.com/runs/v1-2026-09/gemini-omni__multishot-street-follow.mp4"
+      },
+      {
+        "name": "Runway Gen-4.5",
+        "src": "https://clips.genativity.com/runs/v1-2026-09/runway-gen-4__multishot-street-follow.mp4"
+      },
+      {
+        "name": "PixVerse v5.5",
+        "src": "https://clips.genativity.com/runs/v1-2026-09/pixverse-v5-5__multishot-street-follow.mp4"
       }
     ]
   },
@@ -11963,69 +14202,73 @@
       }
     ]
   },
-  "street": {
+  "pour": {
     "good": true,
     "last": "2027-01-02",
     "rows": [
       {
-        "name": "Kling 4.0",
-        "src": "https://clips.genativity.com/runs/v1-2026-10/kling-4-0__multishot-street-follow.mp4"
-      },
-      {
-        "name": "Wan 3.0",
-        "src": "https://clips.genativity.com/runs/v1-2026-10/wan-3-0__multishot-street-follow.mp4"
-      },
-      {
-        "name": "Vivix W1",
-        "src": "https://clips.genativity.com/runs/v1-vivix-2026-10/vivix-w1__multishot-street-follow.mp4"
-      },
-      {
         "name": "FLUX 3",
-        "src": "https://clips.genativity.com/runs/v1-2026-10/flux-3__multishot-street-follow.mp4"
-      },
-      {
-        "name": "Kling 3.0 Turbo",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/kling-3-0-turbo__multishot-street-follow.mp4"
+        "src": "https://clips.genativity.com/runs/v1-2026-10/flux-3__liquid-coffee-pour.mp4"
       },
       {
         "name": "MiniMax H3",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/hailuo-h3__multishot-street-follow.mp4"
+        "src": "https://clips.genativity.com/runs/v1-2026-09/hailuo-h3__liquid-coffee-pour.mp4"
       },
       {
         "name": "MiniMax Hailuo 02",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/hailuo-02__multishot-street-follow.mp4"
+        "src": "https://clips.genativity.com/runs/v1-2026-09/hailuo-02__liquid-coffee-pour.mp4"
       },
       {
         "name": "Google Veo 3.1",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/veo-3-1__multishot-street-follow.mp4"
+        "src": "https://clips.genativity.com/runs/v1-2026-09/veo-3-1__liquid-coffee-pour.mp4"
+      },
+      {
+        "name": "Seedance 2.5",
+        "src": "https://clips.genativity.com/runs/v1-2026-09/seedance-2-5__liquid-coffee-pour.mp4"
       },
       {
         "name": "Seedance 2.0",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/seedance-2-0__multishot-street-follow.mp4"
+        "src": "https://clips.genativity.com/runs/v1-2026-09/seedance-2-0__liquid-coffee-pour.mp4"
       },
       {
         "name": "Grok Video",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/grok-video__multishot-street-follow.mp4"
-      },
-      {
-        "name": "Kling 3.0",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/kling-3-0__multishot-street-follow.mp4"
-      },
-      {
-        "name": "OpenAI Sora 2",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/sora-2__multishot-street-follow.mp4"
+        "src": "https://clips.genativity.com/runs/v1-2026-09/grok-video__liquid-coffee-pour.mp4"
       },
       {
         "name": "Google Gemini Omni",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/gemini-omni__multishot-street-follow.mp4"
+        "src": "https://clips.genativity.com/runs/v1-2026-09/gemini-omni__liquid-coffee-pour.mp4"
       },
       {
-        "name": "Runway Gen-4.5",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/runway-gen-4__multishot-street-follow.mp4"
+        "name": "Vivix W1",
+        "src": "https://clips.genativity.com/runs/v1-vivix-2026-10/vivix-w1__liquid-coffee-pour.mp4"
+      },
+      {
+        "name": "Wan 3.0",
+        "src": "https://clips.genativity.com/runs/v1-2026-10/wan-3-0__liquid-coffee-pour.mp4"
+      },
+      {
+        "name": "Kling 3.0 Turbo",
+        "src": "https://clips.genativity.com/runs/v1-2026-09/kling-3-0-turbo__liquid-coffee-pour.mp4"
+      },
+      {
+        "name": "Kling 4.0",
+        "src": "https://clips.genativity.com/runs/v1-2026-10/kling-4-0__liquid-coffee-pour.mp4"
+      },
+      {
+        "name": "Kling 3.0",
+        "src": "https://clips.genativity.com/runs/v1-2026-09/kling-3-0__liquid-coffee-pour.mp4"
       },
       {
         "name": "PixVerse v5.5",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/pixverse-v5-5__multishot-street-follow.mp4"
+        "src": "https://clips.genativity.com/runs/v1-2026-09/pixverse-v5-5__liquid-coffee-pour.mp4"
+      },
+      {
+        "name": "Runway Gen-4.5",
+        "src": "https://clips.genativity.com/runs/v1-2026-09/runway-gen-4__liquid-coffee-pour.mp4"
+      },
+      {
+        "name": "OpenAI Sora 2",
+        "src": "https://clips.genativity.com/runs/v1-2026-09/sora-2__liquid-coffee-pour.mp4"
       }
     ]
   }
