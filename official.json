@@ -4403,6 +4403,22 @@
     "checked": "2027-01-02",
     "items": [
       {
+        "channel": "Hacker News",
+        "type": "讨论",
+        "title": "2026 in LLMs: The year of tools in a loop",
+        "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+        "date": "2027-01-02",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "discussion": "https://news.ycombinator.com/item?id=51154827",
+        "value": 314,
+        "unit": "积分",
+        "topic": {
+          "name": "llm",
+          "count": 6
+        }
+      },
+      {
         "channel": "GitHub",
         "type": "开源",
         "title": "physicsdolphin/nv-uefi-unlocker · UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh a",
@@ -4411,7 +4427,7 @@
         "first": "2027-01-02",
         "last": "2027-01-02",
         "observed": true,
-        "value": 1564,
+        "value": 1978,
         "unit": "今日新增星标",
         "rank": 1
       },
@@ -4424,7 +4440,7 @@
         "first": "2027-01-02",
         "last": "2027-01-02",
         "observed": true,
-        "value": 1051,
+        "value": 1518,
         "unit": "今日新增星标",
         "rank": 2,
         "topic": {
@@ -4441,7 +4457,7 @@
         "first": "2027-01-02",
         "last": "2027-01-02",
         "observed": true,
-        "value": 909,
+        "value": 1120,
         "unit": "今日新增星标",
         "rank": 3,
         "topic": {
@@ -4452,15 +4468,504 @@
       {
         "channel": "GitHub",
         "type": "开源",
+        "title": "shinyobjectz/raea · Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, w",
+        "url": "https://github.com/shinyobjectz/raea",
+        "date": "2027-01-02",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "observed": true,
+        "value": 1014,
+        "unit": "今日新增星标",
+        "rank": 4
+      },
+      {
+        "channel": "GitHub",
+        "type": "开源",
+        "title": "storytold/craft-anything · Craft Anything: understand how any software works, and craft your own.",
+        "url": "https://github.com/storytold/craft-anything",
+        "date": "2027-01-02",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "observed": true,
+        "value": 848,
+        "unit": "今日新增星标",
+        "open": true
+      },
+      {
+        "channel": "GitHub",
+        "type": "开源",
         "title": "soxoj/maigret · 🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
         "url": "https://github.com/soxoj/maigret",
         "date": "2027-01-02",
         "first": "2027-01-02",
         "last": "2027-01-02",
         "observed": true,
-        "value": 684,
+        "value": 832,
         "unit": "今日新增星标",
         "open": true
+      },
+      {
+        "channel": "GitHub",
+        "type": "开源",
+        "title": "NVIDIA/SkillEvaluator · Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning",
+        "url": "https://github.com/NVIDIA/SkillEvaluator",
+        "date": "2027-01-02",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "observed": true,
+        "value": 783,
+        "unit": "今日新增星标",
+        "rank": 5,
+        "topic": {
+          "name": "agent",
+          "count": 10
+        }
+      },
+      {
+        "channel": "GitHub",
+        "type": "开源",
+        "title": "t8y2/motty · SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webv",
+        "url": "https://github.com/t8y2/motty",
+        "date": "2027-01-02",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "observed": true,
+        "value": 644,
+        "unit": "今日新增星标"
+      },
+      {
+        "channel": "GitHub",
+        "type": "开源",
+        "title": "unslothai/unsloth · Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX ",
+        "url": "https://github.com/unslothai/unsloth",
+        "date": "2027-01-02",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "observed": true,
+        "value": 454,
+        "unit": "今日新增星标",
+        "topic": {
+          "name": "llm",
+          "count": 6
+        }
+      },
+      {
+        "channel": "GitHub",
+        "type": "开源",
+        "title": "hatchet-dev/hatchet · 🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+        "url": "https://github.com/hatchet-dev/hatchet",
+        "date": "2027-01-02",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "observed": true,
+        "value": 403,
+        "unit": "今日新增星标",
+        "topic": {
+          "name": "agent",
+          "count": 10
+        }
+      },
+      {
+        "channel": "GitHub",
+        "type": "开源",
+        "title": "LadybirdBrowser/ladybird · Truly independent web browser",
+        "url": "https://github.com/LadybirdBrowser/ladybird",
+        "date": "2027-01-02",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "observed": true,
+        "value": 399,
+        "unit": "今日新增星标",
+        "open": true
+      },
+      {
+        "channel": "GitHub",
+        "type": "开源",
+        "title": "AlexsJones/llmfit · Hundreds of models & providers. One command to find what runs on your hardware.",
+        "url": "https://github.com/AlexsJones/llmfit",
+        "date": "2027-01-02",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "observed": true,
+        "value": 385,
+        "unit": "今日新增星标",
+        "open": true
+      },
+      {
+        "channel": "GitHub",
+        "type": "开源",
+        "title": "anefzaoui/misterdownloadmanager · misterdownloadmanager: The ultimate open-source, clean-room download manager written from s",
+        "url": "https://github.com/anefzaoui/misterdownloadmanager",
+        "date": "2027-01-02",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "observed": true,
+        "value": 383,
+        "unit": "今日新增星标",
+        "open": true
+      },
+      {
+        "channel": "GitHub",
+        "type": "开源",
+        "title": "monicahq/monica · Personal CRM and backend for your agents. Remember everything about your friends, family and business relat",
+        "url": "https://github.com/monicahq/monica",
+        "date": "2027-01-02",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "observed": true,
+        "value": 149,
+        "unit": "今日新增星标",
+        "topic": {
+          "name": "agent",
+          "count": 10
+        }
+      },
+      {
+        "channel": "GitHub",
+        "type": "开源",
+        "title": "stanfordnlp/dspy · DSPy: The framework for programming—not prompting—language models",
+        "url": "https://github.com/stanfordnlp/dspy",
+        "date": "2027-01-02",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "observed": true,
+        "value": 50,
+        "unit": "今日新增星标"
+      },
+      {
+        "channel": "IT之家",
+        "type": "报道",
+        "title": "蔚来李斌“为闪充点赞”：称赞比亚迪的滑轨悬吊设计，还有理想、特来电及宁德时代巧克力换电站",
+        "url": "https://www.ithome.com/1/050/991.htm",
+        "date": "2027-01-02",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "open": true
+      },
+      {
+        "channel": "IT之家",
+        "type": "报道",
+        "title": "OPPO“灵感构图”AI 拍照辅助功能适配公布：Find X10、一加 16 已支持，Find X9 系列后续跟进",
+        "url": "https://www.ithome.com/1/050/990.htm",
+        "date": "2027-01-02",
+        "first": "2027-01-02",
+        "last": "2027-01-02"
+      },
+      {
+        "channel": "IT之家",
+        "type": "报道",
+        "title": "微软高管谈 AI 转型：不喜欢新工作方式的员工可以另谋出路，没人能保证十年后还有多少工作岗位",
+        "url": "https://www.ithome.com/1/050/989.htm",
+        "date": "2027-01-02",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "topic": {
+          "name": "工作",
+          "count": 4
+        }
+      },
+      {
+        "channel": "IT之家",
+        "type": "报道",
+        "title": "我国首次开放动态标志申请，手机开机动画可作为商标注册",
+        "url": "https://www.ithome.com/1/050/987.htm",
+        "date": "2027-01-02",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "open": true
+      },
+      {
+        "channel": "IT之家",
+        "type": "报道",
+        "title": "两年抱仨：OpenAI CEO 奥尔特曼与丈夫迎来第三个孩子，晒出一家五口合照",
+        "url": "https://www.ithome.com/1/050/986.htm",
+        "date": "2027-01-02",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "open": true
+      },
+      {
+        "channel": "IT之家",
+        "type": "报道",
+        "title": "无限套娃：玩家成功在《GTA 6》里玩上《GTA 6》，用的是杰森家的电视",
+        "url": "https://www.ithome.com/1/050/984.htm",
+        "date": "2027-01-02",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "open": true
+      },
+      {
+        "channel": "IT之家",
+        "type": "报道",
+        "title": "无需越狱就能开启苹果 iOS 版微信灰度功能：开源工具 WCLab 因“强开”WeChat 云备份收到腾讯通知而下架",
+        "url": "https://www.ithome.com/1/050/982.htm",
+        "date": "2027-01-02",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "open": true
+      },
+      {
+        "channel": "IT之家",
+        "type": "报道",
+        "title": "消息称 OPPO、荣耀阔折叠手机都是 3 月左右发布，无痕技术超越苹果 iPhone Duo",
+        "url": "https://www.ithome.com/1/050/981.htm",
+        "date": "2027-01-02",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "open": true
+      },
+      {
+        "channel": "IT之家",
+        "type": "报道",
+        "title": "vivo Y700 Pro Max 手机四款配色公布：自带“手电筒”，1 月 5 日发布",
+        "url": "https://www.ithome.com/1/050/980.htm",
+        "date": "2027-01-02",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "open": true
+      },
+      {
+        "channel": "IT之家",
+        "type": "报道",
+        "title": "马斯克：X 以创纪录的 5630 亿秒日活总时长结束 2026，同比增长 55%",
+        "url": "https://www.ithome.com/1/050/979.htm",
+        "date": "2027-01-02",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "open": true
+      },
+      {
+        "channel": "IT之家",
+        "type": "报道",
+        "title": "时隔 24 年：动视游戏《辛普森：横冲直撞》重制版通过 ESRB 分级，登陆 PC 及主机平台",
+        "url": "https://www.ithome.com/1/050/978.htm",
+        "date": "2027-01-02",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "open": true
+      },
+      {
+        "channel": "IT之家",
+        "type": "报道",
+        "title": "欧盟拟修订版权法：增强创作者议价权，推动 AI 训练公平报酬",
+        "url": "https://www.ithome.com/1/050/976.htm",
+        "date": "2027-01-02",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "example": true
+      },
+      {
+        "channel": "IT之家",
+        "type": "报道",
+        "title": "创下五项世界第一，全球首座超 2000 米双层悬索桥狮子洋大桥开启主缆架设",
+        "url": "https://www.ithome.com/1/050/975.htm",
+        "date": "2027-01-02",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "open": true
+      },
+      {
+        "channel": "IT之家",
+        "type": "报道",
+        "title": "漫威电影《复仇者联盟 5》上映仅 17 天高清片源遭泄露：30GB 无压缩 + 中文字幕",
+        "url": "https://www.ithome.com/1/050/974.htm",
+        "date": "2027-01-02",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "open": true
+      },
+      {
+        "channel": "IT之家",
+        "type": "报道",
+        "title": "Anthropic 在美三州试点注册年龄核验，未满 18 岁无法使用 Claude",
+        "url": "https://www.ithome.com/1/050/973.htm",
+        "date": "2027-01-02",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "open": true,
+        "topic": {
+          "name": "claude",
+          "count": 8
+        }
+      },
+      {
+        "channel": "IT之家",
+        "type": "报道",
+        "title": "游戏 UI 数据库遭抓取后 AI 重绘：原作者称 6 年心血被拿走，连站名都没改",
+        "url": "https://www.ithome.com/1/050/969.htm",
+        "date": "2027-01-02",
+        "first": "2027-01-02",
+        "last": "2027-01-02"
+      },
+      {
+        "channel": "IT之家",
+        "type": "报道",
+        "title": "美国俄亥俄州立大学大力加码 AI，校长坦言学生是时代的“小白鼠”",
+        "url": "https://www.ithome.com/1/050/962.htm",
+        "date": "2027-01-02",
+        "first": "2027-01-02",
+        "last": "2027-01-02"
+      },
+      {
+        "channel": "IT之家",
+        "type": "报道",
+        "title": "AI 录音设备厂商 Plaud 确认数据泄露，部分用户转写与摘要被访问",
+        "url": "https://www.ithome.com/1/050/952.htm",
+        "date": "2027-01-02",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "topic": {
+          "name": "plaud",
+          "count": 2
+        }
+      },
+      {
+        "channel": "IT之家",
+        "type": "报道",
+        "title": "直面 AI 网络攻防战：FydeOS 将浏览器与系统更新解耦，用户可快速部署安全补丁",
+        "url": "https://www.ithome.com/1/050/949.htm",
+        "date": "2027-01-02",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "topic": {
+          "name": "系统",
+          "count": 3
+        }
+      },
+      {
+        "channel": "IT之家",
+        "type": "报道",
+        "title": "马斯克、杨立昆罕见达成共识：没有任何 AI 大模型能实时控制机器人",
+        "url": "https://www.ithome.com/1/050/945.htm",
+        "date": "2027-01-02",
+        "first": "2027-01-02",
+        "last": "2027-01-02"
+      },
+      {
+        "channel": "IT之家",
+        "type": "报道",
+        "title": "一键生成专属歌单：代码显示苹果正计划为 iOS 27 Apple Music 引入 AI 荐歌功能",
+        "url": "https://www.ithome.com/1/050/943.htm",
+        "date": "2027-01-02",
+        "first": "2027-01-02",
+        "last": "2027-01-02"
+      },
+      {
+        "channel": "IT之家",
+        "type": "报道",
+        "title": "砸千亿美元建数据中心还不够，印度首富阿达尼盯上 AI 模型和算力生意",
+        "url": "https://www.ithome.com/1/050/935.htm",
+        "date": "2027-01-02",
+        "first": "2027-01-02",
+        "last": "2027-01-02"
+      },
+      {
+        "channel": "Google 新闻",
+        "type": "报道",
+        "title": "当AI成为体育课上的“数字慧眼”——广西校园体育创新纪事之四 - 新华网",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVVZDb1BDYWljeEpxcE1Ea2RuV1lCV05KQmpsWFEzWm40Nm9jY3NUdkpvd3luTXdXdjNnSGFPdlYxV2tCN1FCM2puVXktOUM1aF9vaFJGdzlTM2pUQVB6c2lkaEdlNGRWQ3FaZ0RFYlUxeHh1ZkxOQjZWQkhtSmd2Qg?oc=5",
+        "date": "2027-01-02",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "author": "新华网"
+      },
+      {
+        "channel": "Google 新闻",
+        "type": "报道",
+        "title": "安徽卫视转播AI跨年晚会登上热搜 多地官宣打造“AI晚会” - 东方财富",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB1bzRwaGxPQktQNUliYkZCYnFraDI1dWJXNE9WMEY2eUdiaHI1T1ZNODVRR0VIektUSnhxbk5HdkVhaXJTaEpkVUs0ZmxJcm01d3FMLUZoc0Zkek9oR0dKYUhWdWdLUQ?oc=5",
+        "date": "2027-01-02",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "author": "东方财富"
+      },
+      {
+        "channel": "Google 新闻",
+        "type": "报道",
+        "title": "从长河文脉到AI市集 北京海淀区紫竹院AI国潮嘉年华开街 - 中国科技网",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB3RWlRUGRDMEVwMGpVVGdyN1hDZ0E1cVpJT214MUFLcUhHTGZraXFjcjVCa3FJXzk0b2RHRDBsUkhhQzZtX0dsWFNJTjVrdVU1RWRtNV9aemJac1Myb3habWUzZUt2Z202bDJOZGVDLWE?oc=5",
+        "date": "2027-01-02",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "author": "中国科技网"
+      },
+      {
+        "channel": "Google 新闻",
+        "type": "报道",
+        "title": "下一站，AI快闪店 - 江苏省委新闻网",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBlMnQtTXpSRzhPdTRqZHA1TjU1RTZ1bGNjczU4UFcwWm9TWUVIcDZZNGlTb2thSlhJbHF3NUlEQ1ZGa042Z1lOVW5rTFY3NEFTZ1hNXzNYbF9PR2Q3TnBlcE1HN2R3a3VNd29kNnJXZDk?oc=5",
+        "date": "2027-01-02",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "author": "江苏省委新闻网"
+      },
+      {
+        "channel": "Google 新闻",
+        "type": "报道",
+        "title": "AI文案越顺滑品牌痕迹越浅：存量市场策划文案面临同质化与转化挑战 - 虎嗅网",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAtM0thRm9aQ2VBbXNSS1JlN3NIMkJ5TE82eEZKRnZEVVpPd2ZEdUI4Q2lCWXB0RHgwU3NOOENPYzVCRVgwYkNzYjk1YjJ5aVpnN0EtSQ?oc=5",
+        "date": "2027-01-02",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "author": "虎嗅网"
+      },
+      {
+        "channel": "Google 新闻",
+        "type": "报道",
+        "title": "辞旧迎新共话AI进课堂，全球数智教育创新大赛2027跨年论坛暨成果交流会举行 - 北京大学新闻网",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE16UGR1NTBzX1c4WDlXdGpMZmZMbzhMQnp5WUhUT3ZRY3BoRElBTjd0NWxzakZfcVBRajdVbWFhNko1ZHJlVlBNU01VX01LdTFPTDNLS3pPd0U?oc=5",
+        "date": "2027-01-02",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "author": "北京大学新闻网"
+      },
+      {
+        "channel": "Google 新闻",
+        "type": "报道",
+        "title": "韦东奕团队证明管道泊肃叶流转捩阈值猜想 AI辅助论文抢先发布引发优先权讨论 - 虎嗅网",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5FaHJuUTJya21aQXRLNHVPT1FNbTFibk5na1o4MGpQOHFtR09DQlJQLVFqcllTcm1POFoydFRSblVVOTV0XzZ3WXhKUzdUOVkwcW8wZA?oc=5",
+        "date": "2027-01-02",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "author": "虎嗅网"
+      },
+      {
+        "channel": "Google 新闻",
+        "type": "报道",
+        "title": "韦东奕等四人422页数学论文提前公开，AI生成论文迫使其加速发布 - 虎嗅网",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5XN3pUWUw0eXoxM2R0VC1nYmtaT2pGSURqWEJzMnRCaVNvTGY0STFZMzhEYTQzWWZRSXk1WEtYRE5Ldy1Pb1VlZlRMdDJIRl94eVY4QQ?oc=5",
+        "date": "2027-01-02",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "author": "虎嗅网"
+      },
+      {
+        "channel": "Google 新闻",
+        "type": "报道",
+        "title": "AI应用停服潮显现：Vibe Coding平台退场，用户数据迁移与权益保障受关注 - 虎嗅网",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5mR3BsM3VqbzdJN21MYVZYVllvd3BqRklRUDBRcWktVU5pQ2F4VHZYR0hJMkxWSTVsclFvTnhSZFlsOW8yY1NSUVJCYzdWalBRSjFmMA?oc=5",
+        "date": "2027-01-02",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "author": "虎嗅网",
+        "topic": {
+          "name": "vibe",
+          "count": 3
+        }
+      },
+      {
+        "channel": "Google 新闻",
+        "type": "报道",
+        "title": "南开大学豆包工作 AI 应用工作坊举办 - 南开大学新闻网",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1kS0k5Ni1UNVhUR3Bpc20tQlBRUUpEUVhKdGozNXJlcnp6M3Zsa2hoZDRLa3l6cnNQaTlJc1Q4aUFsUVNMYWlHeUJwU1ZZT0QxRzdVLTJfdEM1M050OWpWTWhhLWxGaURPZjQ1Tmk2ZURsMDg?oc=5",
+        "date": "2027-01-02",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "author": "南开大学新闻网",
+        "topic": {
+          "name": "工作",
+          "count": 4
+        }
       },
       {
         "channel": "GitHub",
@@ -4472,8 +4977,7 @@
         "last": "2027-01-02",
         "observed": true,
         "value": 444,
-        "unit": "今日新增星标",
-        "rank": 4
+        "unit": "今日新增星标"
       },
       {
         "channel": "GitHub",
@@ -4504,39 +5008,6 @@
       {
         "channel": "GitHub",
         "type": "开源",
-        "title": "hatchet-dev/hatchet · 🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
-        "url": "https://github.com/hatchet-dev/hatchet",
-        "date": "2027-01-02",
-        "first": "2027-01-02",
-        "last": "2027-01-02",
-        "observed": true,
-        "value": 309,
-        "unit": "今日新增星标",
-        "rank": 5,
-        "topic": {
-          "name": "agent",
-          "count": 10
-        }
-      },
-      {
-        "channel": "GitHub",
-        "type": "开源",
-        "title": "unslothai/unsloth · Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX ",
-        "url": "https://github.com/unslothai/unsloth",
-        "date": "2027-01-02",
-        "first": "2027-01-02",
-        "last": "2027-01-02",
-        "observed": true,
-        "value": 200,
-        "unit": "今日新增星标",
-        "topic": {
-          "name": "llm",
-          "count": 5
-        }
-      },
-      {
-        "channel": "GitHub",
-        "type": "开源",
         "title": "huggingface/speech-to-speech · Build voice agents with open-source models",
         "url": "https://github.com/huggingface/speech-to-speech",
         "date": "2027-01-02",
@@ -4553,35 +5024,6 @@
       {
         "channel": "GitHub",
         "type": "开源",
-        "title": "NVIDIA/SkillEvaluator · Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning",
-        "url": "https://github.com/NVIDIA/SkillEvaluator",
-        "date": "2027-01-02",
-        "first": "2027-01-02",
-        "last": "2027-01-02",
-        "observed": true,
-        "value": 177,
-        "unit": "今日新增星标",
-        "topic": {
-          "name": "agent",
-          "count": 10
-        }
-      },
-      {
-        "channel": "GitHub",
-        "type": "开源",
-        "title": "LadybirdBrowser/ladybird · Truly independent web browser",
-        "url": "https://github.com/LadybirdBrowser/ladybird",
-        "date": "2027-01-02",
-        "first": "2027-01-02",
-        "last": "2027-01-02",
-        "observed": true,
-        "value": 161,
-        "unit": "今日新增星标",
-        "open": true
-      },
-      {
-        "channel": "GitHub",
-        "type": "开源",
         "title": "google/osv-scanner · Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
         "url": "https://github.com/google/osv-scanner",
         "date": "2027-01-02",
@@ -4591,45 +5033,6 @@
         "value": 144,
         "unit": "今日新增星标",
         "open": true
-      },
-      {
-        "channel": "GitHub",
-        "type": "开源",
-        "title": "t8y2/motty · SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webv",
-        "url": "https://github.com/t8y2/motty",
-        "date": "2027-01-02",
-        "first": "2027-01-02",
-        "last": "2027-01-02",
-        "observed": true,
-        "value": 124,
-        "unit": "今日新增星标"
-      },
-      {
-        "channel": "GitHub",
-        "type": "开源",
-        "title": "AlexsJones/llmfit · Hundreds of models & providers. One command to find what runs on your hardware.",
-        "url": "https://github.com/AlexsJones/llmfit",
-        "date": "2027-01-02",
-        "first": "2027-01-02",
-        "last": "2027-01-02",
-        "observed": true,
-        "value": 45,
-        "unit": "今日新增星标",
-        "open": true
-      },
-      {
-        "channel": "IT之家",
-        "type": "报道",
-        "title": "Anthropic 在美三州试点注册年龄核验，未满 18 岁无法使用 Claude",
-        "url": "https://www.ithome.com/1/050/973.htm",
-        "date": "2027-01-02",
-        "first": "2027-01-02",
-        "last": "2027-01-02",
-        "open": true,
-        "topic": {
-          "name": "claude",
-          "count": 8
-        }
       },
       {
         "channel": "IT之家",
@@ -4660,15 +5063,6 @@
         "first": "2027-01-02",
         "last": "2027-01-02",
         "open": true
-      },
-      {
-        "channel": "IT之家",
-        "type": "报道",
-        "title": "游戏 UI 数据库遭抓取后 AI 重绘：原作者称 6 年心血被拿走，连站名都没改",
-        "url": "https://www.ithome.com/1/050/969.htm",
-        "date": "2027-01-02",
-        "first": "2027-01-02",
-        "last": "2027-01-02"
       },
       {
         "channel": "IT之家",
@@ -4727,15 +5121,6 @@
       {
         "channel": "IT之家",
         "type": "报道",
-        "title": "美国俄亥俄州立大学大力加码 AI，校长坦言学生是时代的“小白鼠”",
-        "url": "https://www.ithome.com/1/050/962.htm",
-        "date": "2027-01-02",
-        "first": "2027-01-02",
-        "last": "2027-01-02"
-      },
-      {
-        "channel": "IT之家",
-        "type": "报道",
         "title": "OpenAI 被曝单季亏损 135 亿美元，有投资人私下讨论换掉 CEO 奥尔特曼",
         "url": "https://www.ithome.com/1/050/961.htm",
         "date": "2027-01-02",
@@ -4766,55 +5151,6 @@
       {
         "channel": "IT之家",
         "type": "报道",
-        "title": "AI 录音设备厂商 Plaud 确认数据泄露，部分用户转写与摘要被访问",
-        "url": "https://www.ithome.com/1/050/952.htm",
-        "date": "2027-01-02",
-        "first": "2027-01-02",
-        "last": "2027-01-02",
-        "topic": {
-          "name": "plaud",
-          "count": 2
-        }
-      },
-      {
-        "channel": "IT之家",
-        "type": "报道",
-        "title": "直面 AI 网络攻防战：FydeOS 将浏览器与系统更新解耦，用户可快速部署安全补丁",
-        "url": "https://www.ithome.com/1/050/949.htm",
-        "date": "2027-01-02",
-        "first": "2027-01-02",
-        "last": "2027-01-02"
-      },
-      {
-        "channel": "IT之家",
-        "type": "报道",
-        "title": "马斯克、杨立昆罕见达成共识：没有任何 AI 大模型能实时控制机器人",
-        "url": "https://www.ithome.com/1/050/945.htm",
-        "date": "2027-01-02",
-        "first": "2027-01-02",
-        "last": "2027-01-02"
-      },
-      {
-        "channel": "IT之家",
-        "type": "报道",
-        "title": "一键生成专属歌单：代码显示苹果正计划为 iOS 27 Apple Music 引入 AI 荐歌功能",
-        "url": "https://www.ithome.com/1/050/943.htm",
-        "date": "2027-01-02",
-        "first": "2027-01-02",
-        "last": "2027-01-02"
-      },
-      {
-        "channel": "IT之家",
-        "type": "报道",
-        "title": "砸千亿美元建数据中心还不够，印度首富阿达尼盯上 AI 模型和算力生意",
-        "url": "https://www.ithome.com/1/050/935.htm",
-        "date": "2027-01-02",
-        "first": "2027-01-02",
-        "last": "2027-01-02"
-      },
-      {
-        "channel": "IT之家",
-        "type": "报道",
         "title": "魅族 AI 小方块搭载 5000 万像素手机级主摄三星 JN1，纯平背板镜头无突起",
         "url": "https://www.ithome.com/1/050/877.htm",
         "date": "2027-01-02",
@@ -4837,37 +5173,11 @@
         "url": "https://www.ithome.com/1/050/866.htm",
         "date": "2027-01-02",
         "first": "2027-01-02",
-        "last": "2027-01-02"
-      },
-      {
-        "channel": "Google 新闻",
-        "type": "报道",
-        "title": "安徽卫视转播AI跨年晚会登上热搜 多地官宣打造“AI晚会” - 东方财富",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB1bzRwaGxPQktQNUliYkZCYnFraDI1dWJXNE9WMEY2eUdiaHI1T1ZNODVRR0VIektUSnhxbk5HdkVhaXJTaEpkVUs0ZmxJcm01d3FMLUZoc0Zkek9oR0dKYUhWdWdLUQ?oc=5",
-        "date": "2027-01-02",
-        "first": "2027-01-02",
         "last": "2027-01-02",
-        "author": "东方财富"
-      },
-      {
-        "channel": "Google 新闻",
-        "type": "报道",
-        "title": "下一站，AI快闪店 - 江苏省委新闻网",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBlMnQtTXpSRzhPdTRqZHA1TjU1RTZ1bGNjczU4UFcwWm9TWUVIcDZZNGlTb2thSlhJbHF3NUlEQ1ZGa042Z1lOVW5rTFY3NEFTZ1hNXzNYbF9PR2Q3TnBlcE1HN2R3a3VNd29kNnJXZDk?oc=5",
-        "date": "2027-01-02",
-        "first": "2027-01-02",
-        "last": "2027-01-02",
-        "author": "江苏省委新闻网"
-      },
-      {
-        "channel": "Google 新闻",
-        "type": "报道",
-        "title": "辞旧迎新共话AI进课堂，全球数智教育创新大赛2027跨年论坛暨成果交流会举行 - 北京大学新闻网",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE16UGR1NTBzX1c4WDlXdGpMZmZMbzhMQnp5WUhUT3ZRY3BoRElBTjd0NWxzakZfcVBRajdVbWFhNko1ZHJlVlBNU01VX01LdTFPTDNLS3pPd0U?oc=5",
-        "date": "2027-01-02",
-        "first": "2027-01-02",
-        "last": "2027-01-02",
-        "author": "北京大学新闻网"
+        "topic": {
+          "name": "就业",
+          "count": 3
+        }
       },
       {
         "channel": "Google 新闻",
@@ -4897,7 +5207,11 @@
         "date": "2027-01-02",
         "first": "2027-01-02",
         "last": "2027-01-02",
-        "open": true
+        "open": true,
+        "topic": {
+          "name": "就业",
+          "count": 3
+        }
       },
       {
         "channel": "IT之家",
@@ -4956,7 +5270,11 @@
         "url": "https://www.ithome.com/1/050/864.htm",
         "date": "2027-01-02",
         "first": "2027-01-02",
-        "last": "2027-01-02"
+        "last": "2027-01-02",
+        "topic": {
+          "name": "智能",
+          "count": 7
+        }
       },
       {
         "channel": "IT之家",
@@ -5013,25 +5331,25 @@
       {
         "channel": "Hacker News",
         "type": "讨论",
-        "title": "Ask HN: What career will you switch to when AI replaces developers?",
-        "url": "https://news.ycombinator.com/item?id=51146328",
-        "date": "2027-01-01",
-        "first": "2027-01-02",
-        "last": "2027-01-02",
-        "discussion": "https://news.ycombinator.com/item?id=51146328",
-        "value": 549,
-        "unit": "积分"
-      },
-      {
-        "channel": "Hacker News",
-        "type": "讨论",
         "title": "Ask HN: What tools are you using to avoid AI lock in?",
         "url": "https://news.ycombinator.com/item?id=51147014",
         "date": "2027-01-01",
         "first": "2027-01-02",
         "last": "2027-01-02",
         "discussion": "https://news.ycombinator.com/item?id=51147014",
-        "value": 527,
+        "value": 609,
+        "unit": "积分"
+      },
+      {
+        "channel": "Hacker News",
+        "type": "讨论",
+        "title": "Ask HN: What career will you switch to when AI replaces developers?",
+        "url": "https://news.ycombinator.com/item?id=51146328",
+        "date": "2027-01-01",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "discussion": "https://news.ycombinator.com/item?id=51146328",
+        "value": 578,
         "unit": "积分"
       },
       {
@@ -5043,7 +5361,7 @@
         "first": "2027-01-02",
         "last": "2027-01-02",
         "discussion": "https://news.ycombinator.com/item?id=51147543",
-        "value": 453,
+        "value": 462,
         "unit": "积分"
       },
       {
@@ -5055,7 +5373,7 @@
         "first": "2027-01-02",
         "last": "2027-01-02",
         "discussion": "https://news.ycombinator.com/item?id=51147905",
-        "value": 379,
+        "value": 411,
         "unit": "积分",
         "example": true
       },
@@ -5132,6 +5450,30 @@
       {
         "channel": "Google 新闻",
         "type": "报道",
+        "title": "哈塞特：AI网络安全风险已较此前下降 美国政府正大规模加固网络防线 - 东方财富",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA4SHBQRjE0U3pZQU01MjJpQWkyZkhjRG8wUmJSOW1RNGQ4YkFVeXBjTmZwcUZ6dWFUclhDMkwxUDhqN0VZLUZTUS1yUHZyM3Q5elRaTzBuVFMzaU1PbTY4bjVuOThIZw?oc=5",
+        "date": "2027-01-01",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "author": "东方财富"
+      },
+      {
+        "channel": "Google 新闻",
+        "type": "报道",
+        "title": "中国发布《人工智能法》草案 域外管辖与AI安全成焦点 - RFI",
+        "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxPYnVzaEhzdGRPSjYydDlyS0JRUldrYTZFR1lERl9ETGVyd1pLY0JTR0xJYkNsb3B2X0pIbnlFcE1jZTNRcFRjR0VPMkhQWlpTcWtCZFJaOEtLU2h1NnFTZ3I2NFhyZGNpaGtybVlvYlFOemNyQjYtQldnZnRMbTQ4eEtORDAyd2dRaUNaWlhNc21XRmJtWHExT0p3MXc0T2pRLWgtVUtmaGhMT3ZrMF9yWUg3UG9IeUczVjNrMFl0RkoxM0FTVjhjaXFwTFZabl9GVVgwdlYybnJrMmIzUWtBLXNWTlhESzZkQmlpVmg1a1hwdlJlUjdOd3FFSDVVU1Q0a1dvUkdsWks0eDVxdlFSR19kU3BHV0tOdk9xSWNKcTdzekI4c2NYcDFZYnVjQ3UzeGNDNEY5TldZZnY0N1ZUTlJzRG5xbTNBNlNoOHYzTUFJenpLV0ZNZ3UyZ2RXeGlVNXc?oc=5",
+        "date": "2027-01-01",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "author": "RFI",
+        "topic": {
+          "name": "智能",
+          "count": 7
+        }
+      },
+      {
+        "channel": "Google 新闻",
+        "type": "报道",
         "title": "主持人演员观众皆为AI？安徽卫视跨年晚会引热议 - 观察者网",
         "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5EcDFtdjRFRlRIX2lxTXZuQVU3cnc3UDFJWkNZNG1iQ0pxWkN4WlRDR2dRU001V1UxU21ULVgyOUNwZ2wzdXdtQXR2TXVuUUdycEtjUDJlVkN0TFJRSm0xakhVc0RPQQ?oc=5",
         "date": "2027-01-01",
@@ -5152,42 +5494,22 @@
       {
         "channel": "Google 新闻",
         "type": "报道",
-        "title": "哈塞特：AI网络安全风险已较此前下降 美国政府正大规模加固网络防线 - 东方财富",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA4SHBQRjE0U3pZQU01MjJpQWkyZkhjRG8wUmJSOW1RNGQ4YkFVeXBjTmZwcUZ6dWFUclhDMkwxUDhqN0VZLUZTUS1yUHZyM3Q5elRaTzBuVFMzaU1PbTY4bjVuOThIZw?oc=5",
-        "date": "2027-01-01",
-        "first": "2027-01-02",
-        "last": "2027-01-02",
-        "author": "东方财富"
-      },
-      {
-        "channel": "Google 新闻",
-        "type": "报道",
-        "title": "连韦神都被 AI 逼急了，8 年心血 422 页论文紧急交卷，只因有人靠 AI 抢跑 - 36Kr",
-        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE11dXl2QmxxOWN4eVlrdEtrOGdad0tKa21RZllnMzZhZFduV2xWRkxBSjhvbDZXMjJfWVdHNUd2QlE5YVdYdjE1S0tBT1pnQQ?oc=5",
-        "date": "2027-01-01",
-        "first": "2027-01-02",
-        "last": "2027-01-02",
-        "author": "36Kr"
-      },
-      {
-        "channel": "Google 新闻",
-        "type": "报道",
-        "title": "中国发布《人工智能法》草案 域外管辖与AI安全成焦点 - RFI",
-        "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxPYnVzaEhzdGRPSjYydDlyS0JRUldrYTZFR1lERl9ETGVyd1pLY0JTR0xJYkNsb3B2X0pIbnlFcE1jZTNRcFRjR0VPMkhQWlpTcWtCZFJaOEtLU2h1NnFTZ3I2NFhyZGNpaGtybVlvYlFOemNyQjYtQldnZnRMbTQ4eEtORDAyd2dRaUNaWlhNc21XRmJtWHExT0p3MXc0T2pRLWgtVUtmaGhMT3ZrMF9yWUg3UG9IeUczVjNrMFl0RkoxM0FTVjhjaXFwTFZabl9GVVgwdlYybnJrMmIzUWtBLXNWTlhESzZkQmlpVmg1a1hwdlJlUjdOd3FFSDVVU1Q0a1dvUkdsWks0eDVxdlFSR19kU3BHV0tOdk9xSWNKcTdzekI4c2NYcDFZYnVjQ3UzeGNDNEY5TldZZnY0N1ZUTlJzRG5xbTNBNlNoOHYzTUFJenpLV0ZNZ3UyZ2RXeGlVNXc?oc=5",
-        "date": "2027-01-01",
-        "first": "2027-01-02",
-        "last": "2027-01-02",
-        "author": "RFI"
-      },
-      {
-        "channel": "Google 新闻",
-        "type": "报道",
         "title": "AI时代为何依然应该阅读科普？褚君浩院士这样说 - ThePaper.cn",
         "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBJZ3FEMTA3Sm9MTWl6WXFoeFpPNGhWR0t0U1k1Tm1EdDRCQUR6bWxDVkg3ODhicU9mVXpKaXZkclRNU0RHMkxudVhLcWRILWJqTDYwU1k1MjlZTk04c0toUQ?oc=5",
         "date": "2027-01-01",
         "first": "2027-01-02",
         "last": "2027-01-02",
         "author": "ThePaper.cn"
+      },
+      {
+        "channel": "Google 新闻",
+        "type": "报道",
+        "title": "马斯克：机器人AI真正难题在于海量视觉信息的实时处理 - 东方财富",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBfbVJoN1RNM2Vkc1otTy1POFJETHIxTFBoSWVIYlBHMlFldzdRb3JTRjVSTWo4d0ZERWxwSGRQT21zaTlTTDJvSkhwSjVoR2Z6clpWZ290aEpCQWEtUlJwWThDN01ZQQ?oc=5",
+        "date": "2027-01-01",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "author": "东方财富"
       },
       {
         "channel": "Google 新闻",
@@ -5212,6 +5534,16 @@
       {
         "channel": "Google 新闻",
         "type": "报道",
+        "title": "主持人、演员、观众都是AI！安徽卫视跨年晚会冲上热搜第一，部分画面还出现撞脸 - 21财经",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWU9MdUlIVldjMzZyMHVoQThmNUQzOU9fLUthdVBnNlVyVldKWUt2MS1YQ2hBaUlkY0xjcWZNcmZSelowN2doZnNtQU9UWXVPUFhuT2tqd0tnV2RCclpoVE0zclRIRFZtanRfaVNLNXg2YWczTHpGNWROb3FpVDdweThXT0NJQUEzbE1VXw?oc=5",
+        "date": "2027-01-01",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "author": "21财经"
+      },
+      {
+        "channel": "Google 新闻",
+        "type": "报道",
         "title": "产品观察丨做解压生意，AI按摩机器人已经在赚钱了 - 36Kr",
         "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBjUkQxRmdqZUpaYW9RRnBCX3NpUExWY2syLXkxa1pIMmxrT01VVkdYa3VQeHQ2aGJCUldlMzUwbmlacmo2RTdQcjNzRGlBUQ?oc=5",
         "date": "2027-01-01",
@@ -5222,12 +5554,12 @@
       {
         "channel": "Google 新闻",
         "type": "报道",
-        "title": "主持人、演员、观众都是AI！安徽卫视跨年晚会冲上热搜第一，部分画面还出现撞脸 - 21财经",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWU9MdUlIVldjMzZyMHVoQThmNUQzOU9fLUthdVBnNlVyVldKWUt2MS1YQ2hBaUlkY0xjcWZNcmZSelowN2doZnNtQU9UWXVPUFhuT2tqd0tnV2RCclpoVE0zclRIRFZtanRfaVNLNXg2YWczTHpGNWROb3FpVDdweThXT0NJQUEzbE1VXw?oc=5",
+        "title": "连韦神都被 AI 逼急了，8 年心血 422 页论文紧急交卷，只因有人靠 AI 抢跑 - 36Kr",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE11dXl2QmxxOWN4eVlrdEtrOGdad0tKa21RZllnMzZhZFduV2xWRkxBSjhvbDZXMjJfWVdHNUd2QlE5YVdYdjE1S0tBT1pnQQ?oc=5",
         "date": "2027-01-01",
         "first": "2027-01-02",
         "last": "2027-01-02",
-        "author": "21财经"
+        "author": "36Kr"
       },
       {
         "channel": "Google 新闻",
@@ -5248,7 +5580,7 @@
         "first": "2027-01-02",
         "last": "2027-01-02",
         "discussion": "https://news.ycombinator.com/item?id=51133672",
-        "value": 1490,
+        "value": 1494,
         "unit": "积分",
         "rank": 4,
         "topic": {
@@ -5265,7 +5597,7 @@
         "first": "2027-01-02",
         "last": "2027-01-02",
         "discussion": "https://news.ycombinator.com/item?id=51136885",
-        "value": 1113,
+        "value": 1127,
         "unit": "积分"
       },
       {
@@ -5277,7 +5609,7 @@
         "first": "2027-01-02",
         "last": "2027-01-02",
         "discussion": "https://news.ycombinator.com/item?id=51130327",
-        "value": 533,
+        "value": 535,
         "unit": "积分"
       },
       {
@@ -5291,6 +5623,23 @@
         "discussion": "https://news.ycombinator.com/item?id=51132881",
         "value": 281,
         "unit": "积分"
+      },
+      {
+        "channel": "哔哩哔哩",
+        "type": "作品",
+        "title": "如果时代红利能被买走，你会买哪一个？20年前的房子、10年前的电商、5年前的短视频，还是当下最火的人工 智能 ？",
+        "url": "https://www.bilibili.com/video/BV1Q12xz8Es5/",
+        "date": "2026-12-31",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "author": "北航90后副教授何静",
+        "value": 10245,
+        "unit": "赞",
+        "example": true,
+        "topic": {
+          "name": "智能",
+          "count": 7
+        }
       },
       {
         "channel": "TechCrunch",
@@ -5342,22 +5691,22 @@
       {
         "channel": "Google 新闻",
         "type": "报道",
-        "title": "Meta AI 主管汪滔为“人类愚蠢”言论致歉 - BBC",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1GMDMxLUc5Y2VqT29adW1fM2VhNEhqZXlGS3lBRnhVRGl2eDhCZl9yT0hGeGJzdFYwR2NiWkhtNEpPWjdoa21LbXhJNmhuYm90TTVUYzdJNFV4RHc4SmItZ2tteFkyQjDSAWxBVV95cUxQcmtyVGloYkVGcG1fenJ0aVFTTzdCcDJoNHdyTWYwS01URHVYVmhpUkYzOF9MVjFPd2VWVGJWZ3hRS3pjR0tmRE5FV1RrZzlTX0lVTnpGSERjQ1VSNVhNWF9VaDFnMlVLdlZ3QUo?oc=5",
-        "date": "2026-12-31",
-        "first": "2027-01-02",
-        "last": "2027-01-02",
-        "author": "BBC"
-      },
-      {
-        "channel": "Google 新闻",
-        "type": "报道",
         "title": "微短剧迎政策东风！AI视频应用提速 这6股业绩倍增可期(名单) - 东方财富",
         "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE41NTluQ3VLQ3lJcTc1S1h4SGttZWsxeVBQWUNuaE1USHRXU2VsT2RkbjQxQVN4eXpHandZdWRJYk9HTmh4dC0tYVc3Y1RKbTZEVHpZMDJJSDJDYkNncXdIVlRlSHJVQQ?oc=5",
         "date": "2026-12-31",
         "first": "2027-01-02",
         "last": "2027-01-02",
         "author": "东方财富"
+      },
+      {
+        "channel": "Google 新闻",
+        "type": "报道",
+        "title": "Meta AI 主管汪滔为“人类愚蠢”言论致歉 - BBC",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1GMDMxLUc5Y2VqT29adW1fM2VhNEhqZXlGS3lBRnhVRGl2eDhCZl9yT0hGeGJzdFYwR2NiWkhtNEpPWjdoa21LbXhJNmhuYm90TTVUYzdJNFV4RHc4SmItZ2tteFkyQjDSAWxBVV95cUxQcmtyVGloYkVGcG1fenJ0aVFTTzdCcDJoNHdyTWYwS01URHVYVmhpUkYzOF9MVjFPd2VWVGJWZ3hRS3pjR0tmRE5FV1RrZzlTX0lVTnpGSERjQ1VSNVhNWF9VaDFnMlVLdlZ3QUo?oc=5",
+        "date": "2026-12-31",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "author": "BBC"
       },
       {
         "channel": "Google 新闻",
@@ -5382,16 +5731,6 @@
       {
         "channel": "Google 新闻",
         "type": "报道",
-        "title": "50人影视团队转战AI短剧，4个月上线13部“爆款” - 武汉市人民政府",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE85TEN0VUpISXBIN2lkR3FTOGlpT29CX2Eya0dhT0Fibzg1NTdhYm9jay1HenZSVlNPVjlCV2kzZkRFVzU0Y0IzY0docWRwc0dyaHpQYU5FVThjb1hhbDJlck9ibjY3a0ZCSTdSdFluNzdjOFE?oc=5",
-        "date": "2026-12-31",
-        "first": "2027-01-02",
-        "last": "2027-01-02",
-        "author": "武汉市人民政府"
-      },
-      {
-        "channel": "Google 新闻",
-        "type": "报道",
         "title": "实测 MAGI-2.5：连创意都省了，我让 AI 自己当导演拍了部跨年动画 - 爱范儿",
         "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1mZThsUEt6TTNHZ0hBZTJaUGp3Q3VhSFk1LXJ4bjJpWEFubGE4REVnSUlMRjhPckZadjJGOFNadE1CR1E?oc=5",
         "date": "2026-12-31",
@@ -5399,6 +5738,16 @@
         "last": "2027-01-02",
         "author": "爱范儿",
         "example": true
+      },
+      {
+        "channel": "Google 新闻",
+        "type": "报道",
+        "title": "50人影视团队转战AI短剧，4个月上线13部“爆款” - 武汉市人民政府",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE85TEN0VUpISXBIN2lkR3FTOGlpT29CX2Eya0dhT0Fibzg1NTdhYm9jay1HenZSVlNPVjlCV2kzZkRFVzU0Y0IzY0docWRwc0dyaHpQYU5FVThjb1hhbDJlck9ibjY3a0ZCSTdSdFluNzdjOFE?oc=5",
+        "date": "2026-12-31",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "author": "武汉市人民政府"
       },
       {
         "channel": "Google 新闻",
@@ -5458,7 +5807,11 @@
         "date": "2026-12-31",
         "first": "2027-01-02",
         "last": "2027-01-02",
-        "author": "ThePaper.cn"
+        "author": "ThePaper.cn",
+        "topic": {
+          "name": "工作",
+          "count": 4
+        }
       },
       {
         "channel": "Google 新闻",
@@ -5483,6 +5836,20 @@
       {
         "channel": "Google 新闻",
         "type": "报道",
+        "title": "腾讯WorkBuddy打开AI办公新入口 - 21财经",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOakhYSS1tbjMtOHdCZlNTOVZKSkNneTE5bV9XOWJJbG1qUnBLQXp0UXJ6dVFQQVpBV3dzaWZOaWNpVXAySDZPRXNIUDM3T2hxN1U0OExUWGFtdFZJd2d4SDlsY1NxdXZJN2w1d1BjX1JfeDk3SnRGT2Q1TTZKM0l5VlRMT2d4eDhSWjRseA?oc=5",
+        "date": "2026-12-31",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "author": "21财经",
+        "topic": {
+          "name": "workbuddy",
+          "count": 2
+        }
+      },
+      {
+        "channel": "Google 新闻",
+        "type": "报道",
         "title": "《红楼梦》《我爱我家》AI二创视频接连下架，情怀与边界如何兼顾？ - 北京日报",
         "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNM1BQbmpvRGVqNEdtZ2JtSzEyeUxicUpJQkM3SDYtbktxUGZXMkdlY3gwMGRKaGdobV9ER0d6NElqbF9XQ0gzR3pIQ0ZUWkp3eWtjaFNqYkdLTDc1cFJuV3RZcDYwbkdOWGxMclFIXzhIeWRVVDh6M2RIOHZDeUp3cw?oc=5",
         "date": "2026-12-31",
@@ -5503,16 +5870,6 @@
       {
         "channel": "Google 新闻",
         "type": "报道",
-        "title": "AI安全概念年末狂飙成“黑马”，覆铜板指数年涨超40% - 东方财富",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1EVGkxSTFORXZfQlUyS0lKc2I1aVo1N3hlU1RKUUZHWFFKU0dTZGRiNEZmWkZYYVliT0t0N1huZzZhWkdkUTR6X1FnQjNUbnNDd3NsNUk0a3hNUGozUUowRDVrVHZIdw?oc=5",
-        "date": "2026-12-31",
-        "first": "2027-01-02",
-        "last": "2027-01-02",
-        "author": "东方财富"
-      },
-      {
-        "channel": "Google 新闻",
-        "type": "报道",
         "title": "罗振宇跨年演讲提及温氏：AI能给养殖行业带来什么？ - 东方财富",
         "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5PLWwwWFM2dGRfZ2hDODZSbUFnWnJzOUtld0dBcDRoY3Exc2p5cDNQblBfdURkanE1QTg5QXJiSUxBbWp1VkxFem5FTW1CMXhnZ3ZyazV1Q0NLZVNoODZia25Mb0F3dw?oc=5",
         "date": "2026-12-31",
@@ -5523,13 +5880,12 @@
       {
         "channel": "Google 新闻",
         "type": "报道",
-        "title": "两大AI创作工具赋能，超百部IP开放漫剧改编权，喜马拉雅助力好故事走向市场 - 新京报",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBtaWFnQ2k3SlRRQXVoenhheXlnZHd3MFM4RFI2aXV1ejJUX3dFeWRmVkJ3cFluaFZQUEJjMzBXRXRYSHFieWpmRUZiekF4akJORURMdmpKQkhRMlM0Q0dkQ01jOWE?oc=5",
+        "title": "AI安全概念年末狂飙成“黑马”，覆铜板指数年涨超40% - 东方财富",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1EVGkxSTFORXZfQlUyS0lKc2I1aVo1N3hlU1RKUUZHWFFKU0dTZGRiNEZmWkZYYVliT0t0N1huZzZhWkdkUTR6X1FnQjNUbnNDd3NsNUk0a3hNUGozUUowRDVrVHZIdw?oc=5",
         "date": "2026-12-31",
         "first": "2027-01-02",
         "last": "2027-01-02",
-        "author": "新京报",
-        "example": true
+        "author": "东方财富"
       },
       {
         "channel": "Google 新闻",
@@ -5545,22 +5901,23 @@
       {
         "channel": "Google 新闻",
         "type": "报道",
+        "title": "两大AI创作工具赋能，超百部IP开放漫剧改编权，喜马拉雅助力好故事走向市场 - 新京报",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBtaWFnQ2k3SlRRQXVoenhheXlnZHd3MFM4RFI2aXV1ejJUX3dFeWRmVkJ3cFluaFZQUEJjMzBXRXRYSHFieWpmRUZiekF4akJORURMdmpKQkhRMlM0Q0dkQ01jOWE?oc=5",
+        "date": "2026-12-31",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "author": "新京报",
+        "example": true
+      },
+      {
+        "channel": "Google 新闻",
+        "type": "报道",
         "title": "AI时代最稀缺的能力，不是“会生成”而是“会检验” - 新京报",
         "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE56TURxenBMdTFaNi13QUFiVUpub1hZcmdKemlBUThoLXMzYUZ4R2l0Q3F4ZFdSTzhfdlJmQkpfemRHWTdHSUJlUE5uU0xFMVdGWWdNRlQ1b0VDYnUzQkM0Ti1PcFY?oc=5",
         "date": "2026-12-31",
         "first": "2027-01-02",
         "last": "2027-01-02",
         "author": "新京报"
-      },
-      {
-        "channel": "Google 新闻",
-        "type": "报道",
-        "title": "腾讯WorkBuddy打开AI办公新入口 - 21财经",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOakhYSS1tbjMtOHdCZlNTOVZKSkNneTE5bV9XOWJJbG1qUnBLQXp0UXJ6dVFQQVpBV3dzaWZOaWNpVXAySDZPRXNIUDM3T2hxN1U0OExUWGFtdFZJd2d4SDlsY1NxdXZJN2w1d1BjX1JfeDk3SnRGT2Q1TTZKM0l5VlRMT2d4eDhSWjRseA?oc=5",
-        "date": "2026-12-31",
-        "first": "2027-01-02",
-        "last": "2027-01-02",
-        "author": "21财经"
       },
       {
         "channel": "Google 新闻",
@@ -5581,11 +5938,11 @@
         "first": "2027-01-02",
         "last": "2027-01-02",
         "discussion": "https://news.ycombinator.com/item?id=51120884",
-        "value": 1150,
+        "value": 1152,
         "unit": "积分",
         "topic": {
           "name": "llm",
-          "count": 5
+          "count": 6
         }
       },
       {
@@ -5597,7 +5954,7 @@
         "first": "2027-01-02",
         "last": "2027-01-02",
         "discussion": "https://news.ycombinator.com/item?id=51120843",
-        "value": 714,
+        "value": 715,
         "unit": "积分",
         "topic": {
           "name": "agent",
@@ -5629,7 +5986,7 @@
         "first": "2027-01-02",
         "last": "2027-01-02",
         "discussion": "https://news.ycombinator.com/item?id=51115249",
-        "value": 329,
+        "value": 330,
         "unit": "积分"
       },
       {
@@ -5640,9 +5997,9 @@
         "date": "2026-12-30",
         "first": "2027-01-02",
         "last": "2027-01-02",
-        "value": 39,
+        "value": 41,
         "unit": "赞同",
-        "rank": 4
+        "rank": 5
       },
       {
         "channel": "Hugging Face",
@@ -5652,11 +6009,11 @@
         "date": "2026-12-30",
         "first": "2027-01-02",
         "last": "2027-01-02",
-        "value": 28,
+        "value": 29,
         "unit": "赞同",
         "topic": {
           "name": "llm",
-          "count": 5
+          "count": 6
         }
       },
       {
@@ -5767,16 +6124,6 @@
       {
         "channel": "Google 新闻",
         "type": "报道",
-        "title": "2026，触摸AI的脉动 - 新华网",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSzMtSGRzV0E1Vk5XSWZld2xITjJEeU5CT1pZRTlwWmQtb1ZZZDJFUVlKOUNwUmcxWjl2emVxd3ZoWVJoem1mWmZTMEpBVU43UXFNQzRpNmV3NUdWbHQ2RTc5bXUxX2NrVFdza0RNY01OUWRMQ3FHaXJqaU9IbGVCbWJB?oc=5",
-        "date": "2026-12-30",
-        "first": "2027-01-02",
-        "last": "2027-01-02",
-        "author": "新华网"
-      },
-      {
-        "channel": "Google 新闻",
-        "type": "报道",
         "title": "现实版AI大劫案：17小时数百笔转账，1800万现金丢失 - 21财经",
         "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRmxOWUlmRFZsUXVfYkNqcE0zdWk5QmhVaGNYenlhM1VHSGgtMElUZmsyeXFXUFdPOFhrcjgwSHdsLWlXVV96V2E3Qms4aldPekRnc0gzZEs2RTZ5MnhETkptRGZuS1M5NmoxVlF2b0JITTdHeVB4SThnSTcweTNxbjM3Q3RwWElqWjZtXw?oc=5",
         "date": "2026-12-30",
@@ -5787,12 +6134,12 @@
       {
         "channel": "Google 新闻",
         "type": "报道",
-        "title": "AI 时代，我们该如何守住人类的主体性 - InfoQ.cn",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5DMnRfYkx3UWo2Zk5mdnRwNklxeVhlajhFSnpGMjdkLVY1ZEh5YjZGSGZqMTkwRVNObWtHdHBrYTNrdUMxbWVGUVhUdzJJeFo0UzZnQXgtZjFoMFV6alE?oc=5",
+        "title": "2026，触摸AI的脉动 - 新华网",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSzMtSGRzV0E1Vk5XSWZld2xITjJEeU5CT1pZRTlwWmQtb1ZZZDJFUVlKOUNwUmcxWjl2emVxd3ZoWVJoem1mWmZTMEpBVU43UXFNQzRpNmV3NUdWbHQ2RTc5bXUxX2NrVFdza0RNY01OUWRMQ3FHaXJqaU9IbGVCbWJB?oc=5",
         "date": "2026-12-30",
         "first": "2027-01-02",
         "last": "2027-01-02",
-        "author": "InfoQ.cn"
+        "author": "新华网"
       },
       {
         "channel": "Google 新闻",
@@ -5837,22 +6184,26 @@
       {
         "channel": "Google 新闻",
         "type": "报道",
+        "title": "决胜物理AI，酷特智能的中国AI样板 - 21财经",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbktyQjBqX3pyVE40aWdid2xIbGRSd2hmM0hTaVFjV1MxRW5BVzV4cDEyOFhlXzVzWF9WSUItT1NhU3otMGxEdUxXckwxd19kVmpMUlVYRnZpcGxFcWVKakxHVnRacjZhd05EM2VoTjhDTUpJakMzRkdRRHBrcVJVTlRRRXdzUkFsM0F5Yg?oc=5",
+        "date": "2026-12-30",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "author": "21财经",
+        "topic": {
+          "name": "智能",
+          "count": 7
+        }
+      },
+      {
+        "channel": "Google 新闻",
+        "type": "报道",
         "title": "2027，AI开始“造自己” - 东方财富",
         "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5OckVEekVfZ29feHhCV2wwS3A3NXlHNU9MejcxUGpLS1IzSnBXQjhRSjZhRDFFeHBudEdLVUhQTFZUYzIwdEo3NVVON1B3NXExcHNGc3NkYWtieGhsWVdLRGR4RUl1dw?oc=5",
         "date": "2026-12-30",
         "first": "2027-01-02",
         "last": "2027-01-02",
         "author": "东方财富"
-      },
-      {
-        "channel": "Google 新闻",
-        "type": "报道",
-        "title": "决胜物理AI，酷特智能的中国AI样板 - 21财经",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbktyQjBqX3pyVE40aWdid2xIbGRSd2hmM0hTaVFjV1MxRW5BVzV4cDEyOFhlXzVzWF9WSUItT1NhU3otMGxEdUxXckwxd19kVmpMUlVYRnZpcGxFcWVKakxHVnRacjZhd05EM2VoTjhDTUpJakMzRkdRRHBrcVJVTlRRRXdzUkFsM0F5Yg?oc=5",
-        "date": "2026-12-30",
-        "first": "2027-01-02",
-        "last": "2027-01-02",
-        "author": "21财经"
       },
       {
         "channel": "Google 新闻",
@@ -5877,42 +6228,12 @@
       {
         "channel": "Google 新闻",
         "type": "报道",
-        "title": "邓煜：探索AI的边界，并在那里提出新问题 - 人民日报-有品质的新闻",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE10eU02dnd3TWZLajVpU2ZzSVA0NnBxNHlDU0NQeHNMVngxSDFyRFdhY2NZa3pHU3JTTHZ0WjhrcDVKeVF1al96bmpOaEdzVmU1QmtmNThCcW9mMC1MNnV6dXJuTDJ5LTJC?oc=5",
-        "date": "2026-12-30",
-        "first": "2027-01-02",
-        "last": "2027-01-02",
-        "author": "人民日报-有品质的新闻"
-      },
-      {
-        "channel": "Google 新闻",
-        "type": "报道",
-        "title": "当AI黑手来敲门｜AI是怎么“黑化”的？银企直联为何没防住？ - ThePaper.cn",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9td1BMUktTQXhKc29VS25SMXZZdzBxMk5qNjVKRlBzVE1XXzcxSXItb3VoX045YUQ5TzlmMGRGLTZ5Z2xKSHJfcnQ2WnlmRGRZVWJWcFpLN3EtcmRPaGlnMQ?oc=5",
-        "date": "2026-12-30",
-        "first": "2027-01-02",
-        "last": "2027-01-02",
-        "author": "ThePaper.cn"
-      },
-      {
-        "channel": "Google 新闻",
-        "type": "报道",
         "title": "谷歌两款AI模型代码被盗 全球AI安全警钟再响 - 联合早报",
         "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBhN1dxaGIta1hCdVU2Ty10OWVGVE5fai1STEcwOFAzQ2poSjFTeENTblFocXY0Nzc3OTNCVHlWR3lBN3kwUXpidmJiWXJQYU1TTS1iTldvMHRMbjBxOWctWjJjTzE0ODRWQkZv?oc=5",
         "date": "2026-12-30",
         "first": "2027-01-02",
         "last": "2027-01-02",
         "author": "联合早报"
-      },
-      {
-        "channel": "Google 新闻",
-        "type": "报道",
-        "title": "微软AI掌门人新年预测：“外星智能”年底降临，生物学进度一年顶十年 - 麻省理工科技评论",
-        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1zT1FOUVNkTW9RYml5M2NELWpfeUR2bEkydkpIeFpla1E0bHA4aEh1TksxdENfZDREN1BhYTl5ZVZQTVJIQm1fbFlMcVhtWnpHc0dOYXNsRQ?oc=5",
-        "date": "2026-12-30",
-        "first": "2027-01-02",
-        "last": "2027-01-02",
-        "author": "麻省理工科技评论"
       },
       {
         "channel": "Google 新闻",
@@ -5927,12 +6248,36 @@
       {
         "channel": "Google 新闻",
         "type": "报道",
+        "title": "当AI黑手来敲门｜AI是怎么“黑化”的？银企直联为何没防住？ - ThePaper.cn",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9td1BMUktTQXhKc29VS25SMXZZdzBxMk5qNjVKRlBzVE1XXzcxSXItb3VoX045YUQ5TzlmMGRGLTZ5Z2xKSHJfcnQ2WnlmRGRZVWJWcFpLN3EtcmRPaGlnMQ?oc=5",
+        "date": "2026-12-30",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "author": "ThePaper.cn"
+      },
+      {
+        "channel": "Google 新闻",
+        "type": "报道",
         "title": "AI智能体让人类沦为效率瓶颈，文章探讨如何对抗AI虚无主义 - 虎嗅网",
         "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1KbWdDRGpHX1BQSDV2UmZUQ2NwRGVxQVRET2dOM1plYkN2VUVQZUNiMko4My1qZXJHTmU4aUhSekoxSXhkZXBBUU5wNnZrLXdxNW5WSw?oc=5",
         "date": "2026-12-30",
         "first": "2027-01-02",
         "last": "2027-01-02",
-        "author": "虎嗅网"
+        "author": "虎嗅网",
+        "topic": {
+          "name": "智能",
+          "count": 7
+        }
+      },
+      {
+        "channel": "Google 新闻",
+        "type": "报道",
+        "title": "邓煜：探索AI的边界，并在那里提出新问题 - ThePaper.cn",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB5VmpkMnBBMDd3WXN2WUNTY3NxVkJseUNpZHlvRHpLNW02SkI0alVHbXpIQ1BfUEJoN005RTc0bS1PVFBWTUJUQnJRS0hZSzJvekZ2MEM0MFpYUzcyRjQ2Nw?oc=5",
+        "date": "2026-12-30",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "author": "ThePaper.cn"
       },
       {
         "channel": "Google 新闻",
@@ -5962,7 +6307,11 @@
         "date": "2026-12-30",
         "first": "2027-01-02",
         "last": "2027-01-02",
-        "author": "东方财富"
+        "author": "东方财富",
+        "topic": {
+          "name": "智能",
+          "count": 7
+        }
       },
       {
         "channel": "Google 新闻",
@@ -5986,6 +6335,40 @@
         "topic": {
           "name": "agent",
           "count": 10
+        }
+      },
+      {
+        "channel": "Google 新闻",
+        "type": "报道",
+        "title": "AI 时代，我们该如何守住人类的主体性 - InfoQ.cn",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5DMnRfYkx3UWo2Zk5mdnRwNklxeVhlajhFSnpGMjdkLVY1ZEh5YjZGSGZqMTkwRVNObWtHdHBrYTNrdUMxbWVGUVhUdzJJeFo0UzZnQXgtZjFoMFV6alE?oc=5",
+        "date": "2026-12-30",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "author": "InfoQ.cn"
+      },
+      {
+        "channel": "Google 新闻",
+        "type": "报道",
+        "title": "邓煜：探索AI的边界，并在那里提出新问题 - 人民日报-有品质的新闻",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE10eU02dnd3TWZLajVpU2ZzSVA0NnBxNHlDU0NQeHNMVngxSDFyRFdhY2NZa3pHU3JTTHZ0WjhrcDVKeVF1al96bmpOaEdzVmU1QmtmNThCcW9mMC1MNnV6dXJuTDJ5LTJC?oc=5",
+        "date": "2026-12-30",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "author": "人民日报-有品质的新闻"
+      },
+      {
+        "channel": "Google 新闻",
+        "type": "报道",
+        "title": "微软AI掌门人新年预测：“外星智能”年底降临，生物学进度一年顶十年 - 麻省理工科技评论",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1zT1FOUVNkTW9RYml5M2NELWpfeUR2bEkydkpIeFpla1E0bHA4aEh1TksxdENfZDREN1BhYTl5ZVZQTVJIQm1fbFlMcVhtWnpHc0dOYXNsRQ?oc=5",
+        "date": "2026-12-30",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "author": "麻省理工科技评论",
+        "topic": {
+          "name": "智能",
+          "count": 7
         }
       },
       {
@@ -6054,7 +6437,7 @@
         "first": "2027-01-02",
         "last": "2027-01-02",
         "discussion": "https://news.ycombinator.com/item?id=51098769",
-        "value": 478,
+        "value": 479,
         "unit": "积分"
       },
       {
@@ -6090,7 +6473,7 @@
         "date": "2026-12-29",
         "first": "2027-01-02",
         "last": "2027-01-02",
-        "value": 104,
+        "value": 110,
         "unit": "赞同",
         "rank": 1,
         "topic": {
@@ -6122,9 +6505,9 @@
         "date": "2026-12-29",
         "first": "2027-01-02",
         "last": "2027-01-02",
-        "value": 38,
+        "value": 43,
         "unit": "赞同",
-        "rank": 5,
+        "rank": 4,
         "topic": {
           "name": "agent",
           "count": 10
@@ -6300,7 +6683,7 @@
         "unit": "赞同",
         "topic": {
           "name": "llm",
-          "count": 5
+          "count": 6
         }
       },
       {
@@ -6465,7 +6848,11 @@
         "date": "2026-12-29",
         "first": "2027-01-02",
         "last": "2027-01-02",
-        "author": "InfoQ.cn"
+        "author": "InfoQ.cn",
+        "topic": {
+          "name": "部署",
+          "count": 3
+        }
       },
       {
         "channel": "Google 新闻",
@@ -6515,7 +6902,11 @@
         "date": "2026-12-29",
         "first": "2027-01-02",
         "last": "2027-01-02",
-        "author": "东方财富"
+        "author": "东方财富",
+        "topic": {
+          "name": "系统",
+          "count": 3
+        }
       },
       {
         "channel": "Google 新闻",
@@ -6535,7 +6926,11 @@
         "date": "2026-12-29",
         "first": "2027-01-02",
         "last": "2027-01-02",
-        "author": "华尔街日报中文网"
+        "author": "华尔街日报中文网",
+        "topic": {
+          "name": "就业",
+          "count": 3
+        }
       },
       {
         "channel": "Google 新闻",
@@ -6550,32 +6945,12 @@
       {
         "channel": "Google 新闻",
         "type": "报道",
-        "title": "360周鸿祎：AI攻击已 “直接奔着钱去” - 东方财富",
-        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBHejA3LXk3RzVDemMyWU1TM2RfMzRuWFB3cld2UldzUHN4eThHY0xUY2stRklDVFczNEpYeDJtcWxlQ0prbnpTYUxOMlZrZm1pU1pSNWlWQjhZTHM1THFkTGxrcw?oc=5",
-        "date": "2026-12-29",
-        "first": "2027-01-02",
-        "last": "2027-01-02",
-        "author": "东方财富"
-      },
-      {
-        "channel": "Google 新闻",
-        "type": "报道",
         "title": "2026台湾年终回顾：安全压力持续、AI热潮带动经济、九合一选举 - BBC",
         "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1hdFBhSlZ4aWtnTy1mM2swOWNhekxKRlE0RUphQmdnbU1xcFdoeU45UmFSN25tREdfMnFSbzBWcnpQVXVSZHA2MldyamswZzBKSENIS0NqcWtUM1AwZFZObk5qREFtYzjSAWxBVV95cUxOS0FmQlV5V1JMc0hsR2Vod3gwM3ZzWmFERlFSWWJlVG5oTzRSUjBlOFNzcTdVSjVWWGFUS0FjQWVtcnJxRUxoeFNsU1ZkLWkzNC1TeHBrM1hlX2FMVGVQaXRObE5GallOX0RVRGY?oc=5",
         "date": "2026-12-29",
         "first": "2027-01-02",
         "last": "2027-01-02",
         "author": "BBC"
-      },
-      {
-        "channel": "Google 新闻",
-        "type": "报道",
-        "title": "科技巨头加码、机器人进实验室，AI制药进入闭环竞速 - 21财经",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQndLNTFVUGFSbjJSZFdkbEg2d1VKZHhOUDN4WGROaFcxbVZ5cEdQSGhNbUU2WGh2NkVqWkdScDJzNHozb0RUOHNYZXBBVjU3bFNvaFBCdmNWNG5mSnVDUmlzYmNtcl8zVjVlbW9kMjNNaW93OXBnLVdfNTBySXhnM1hsYw?oc=5",
-        "date": "2026-12-29",
-        "first": "2027-01-02",
-        "last": "2027-01-02",
-        "author": "21财经"
       },
       {
         "channel": "Google",
@@ -6594,6 +6969,30 @@
         "date": "2026-12-29",
         "first": "2027-01-02",
         "last": "2027-01-02"
+      },
+      {
+        "channel": "Google 新闻",
+        "type": "报道",
+        "title": "360周鸿祎：AI攻击已 “直接奔着钱去” - 东方财富",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBHejA3LXk3RzVDemMyWU1TM2RfMzRuWFB3cld2UldzUHN4eThHY0xUY2stRklDVFczNEpYeDJtcWxlQ0prbnpTYUxOMlZrZm1pU1pSNWlWQjhZTHM1THFkTGxrcw?oc=5",
+        "date": "2026-12-29",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "author": "东方财富",
+        "topic": {
+          "name": "直接",
+          "count": 3
+        }
+      },
+      {
+        "channel": "Google 新闻",
+        "type": "报道",
+        "title": "科技巨头加码、机器人进实验室，AI制药进入闭环竞速 - 21财经",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQndLNTFVUGFSbjJSZFdkbEg2d1VKZHhOUDN4WGROaFcxbVZ5cEdQSGhNbUU2WGh2NkVqWkdScDJzNHozb0RUOHNYZXBBVjU3bFNvaFBCdmNWNG5mSnVDUmlzYmNtcl8zVjVlbW9kMjNNaW93OXBnLVdfNTBySXhnM1hsYw?oc=5",
+        "date": "2026-12-29",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "author": "21财经"
       },
       {
         "channel": "Google 新闻",
@@ -6733,7 +7132,7 @@
         "date": "2026-12-28",
         "first": "2027-01-02",
         "last": "2027-01-02",
-        "value": 25,
+        "value": 26,
         "unit": "赞同",
         "topic": {
           "name": "agent",
@@ -7004,18 +7403,6 @@
         }
       },
       {
-        "channel": "Hacker News",
-        "type": "讨论",
-        "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
-        "url": "https://github.com/CyberTofue/Superintelligence-1",
-        "date": "2026-12-26",
-        "first": "2027-01-02",
-        "last": "2027-01-02",
-        "discussion": "https://news.ycombinator.com/item?id=51062125",
-        "value": 254,
-        "unit": "积分"
-      },
-      {
         "channel": "TechCrunch",
         "type": "报道",
         "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
@@ -7036,6 +7423,18 @@
       {
         "channel": "Hacker News",
         "type": "讨论",
+        "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+        "url": "https://github.com/CyberTofue/Superintelligence-1",
+        "date": "2026-12-26",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "discussion": "https://news.ycombinator.com/item?id=51062125",
+        "value": 254,
+        "unit": "积分"
+      },
+      {
+        "channel": "Hacker News",
+        "type": "讨论",
         "title": "Inference Cooperative",
         "url": "https://docs.inference.coop/",
         "date": "2026-12-25",
@@ -7044,22 +7443,6 @@
         "discussion": "https://news.ycombinator.com/item?id=51050669",
         "value": 442,
         "unit": "积分"
-      },
-      {
-        "channel": "Hacker News",
-        "type": "讨论",
-        "title": "Evil Attractor States in LLMs",
-        "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-        "date": "2026-12-25",
-        "first": "2027-01-02",
-        "last": "2027-01-02",
-        "discussion": "https://news.ycombinator.com/item?id=51054983",
-        "value": 254,
-        "unit": "积分",
-        "topic": {
-          "name": "llm",
-          "count": 5
-        }
       },
       {
         "channel": "Hugging Face",
@@ -7073,8 +7456,21 @@
         "unit": "赞同",
         "topic": {
           "name": "vibe",
-          "count": 2
+          "count": 3
         }
+      },
+      {
+        "channel": "哔哩哔哩",
+        "type": "作品",
+        "title": "两个 AI 分头写前后端，怎么一联调就得返工？｜契约先行",
+        "url": "https://www.bilibili.com/video/BV1thSuz2Eaz/",
+        "date": "2026-12-25",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "author": "Mr括号",
+        "value": 5601,
+        "unit": "赞",
+        "example": true
       },
       {
         "channel": "TechCrunch",
@@ -7110,6 +7506,22 @@
       {
         "channel": "Hacker News",
         "type": "讨论",
+        "title": "Evil Attractor States in LLMs",
+        "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+        "date": "2026-12-25",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "discussion": "https://news.ycombinator.com/item?id=51054983",
+        "value": 254,
+        "unit": "积分",
+        "topic": {
+          "name": "llm",
+          "count": 6
+        }
+      },
+      {
+        "channel": "Hacker News",
+        "type": "讨论",
         "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
         "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
         "date": "2026-12-24",
@@ -7127,7 +7539,7 @@
         "date": "2026-12-24",
         "first": "2027-01-02",
         "last": "2027-01-02",
-        "value": 0,
+        "value": 1,
         "unit": "赞同"
       },
       {
@@ -7187,7 +7599,7 @@
         "unit": "积分",
         "topic": {
           "name": "llm",
-          "count": 5
+          "count": 6
         }
       },
       {
@@ -7443,7 +7855,7 @@
         "unit": "积分",
         "topic": {
           "name": "vibe",
-          "count": 2
+          "count": 3
         }
       },
       {
@@ -7466,7 +7878,7 @@
         "date": "2026-12-22",
         "first": "2027-01-02",
         "last": "2027-01-02",
-        "value": 47,
+        "value": 51,
         "unit": "赞同",
         "rank": 2,
         "topic": {
@@ -7484,6 +7896,62 @@
         "last": "2027-01-02",
         "value": 8,
         "unit": "赞同"
+      },
+      {
+        "channel": "哔哩哔哩",
+        "type": "作品",
+        "title": "新一代碳基大模型，群友1.0 正式发布！",
+        "url": "https://www.bilibili.com/video/BV1aYUrzrExi/",
+        "date": "2026-12-22",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "author": "lowboy蛋",
+        "value": 151151,
+        "unit": "赞",
+        "example": true
+      },
+      {
+        "channel": "哔哩哔哩",
+        "type": "作品",
+        "title": "你管这叫忍者模拟器？感受痛苦吧！",
+        "url": "https://www.bilibili.com/video/BV1pUUrzhEtx/",
+        "date": "2026-12-22",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "author": "Jack-Cui",
+        "value": 62042,
+        "unit": "赞",
+        "example": true
+      },
+      {
+        "channel": "哔哩哔哩",
+        "type": "作品",
+        "title": "花了一万一，我才知道陪玩还有这种业务？",
+        "url": "https://www.bilibili.com/video/BV1SfUkzkEaR/",
+        "date": "2026-12-22",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "author": "GenJi是真想教会你",
+        "value": 18306,
+        "unit": "赞",
+        "example": true
+      },
+      {
+        "channel": "哔哩哔哩",
+        "type": "作品",
+        "title": "自部署大模型 0元实现Tokens自由 自建AI编程团队 | 华硕AI 智能体 电脑",
+        "url": "https://www.bilibili.com/video/BV1FYU6zXECK/",
+        "date": "2026-12-22",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "author": "技术胖",
+        "value": 10539,
+        "unit": "赞",
+        "example": true,
+        "topic": {
+          "name": "智能",
+          "count": 7
+        }
       },
       {
         "channel": "MIT Technology Review",
@@ -7612,7 +8080,7 @@
         "first": "2027-01-02",
         "last": "2027-01-02",
         "discussion": "https://news.ycombinator.com/item?id=50996047",
-        "value": 951,
+        "value": 952,
         "unit": "积分",
         "topic": {
           "name": "agent",
@@ -7694,7 +8162,7 @@
         "date": "2026-12-21",
         "first": "2027-01-02",
         "last": "2027-01-02",
-        "value": 0,
+        "value": 1,
         "unit": "赞同",
         "topic": {
           "name": "robot",
@@ -7711,6 +8179,19 @@
         "last": "2027-01-02",
         "value": 0,
         "unit": "赞同"
+      },
+      {
+        "channel": "哔哩哔哩",
+        "type": "作品",
+        "title": "什么电脑最适合跑AI？Win还是Mac？",
+        "url": "https://www.bilibili.com/video/BV1c3Swz7Ewc/",
+        "date": "2026-12-21",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "author": "GenJi是真想教会你",
+        "value": 39442,
+        "unit": "赞",
+        "example": true
       },
       {
         "channel": "MIT Technology Review",
@@ -7892,6 +8373,36 @@
         "unit": "赞同"
       },
       {
+        "channel": "哔哩哔哩",
+        "type": "作品",
+        "title": "【用小学知识学懂AI】《涌现系列》第三集：从大模型到 智能体 的发展过程中，涌现出哪些就业岗位？",
+        "url": "https://www.bilibili.com/video/BV1qrUJzdE7f/",
+        "date": "2026-12-20",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "author": "北航90后副教授何静",
+        "value": 15119,
+        "unit": "赞",
+        "example": true,
+        "topic": {
+          "name": "智能",
+          "count": 7
+        }
+      },
+      {
+        "channel": "哔哩哔哩",
+        "type": "作品",
+        "title": "盘点一周AI大事(12月20日)｜GPT6.3疯狂出圈",
+        "url": "https://www.bilibili.com/video/BV1TQUszsEVF/",
+        "date": "2026-12-20",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "author": "产品君",
+        "value": 8777,
+        "unit": "赞",
+        "example": true
+      },
+      {
         "channel": "Hacker News",
         "type": "讨论",
         "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
@@ -7965,7 +8476,8 @@
         "author": "编导爱德华",
         "value": 507671,
         "unit": "赞",
-        "example": true
+        "example": true,
+        "rank": 5
       },
       {
         "channel": "OpenAI",
@@ -8085,7 +8597,8 @@
         "author": "Flicker2045",
         "value": 590914,
         "unit": "赞",
-        "example": true
+        "example": true,
+        "rank": 4
       },
       {
         "channel": "MIT Technology Review",
@@ -8174,7 +8687,8 @@
         "author": "Flicker2045",
         "value": 610317,
         "unit": "赞",
-        "example": true
+        "example": true,
+        "rank": 3
       },
       {
         "channel": "Hugging Face",
@@ -8186,6 +8700,22 @@
         "last": "2027-01-02",
         "value": 0,
         "unit": "赞同"
+      },
+      {
+        "channel": "哔哩哔哩",
+        "type": "作品",
+        "title": "【2027最新】吊打全网！目前B站最全最细的WorkBuddy完整安装教学及保姆级教程，一个视频搞懂WorkBuddy完整工作流+实战技巧！（附资料）",
+        "url": "https://www.bilibili.com/video/BV1k7U3zgE7P/",
+        "date": "2026-12-16",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "author": "WorkBuddy教程官方",
+        "value": 5427,
+        "unit": "赞",
+        "topic": {
+          "name": "工作",
+          "count": 4
+        }
       },
       {
         "channel": "MIT Technology Review",
@@ -8487,6 +9017,22 @@
         "example": true
       },
       {
+        "channel": "哔哩哔哩",
+        "type": "作品",
+        "title": "【Codex保姆级教程】目前B站最新最全的Codex全套教程！从安装到实战，7天从入门到精通！附全套资料",
+        "url": "https://www.bilibili.com/video/BV1g3CXzZEet/",
+        "date": "2026-12-14",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "author": "Python零基础官方课程",
+        "value": 2340,
+        "unit": "赞",
+        "topic": {
+          "name": "codex",
+          "count": 2
+        }
+      },
+      {
         "channel": "OpenAI",
         "type": "官方",
         "title": "Is insurance the answer?",
@@ -8511,7 +9057,11 @@
         "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
         "date": "2026-12-14",
         "first": "2027-01-02",
-        "last": "2027-01-02"
+        "last": "2027-01-02",
+        "topic": {
+          "name": "codex",
+          "count": 2
+        }
       },
       {
         "channel": "OpenAI",
@@ -8520,7 +9070,11 @@
         "url": "https://openai.com/business/customer-stories/mixi-codex",
         "date": "2026-12-14",
         "first": "2027-01-02",
-        "last": "2027-01-02"
+        "last": "2027-01-02",
+        "topic": {
+          "name": "codex",
+          "count": 2
+        }
       },
       {
         "channel": "OpenAI",
@@ -8561,6 +9115,23 @@
         "date": "2026-12-14",
         "first": "2027-01-02",
         "last": "2027-01-02"
+      },
+      {
+        "channel": "哔哩哔哩",
+        "type": "作品",
+        "title": "国家免费教你系统学AI了！名校通识课、AI跨界应用、 智能体 搭建全都有，从入门到实战全覆盖 零基础直接学（编辑：振楠）",
+        "url": "https://www.bilibili.com/video/BV12ACkzpEPo/",
+        "date": "2026-12-13",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "author": "大象新闻",
+        "value": 20872,
+        "unit": "赞",
+        "example": true,
+        "topic": {
+          "name": "智能",
+          "count": 7
+        }
       },
       {
         "channel": "哔哩哔哩",
@@ -8614,6 +9185,18 @@
         "date": "2026-12-11",
         "first": "2027-01-02",
         "last": "2027-01-02"
+      },
+      {
+        "channel": "哔哩哔哩",
+        "type": "作品",
+        "title": "想学 WorkBuddy不知道从哪下手？2027 完整版从入门到精通，附配套案例资料",
+        "url": "https://www.bilibili.com/video/BV1kpCjzCEeu/",
+        "date": "2026-12-10",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "author": "机器学习入门到精通",
+        "value": 110,
+        "unit": "赞"
       },
       {
         "channel": "OpenAI",
@@ -8743,7 +9326,8 @@
         "author": "疯狂AI阁",
         "value": 652522,
         "unit": "赞",
-        "example": true
+        "example": true,
+        "rank": 2
       },
       {
         "channel": "哔哩哔哩",
@@ -8755,6 +9339,19 @@
         "last": "2027-01-02",
         "author": "人类观察所",
         "value": 68602,
+        "unit": "赞",
+        "example": true
+      },
+      {
+        "channel": "哔哩哔哩",
+        "type": "作品",
+        "title": "26年底 数百Agent长时间协作 系统架构是咋设计的",
+        "url": "https://www.bilibili.com/video/BV1mZCrzdE5k/",
+        "date": "2026-12-09",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "author": "gdymind",
+        "value": 4032,
         "unit": "赞",
         "example": true
       },
@@ -8813,6 +9410,33 @@
         "last": "2027-01-02",
         "author": "岩罗Crv",
         "value": 1611498,
+        "unit": "赞",
+        "example": true,
+        "rank": 1
+      },
+      {
+        "channel": "哔哩哔哩",
+        "type": "作品",
+        "title": "用一台电脑开网吧！32人一机大挑战！",
+        "url": "https://www.bilibili.com/video/BV1rXkfzFE9K/",
+        "date": "2026-12-08",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "author": "极客湾Geekerwan",
+        "value": 131989,
+        "unit": "赞",
+        "example": true
+      },
+      {
+        "channel": "哔哩哔哩",
+        "type": "作品",
+        "title": "RTX 5050卖1万？居然还要靠抢？2027普通人买得起笔记本电脑吗",
+        "url": "https://www.bilibili.com/video/BV1zqkZzHESJ/",
+        "date": "2026-12-08",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "author": "阿狸才不是受",
+        "value": 40571,
         "unit": "赞",
         "example": true
       },
@@ -8946,6 +9570,45 @@
         "example": true
       },
       {
+        "channel": "哔哩哔哩",
+        "type": "作品",
+        "title": "动动嘴就能做 App？阶跃 STEPX Neo 体验",
+        "url": "https://www.bilibili.com/video/BV1NxCuzbEav/",
+        "date": "2026-12-07",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "author": "胜利文绉绉",
+        "value": 22933,
+        "unit": "赞",
+        "example": true
+      },
+      {
+        "channel": "哔哩哔哩",
+        "type": "作品",
+        "title": "没错，我要加入华为了",
+        "url": "https://www.bilibili.com/video/BV1JnkSzcEQp/",
+        "date": "2026-12-07",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "author": "英雄哪里出来",
+        "value": 19895,
+        "unit": "赞",
+        "example": true
+      },
+      {
+        "channel": "哔哩哔哩",
+        "type": "作品",
+        "title": "黑马程序员AI编程零基础到企业级Agent旅行 智能体 实战项目，AI大模型开发必学SmartVoyage项目，应届生/零经验如何面试拿下AI大模型Offer",
+        "url": "https://www.bilibili.com/video/BV1vKkxzpEH7/",
+        "date": "2026-12-07",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "author": "黑马程序员",
+        "value": 2488,
+        "unit": "赞",
+        "example": true
+      },
+      {
         "channel": "Google",
         "type": "官方",
         "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
@@ -8984,6 +9647,18 @@
         "date": "2026-12-05",
         "first": "2027-01-02",
         "last": "2027-01-02"
+      },
+      {
+        "channel": "哔哩哔哩",
+        "type": "作品",
+        "title": "【48集】已付费，可白嫖！B站最全最细的WorkBuddy零基础教程（包含技能安装+表格分析+PPT制作+完整工作流）手把手教你从0成为AI办公高手",
+        "url": "https://www.bilibili.com/video/BV11Ckpz8EV2/",
+        "date": "2026-12-04",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "author": "workbuddy应用",
+        "value": 2135,
+        "unit": "赞"
       },
       {
         "channel": "OpenAI",
@@ -9492,16 +10167,16 @@
       {
         "name": "agent",
         "ids": [
-          1,
-          145,
-          154,
-          234,
-          246,
-          280,
-          284,
-          288,
-          313,
-          351
+          2,
+          172,
+          184,
+          264,
+          277,
+          315,
+          319,
+          323,
+          351,
+          390
         ],
         "recent": 10,
         "prev": 0,
@@ -9510,40 +10185,56 @@
       {
         "name": "claude",
         "ids": [
-          15,
-          185,
-          205,
-          263,
-          286,
-          300,
-          309,
-          311
+          30,
+          215,
+          235,
+          294,
+          321,
+          336,
+          347,
+          349
         ],
         "recent": 8,
         "prev": 0,
         "growing": false
       },
       {
-        "name": "gemini",
+        "name": "智能",
         "ids": [
-          20,
-          119,
-          229,
-          231,
-          278
+          75,
+          93,
+          108,
+          159,
+          166,
+          170,
+          175
         ],
-        "recent": 5,
+        "recent": 7,
         "prev": 0,
         "growing": false
       },
       {
         "name": "llm",
         "ids": [
-          8,
-          108,
-          113,
-          239,
-          250
+          0,
+          9,
+          137,
+          142,
+          274,
+          281
+        ],
+        "recent": 6,
+        "prev": 0,
+        "growing": false
+      },
+      {
+        "name": "gemini",
+        "ids": [
+          56,
+          148,
+          259,
+          261,
+          313
         ],
         "recent": 5,
         "prev": 0,
@@ -9552,21 +10243,44 @@
       {
         "name": "opus",
         "ids": [
-          20,
-          251,
-          300,
-          310
+          56,
+          282,
+          336,
+          348
         ],
         "recent": 4,
         "prev": 0,
         "growing": false
       },
       {
+        "name": "工作",
+        "ids": [
+          18,
+          47,
+          125,
+          372
+        ],
+        "recent": 4,
+        "prev": 0,
+        "growing": false
+      },
+      {
+        "name": "vibe",
+        "ids": [
+          46,
+          269,
+          301
+        ],
+        "recent": 3,
+        "prev": 0,
+        "growing": false
+      },
+      {
         "name": "kimi",
         "ids": [
-          242,
-          253,
-          267
+          272,
+          284,
+          298
         ],
         "recent": 3,
         "prev": 0,
@@ -9575,9 +10289,53 @@
       {
         "name": "flash",
         "ids": [
-          242,
-          253,
-          267
+          272,
+          284,
+          298
+        ],
+        "recent": 3,
+        "prev": 0,
+        "growing": false
+      },
+      {
+        "name": "系统",
+        "ids": [
+          34,
+          221,
+          409
+        ],
+        "recent": 3,
+        "prev": 0,
+        "growing": false
+      },
+      {
+        "name": "部署",
+        "ids": [
+          34,
+          216,
+          308
+        ],
+        "recent": 3,
+        "prev": 0,
+        "growing": false
+      },
+      {
+        "name": "就业",
+        "ids": [
+          66,
+          223,
+          344
+        ],
+        "recent": 3,
+        "prev": 0,
+        "growing": false
+      },
+      {
+        "name": "直接",
+        "ids": [
+          75,
+          228,
+          409
         ],
         "recent": 3,
         "prev": 0,
@@ -9586,19 +10344,29 @@
       {
         "name": "robot",
         "ids": [
-          114,
-          177,
-          345
+          143,
+          207,
+          384
         ],
         "recent": 3,
         "prev": 0,
         "growing": false
       },
       {
+        "name": "plaud",
+        "ids": [
+          33,
+          86
+        ],
+        "recent": 2,
+        "prev": 0,
+        "growing": false
+      },
+      {
         "name": "grok",
         "ids": [
-          20,
-          110
+          56,
+          139
         ],
         "recent": 2,
         "prev": 0,
@@ -9607,8 +10375,8 @@
       {
         "name": "gpt-6.3",
         "ids": [
-          20,
-          275
+          56,
+          310
         ],
         "recent": 2,
         "prev": 0,
@@ -9617,18 +10385,8 @@
       {
         "name": "neon",
         "ids": [
-          20,
-          251
-        ],
-        "recent": 2,
-        "prev": 0,
-        "growing": false
-      },
-      {
-        "name": "plaud",
-        "ids": [
-          29,
-          59
+          56,
+          282
         ],
         "recent": 2,
         "prev": 0,
@@ -9637,18 +10395,18 @@
       {
         "name": "chatgpt",
         "ids": [
-          76,
-          275
+          104,
+          310
         ],
         "recent": 2,
         "prev": 0,
         "growing": false
       },
       {
-        "name": "vibe",
+        "name": "workbuddy",
         "ids": [
-          240,
-          270
+          128,
+          372
         ],
         "recent": 2,
         "prev": 0,
@@ -9657,8 +10415,8 @@
       {
         "name": "k3.2",
         "ids": [
-          242,
-          267
+          272,
+          298
         ],
         "recent": 2,
         "prev": 0,
@@ -9667,8 +10425,18 @@
       {
         "name": "sonnet",
         "ids": [
-          261,
-          300
+          292,
+          336
+        ],
+        "recent": 2,
+        "prev": 0,
+        "growing": false
+      },
+      {
+        "name": "codex",
+        "ids": [
+          353,
+          400
         ],
         "recent": 2,
         "prev": 0,
@@ -14104,8 +14872,8 @@
       },
       {
         "channel": "哔哩哔哩",
-        "good": false,
-        "count": 0
+        "good": true,
+        "count": 20
       }
     ]
   },
@@ -14164,211 +14932,5 @@
         "checked": "2027-01-02T08:20:22.533Z"
       }
     }
-  },
-  "street": {
-    "good": true,
-    "last": "2027-01-02",
-    "rows": [
-      {
-        "name": "Kling 4.0",
-        "src": "https://clips.genativity.com/runs/v1-2026-10/kling-4-0__multishot-street-follow.mp4"
-      },
-      {
-        "name": "Wan 3.0",
-        "src": "https://clips.genativity.com/runs/v1-2026-10/wan-3-0__multishot-street-follow.mp4"
-      },
-      {
-        "name": "Vivix W1",
-        "src": "https://clips.genativity.com/runs/v1-vivix-2026-10/vivix-w1__multishot-street-follow.mp4"
-      },
-      {
-        "name": "FLUX 3",
-        "src": "https://clips.genativity.com/runs/v1-2026-10/flux-3__multishot-street-follow.mp4"
-      },
-      {
-        "name": "Kling 3.0 Turbo",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/kling-3-0-turbo__multishot-street-follow.mp4"
-      },
-      {
-        "name": "MiniMax H3",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/hailuo-h3__multishot-street-follow.mp4"
-      },
-      {
-        "name": "MiniMax Hailuo 02",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/hailuo-02__multishot-street-follow.mp4"
-      },
-      {
-        "name": "Google Veo 3.1",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/veo-3-1__multishot-street-follow.mp4"
-      },
-      {
-        "name": "Seedance 2.0",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/seedance-2-0__multishot-street-follow.mp4"
-      },
-      {
-        "name": "Grok Video",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/grok-video__multishot-street-follow.mp4"
-      },
-      {
-        "name": "Kling 3.0",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/kling-3-0__multishot-street-follow.mp4"
-      },
-      {
-        "name": "OpenAI Sora 2",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/sora-2__multishot-street-follow.mp4"
-      },
-      {
-        "name": "Google Gemini Omni",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/gemini-omni__multishot-street-follow.mp4"
-      },
-      {
-        "name": "Runway Gen-4.5",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/runway-gen-4__multishot-street-follow.mp4"
-      },
-      {
-        "name": "PixVerse v5.5",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/pixverse-v5-5__multishot-street-follow.mp4"
-      }
-    ]
-  },
-  "pour": {
-    "good": true,
-    "last": "2027-01-02",
-    "rows": [
-      {
-        "name": "FLUX 3",
-        "src": "https://clips.genativity.com/runs/v1-2026-10/flux-3__liquid-coffee-pour.mp4"
-      },
-      {
-        "name": "MiniMax H3",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/hailuo-h3__liquid-coffee-pour.mp4"
-      },
-      {
-        "name": "MiniMax Hailuo 02",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/hailuo-02__liquid-coffee-pour.mp4"
-      },
-      {
-        "name": "Google Veo 3.1",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/veo-3-1__liquid-coffee-pour.mp4"
-      },
-      {
-        "name": "Seedance 2.5",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/seedance-2-5__liquid-coffee-pour.mp4"
-      },
-      {
-        "name": "Seedance 2.0",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/seedance-2-0__liquid-coffee-pour.mp4"
-      },
-      {
-        "name": "Grok Video",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/grok-video__liquid-coffee-pour.mp4"
-      },
-      {
-        "name": "Google Gemini Omni",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/gemini-omni__liquid-coffee-pour.mp4"
-      },
-      {
-        "name": "Vivix W1",
-        "src": "https://clips.genativity.com/runs/v1-vivix-2026-10/vivix-w1__liquid-coffee-pour.mp4"
-      },
-      {
-        "name": "Wan 3.0",
-        "src": "https://clips.genativity.com/runs/v1-2026-10/wan-3-0__liquid-coffee-pour.mp4"
-      },
-      {
-        "name": "Kling 3.0 Turbo",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/kling-3-0-turbo__liquid-coffee-pour.mp4"
-      },
-      {
-        "name": "Kling 4.0",
-        "src": "https://clips.genativity.com/runs/v1-2026-10/kling-4-0__liquid-coffee-pour.mp4"
-      },
-      {
-        "name": "Kling 3.0",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/kling-3-0__liquid-coffee-pour.mp4"
-      },
-      {
-        "name": "PixVerse v5.5",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/pixverse-v5-5__liquid-coffee-pour.mp4"
-      },
-      {
-        "name": "Runway Gen-4.5",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/runway-gen-4__liquid-coffee-pour.mp4"
-      },
-      {
-        "name": "OpenAI Sora 2",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/sora-2__liquid-coffee-pour.mp4"
-      }
-    ]
-  },
-  "turn": {
-    "good": true,
-    "last": "2027-01-02",
-    "rows": [
-      {
-        "name": "Kling 4.0",
-        "src": "https://clips.genativity.com/runs/v1-2026-10/kling-4-0__face-turn-smile.mp4"
-      },
-      {
-        "name": "Wan 3.0",
-        "src": "https://clips.genativity.com/runs/v1-2026-10/wan-3-0__face-turn-smile.mp4"
-      },
-      {
-        "name": "Vivix W1",
-        "src": "https://clips.genativity.com/runs/v1-vivix-2026-10/vivix-w1__face-turn-smile.mp4"
-      },
-      {
-        "name": "FLUX 3",
-        "src": "https://clips.genativity.com/runs/v1-2026-10/flux-3__face-turn-smile.mp4"
-      },
-      {
-        "name": "PixVerse v5.5",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/pixverse-v5-5__face-turn-smile.mp4"
-      },
-      {
-        "name": "Runway Gen-4.5",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/runway-gen-4__face-turn-smile.mp4"
-      },
-      {
-        "name": "Kling 3.0 Turbo",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/kling-3-0-turbo__face-turn-smile.mp4"
-      },
-      {
-        "name": "MiniMax H3",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/hailuo-h3__face-turn-smile.mp4"
-      },
-      {
-        "name": "MiniMax Hailuo 02",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/hailuo-02__face-turn-smile.mp4"
-      },
-      {
-        "name": "Google Veo 3.1",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/veo-3-1__face-turn-smile.mp4"
-      },
-      {
-        "name": "Seedance 2.5",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/seedance-2-5__face-turn-smile.mp4"
-      },
-      {
-        "name": "Seedance 2.0",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/seedance-2-0__face-turn-smile.mp4"
-      },
-      {
-        "name": "Kling 3.0",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/kling-3-0__face-turn-smile.mp4"
-      },
-      {
-        "name": "OpenAI Sora 2",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/sora-2__face-turn-smile.mp4"
-      },
-      {
-        "name": "Google Gemini Omni",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/gemini-omni__face-turn-smile.mp4"
-      },
-      {
-        "name": "Grok Video",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/grok-video__face-turn-smile.mp4"
-      }
-    ]
   }
 }
