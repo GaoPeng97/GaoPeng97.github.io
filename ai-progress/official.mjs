@@ -141,7 +141,7 @@ export async function scan(previous={},fixture=''){
 if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
  const output=process.argv[2]||'official.json'
  const previous=existsSync(output)?JSON.parse(readFileSync(output)):{}
- const {discover}=await import('./signals.mjs')
+ const {discover,checkBili}=await import('./signals.mjs')
  const feed=await scan(previous,process.argv[3]).catch(e=>{
   if(!previous.rows?.length)throw e
   return {...previous,checked:new Date().toISOString().slice(0,10),status:previous.status.map(s=>({...s,good:false}))}
@@ -149,6 +149,9 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
  const bundled=existsSync('official.json')?JSON.parse(readFileSync('official.json')):{}
  const radar=await discover(feed.rows,previous.radar||bundled.radar||{})
  feed.radar=radar
+ feed.bili=await checkBili(bundled.bili?.stats||{},previous.bili?.stats)
+ console.log('Bilibili video snapshots',feed.bili.total,'stale',feed.bili.stale)
+ if(!feed.bili.listed||feed.bili.stale)console.log('::warning::Some published videos could not be refreshed')
  console.log('Discovery',radar.items.length,radar.topics.length)
  for(const s of radar.status)if(!s.good)console.log('::warning::No fresh results from '+s.channel)
  await Promise.all(Object.keys(prompts).map(async scene=>{

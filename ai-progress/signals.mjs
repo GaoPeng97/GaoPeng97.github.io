@@ -44,11 +44,18 @@ function link(raw){
   return u.href
  }catch{return ''}
 }
+// Vary the discovery sample. Approved community links are checked separately.
+export function biliSearch(t){
+ const dayIndex=Math.floor(t/day)
+ const query=['AI','AI动画','AI编程','AI短片','智能体','AI实测','AI创作','机器人'][dayIndex%8]
+ const order=Math.floor(dayIndex/8)%2?'click':'stow'
+ return 'https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword='+encodeURIComponent(query)+'&order='+order+'&pubtime_begin_s='+Math.floor((t-30*day)/1000)+'&pubtime_end_s='+Math.floor(t/1000)
+}
 export const sources=[
  ['hn','Hacker News','讨论',t=>'https://hn.algolia.com/api/v1/search?tags=story&numericFilters=created_at_i%3E'+Math.floor((t-14*day)/1000)+',points%3E40&hitsPerPage=300'],
  ['github','GitHub','开源','https://github.com/trending?since=daily'],
  ['hf','Hugging Face','研究','https://huggingface.co/api/daily_papers'],
- ['bili','哔哩哔哩','作品',t=>'https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=AI&order=click&pubtime_begin_s='+Math.floor((t-30*day)/1000)+'&pubtime_end_s='+Math.floor(t/1000)],
+ ['bili','哔哩哔哩','作品',biliSearch],
  ['ithome','IT之家','报道','https://www.ithome.com/rss/'],
  ['media','TechCrunch','报道','https://techcrunch.com/category/artificial-intelligence/feed/'],
  ['mit','MIT Technology Review','报道','https://www.technologyreview.com/topic/artificial-intelligence/feed'],
@@ -220,5 +227,64 @@ export async function discover(official,old={},now=Date.now()){
   }catch{}
  }
  return {...result,archive,status:status.sort((a,b)=>a.channel.localeCompare(b.channel))}
+}
+
+
+// Only released videos are public. Never read drafts, archive, user profiles or votes.
+const publicList='https://firestore.googleapis.com/v1/projects/ai-progress-97-4fca9390/databases/(default)/documents/videos?pageSize=300&mask.fieldPaths=url&mask.fieldPaths=details.track'
+async function getJson(url){
+ const r=await exec('curl',['--compressed','--proto','=https','-fsS','--max-time','9',url],{maxBuffer:2*1024*1024})
+ return JSON.parse(r.stdout)
+}
+export function publishedBvids(documents){
+ const ids=new Set()
+ for(const {fields:f} of documents){
+  const track=f?.details?.mapValue?.fields?.track?.stringValue
+  if(track&&track!=='community'&&track!=='front')continue
+  const id=f?.url?.stringValue?.match(/^https:\/\/www\.bilibili\.com\/video\/(BV[a-zA-Z0-9]{10})(?:\/|\?|$)/)?.[1]
+  if(id)ids.add(id)
+ }
+ return [...ids]
+}
+export function videoStat(id,body,now){
+ const x=body?.data
+ if(body?.code!==0||x?.bvid!==id||!Number.isSafeInteger(x?.stat?.like)||x.stat.like<0||!(x.pubdate>0)||!x.title)return
+ const cover=String(x.pic||'').replace(/^http:/,'https:')
+ return {likes:x.stat.like,checked:new Date(now).toISOString(),date:iso(x.pubdate*1000+8*3600000),
+  author:clean(x.owner?.name).slice(0,50),title:clean(x.title).slice(0,160),
+  cover:/^https:\/\/i\d+\.hdslb\.com\/bfs\/archive\/[a-f0-9]+\.(jpg|png|webp)$/i.test(cover)?cover:''}
+}
+export async function checkBili(seed,old={},now=Date.now(),request=getJson){
+ let published=[],listed=false
+ try{
+  let token=''
+  do{
+   const body=await request(publicList+(token?'&pageToken='+encodeURIComponent(token):''))
+   if(body.error)throw Error('list')
+   published.push(...publishedBvids(body.documents||[]))
+   token=body.nextPageToken
+  }while(token)
+  listed=true
+ }catch{}
+ const ids=[...new Set([...published,...Object.keys(seed).filter(id=>seed[id].editorial),...(!listed?Object.keys(old):[])])].filter(id=>/^BV[a-zA-Z0-9]{10}$/.test(id))
+ const stats={}
+ for(const id of ids){
+  const x=old[id]||seed[id]
+  if(x){const {editorial,...data}=x;stats[id]=data}
+ }
+ // Limit calls and renew the oldest snapshots first. Unknown counts stay unknown.
+ const pending=ids.filter(id=>!stats[id]||iso(Date.parse(stats[id].checked))!==iso(now))
+  .sort((a,b)=>(stats[a]?.checked||'').localeCompare(stats[b]?.checked||''))
+ let updated=0
+ for(const id of pending.slice(0,24)){
+  try{
+   const body=await request('https://api.bilibili.com/x/web-interface/view?bvid='+id)
+   if([-352,-412,-509].includes(body.code))break
+   const value=videoStat(id,body,now)
+   if(value){stats[id]=value;updated++}
+  }catch(e){if(/(412|403|429)/.test(e.message))break}
+  if(request===getJson)await new Promise(resolve=>setTimeout(resolve,600))
+ }
+ return {listed,total:ids.length,updated,stale:pending.length-updated,stats}
 }
 
