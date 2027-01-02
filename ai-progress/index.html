@@ -1932,6 +1932,9 @@ nav.pulse-subnav{position:static;margin:0 auto 18px;max-width:1260px;min-height:
  .inbox.management{max-height:none}
  .inbox .manage-list{min-height:175px}
 }
+
+.bili-info{display:block;color:#acafb6;font-size:.79rem;line-height:1.55;margin-top:3px}
+.math-context{padding:20px 24px;background:#171a1d;border-radius:16px;max-width:1045px;margin-bottom:14px}.math-context p{margin-bottom:0}
 </style>
 
 
@@ -1961,7 +1964,7 @@ function showEntrance(){
 }
 if(window.firebaseConfig){
  const script=document.createElement('script')
- script.src='./community.js?v=45e58eec8c'
+ script.src='./community.js?v=afa2e49dcc'
  script.onerror=()=>{showEntrance();label.textContent='登录服务未能加载，请检查网络后重试。';retryButton.hidden=false}
  document.head.appendChild(script)
 }else{
