@@ -3523,6 +3523,16 @@
       {
         "channel": "Google 新闻",
         "type": "报道",
+        "title": "安徽卫视全AI跨年晚会上了热搜，再热闹终究缺点人味儿 - 北京日报",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcDFWN0RtSlVYd3lJLWZOZ1I1NUdJbmppN0pIRFFVSk9pbXNVVHdIbExocm9zQlN1WGJQLTJXd2ZWNEZ1Y2ZQWm1MWlZVZnlRZDA2U3l6MDRvdnRDYjkzMWxmNk9LR0VEeGs0Z0ZhTUFzWC1rUGktX0Q0THJqRlpaYg?oc=5",
+        "date": "2027-01-02",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "author": "北京日报"
+      },
+      {
+        "channel": "Google 新闻",
+        "type": "报道",
         "title": "当主持人、演员、观众全都是AI…… | 风向标工作室 - 新京报",
         "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5mMlUxbGJoNjFxNnlfVXdpbFBhWWloNXFjRWRNd280enBmU2tmWHFnVzVoVURFellITHpyX1hsOHBzdDVmSURISXJ2YkVVZTV6eGFGOGQ0SXRTVmNzbzB4M0hsM0U?oc=5",
         "date": "2027-01-02",
@@ -3561,16 +3571,6 @@
         "open": true
       },
       {
-        "channel": "Google 新闻",
-        "type": "报道",
-        "title": "安徽卫视全AI跨年晚会上了热搜，再热闹终究缺点人味儿 - 北京日报",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcDFWN0RtSlVYd3lJLWZOZ1I1NUdJbmppN0pIRFFVSk9pbXNVVHdIbExocm9zQlN1WGJQLTJXd2ZWNEZ1Y2ZQWm1MWlZVZnlRZDA2U3l6MDRvdnRDYjkzMWxmNk9LR0VEeGs0Z0ZhTUFzWC1rUGktX0Q0THJqRlpaYg?oc=5",
-        "date": "2027-01-02",
-        "first": "2027-01-02",
-        "last": "2027-01-02",
-        "author": "北京日报"
-      },
-      {
         "channel": "Hacker News",
         "type": "讨论",
         "title": "Ask HN: What career will you switch to when AI replaces developers?",
@@ -3579,7 +3579,7 @@
         "first": "2027-01-02",
         "last": "2027-01-02",
         "discussion": "https://news.ycombinator.com/item?id=51146328",
-        "value": 527,
+        "value": 534,
         "unit": "积分"
       },
       {
@@ -3591,7 +3591,7 @@
         "first": "2027-01-02",
         "last": "2027-01-02",
         "discussion": "https://news.ycombinator.com/item?id=51147014",
-        "value": 496,
+        "value": 503,
         "unit": "积分"
       },
       {
@@ -3615,7 +3615,7 @@
         "first": "2027-01-02",
         "last": "2027-01-02",
         "discussion": "https://news.ycombinator.com/item?id=51147905",
-        "value": 363,
+        "value": 371,
         "unit": "积分",
         "example": true
       },
@@ -3702,8 +3702,8 @@
       {
         "channel": "Google 新闻",
         "type": "报道",
-        "title": "哈塞特：AI网络安全风险已较此前下降 美国政府正大规模加固网络防线 - 东方财富",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA4SHBQRjE0U3pZQU01MjJpQWkyZkhjRG8wUmJSOW1RNGQ4YkFVeXBjTmZwcUZ6dWFUclhDMkwxUDhqN0VZLUZTUS1yUHZyM3Q5elRaTzBuVFMzaU1PbTY4bjVuOThIZw?oc=5",
+        "title": "AI越过地平线 | 年终特稿 - 东方财富",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5za2x6aHdISU9iY2tsX3ZZdkp5X01SOFNwY3pLUG45MEJ1blFLT3FsSDd5Y25oOU93NE00REl2S2pRdE9hUjhxWThpWTBlS3k5MEZwVWNrWDBDWEQ4dnhkWmRtOTUzdw?oc=5",
         "date": "2027-01-01",
         "first": "2027-01-02",
         "last": "2027-01-02",
@@ -3712,8 +3712,8 @@
       {
         "channel": "Google 新闻",
         "type": "报道",
-        "title": "AI越过地平线 | 年终特稿 - 东方财富",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5za2x6aHdISU9iY2tsX3ZZdkp5X01SOFNwY3pLUG45MEJ1blFLT3FsSDd5Y25oOU93NE00REl2S2pRdE9hUjhxWThpWTBlS3k5MEZwVWNrWDBDWEQ4dnhkWmRtOTUzdw?oc=5",
+        "title": "哈塞特：AI网络安全风险已较此前下降 美国政府正大规模加固网络防线 - 东方财富",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA4SHBQRjE0U3pZQU01MjJpQWkyZkhjRG8wUmJSOW1RNGQ4YkFVeXBjTmZwcUZ6dWFUclhDMkwxUDhqN0VZLUZTUS1yUHZyM3Q5elRaTzBuVFMzaU1PbTY4bjVuOThIZw?oc=5",
         "date": "2027-01-01",
         "first": "2027-01-02",
         "last": "2027-01-02",
@@ -3742,6 +3742,16 @@
       {
         "channel": "Google 新闻",
         "type": "报道",
+        "title": "AI时代为何依然应该阅读科普？褚君浩院士这样说 - ThePaper.cn",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBJZ3FEMTA3Sm9MTWl6WXFoeFpPNGhWR0t0U1k1Tm1EdDRCQUR6bWxDVkg3ODhicU9mVXpKaXZkclRNU0RHMkxudVhLcWRILWJqTDYwU1k1MjlZTk04c0toUQ?oc=5",
+        "date": "2027-01-01",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "author": "ThePaper.cn"
+      },
+      {
+        "channel": "Google 新闻",
+        "type": "报道",
         "title": "安徽卫视跨年主持人、演员、观众都是AI - 凤凰网",
         "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFAxSm5WcVdobVd4MHEwRUowRnJ4d3FHV0RDOFg1UmgwaFNDcHplbXRkWWNkNVp5SThoUzZLNUo3SXlSZmxjVUNFMmVqazQ?oc=5",
         "date": "2027-01-01",
@@ -3758,16 +3768,6 @@
         "first": "2027-01-02",
         "last": "2027-01-02",
         "author": "中国经营网"
-      },
-      {
-        "channel": "Google 新闻",
-        "type": "报道",
-        "title": "AI时代为何依然应该阅读科普？褚君浩院士这样说 - ThePaper.cn",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBJZ3FEMTA3Sm9MTWl6WXFoeFpPNGhWR0t0U1k1Tm1EdDRCQUR6bWxDVkg3ODhicU9mVXpKaXZkclRNU0RHMkxudVhLcWRILWJqTDYwU1k1MjlZTk04c0toUQ?oc=5",
-        "date": "2027-01-01",
-        "first": "2027-01-02",
-        "last": "2027-01-02",
-        "author": "ThePaper.cn"
       },
       {
         "channel": "Google 新闻",
@@ -3825,7 +3825,7 @@
         "first": "2027-01-02",
         "last": "2027-01-02",
         "discussion": "https://news.ycombinator.com/item?id=51136885",
-        "value": 1108,
+        "value": 1109,
         "unit": "积分"
       },
       {
@@ -4063,12 +4063,12 @@
       {
         "channel": "Google 新闻",
         "type": "报道",
-        "title": "AI时代最稀缺的能力，不是“会生成”而是“会检验” - 新京报",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE56TURxenBMdTFaNi13QUFiVUpub1hZcmdKemlBUThoLXMzYUZ4R2l0Q3F4ZFdSTzhfdlJmQkpfemRHWTdHSUJlUE5uU0xFMVdGWWdNRlQ1b0VDYnUzQkM0Ti1PcFY?oc=5",
+        "title": "腾讯WorkBuddy打开AI办公新入口 - 21财经",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOakhYSS1tbjMtOHdCZlNTOVZKSkNneTE5bV9XOWJJbG1qUnBLQXp0UXJ6dVFQQVpBV3dzaWZOaWNpVXAySDZPRXNIUDM3T2hxN1U0OExUWGFtdFZJd2d4SDlsY1NxdXZJN2w1d1BjX1JfeDk3SnRGT2Q1TTZKM0l5VlRMT2d4eDhSWjRseA?oc=5",
         "date": "2026-12-31",
         "first": "2027-01-02",
         "last": "2027-01-02",
-        "author": "新京报"
+        "author": "21财经"
       },
       {
         "channel": "Google 新闻",
@@ -4089,6 +4089,16 @@
         "first": "2027-01-02",
         "last": "2027-01-02",
         "author": "东方财富"
+      },
+      {
+        "channel": "Google 新闻",
+        "type": "报道",
+        "title": "AI时代最稀缺的能力，不是“会生成”而是“会检验” - 新京报",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE56TURxenBMdTFaNi13QUFiVUpub1hZcmdKemlBUThoLXMzYUZ4R2l0Q3F4ZFdSTzhfdlJmQkpfemRHWTdHSUJlUE5uU0xFMVdGWWdNRlQ1b0VDYnUzQkM0Ti1PcFY?oc=5",
+        "date": "2026-12-31",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "author": "新京报"
       },
       {
         "channel": "Google 新闻",
@@ -4306,16 +4316,6 @@
       {
         "channel": "Google 新闻",
         "type": "报道",
-        "title": "2026，触摸AI的脉动 - 新华网",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSzMtSGRzV0E1Vk5XSWZld2xITjJEeU5CT1pZRTlwWmQtb1ZZZDJFUVlKOUNwUmcxWjl2emVxd3ZoWVJoem1mWmZTMEpBVU43UXFNQzRpNmV3NUdWbHQ2RTc5bXUxX2NrVFdza0RNY01OUWRMQ3FHaXJqaU9IbGVCbWJB?oc=5",
-        "date": "2026-12-30",
-        "first": "2027-01-02",
-        "last": "2027-01-02",
-        "author": "新华网"
-      },
-      {
-        "channel": "Google 新闻",
-        "type": "报道",
         "title": "现实版AI大劫案：17小时数百笔转账，1800万现金丢失 - 21财经",
         "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRmxOWUlmRFZsUXVfYkNqcE0zdWk5QmhVaGNYenlhM1VHSGgtMElUZmsyeXFXUFdPOFhrcjgwSHdsLWlXVV96V2E3Qms4aldPekRnc0gzZEs2RTZ5MnhETkptRGZuS1M5NmoxVlF2b0JITTdHeVB4SThnSTcweTNxbjM3Q3RwWElqWjZtXw?oc=5",
         "date": "2026-12-30",
@@ -4326,22 +4326,22 @@
       {
         "channel": "Google 新闻",
         "type": "报道",
-        "title": "AI 时代，我们该如何守住人类的主体性 - InfoQ.cn",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5DMnRfYkx3UWo2Zk5mdnRwNklxeVhlajhFSnpGMjdkLVY1ZEh5YjZGSGZqMTkwRVNObWtHdHBrYTNrdUMxbWVGUVhUdzJJeFo0UzZnQXgtZjFoMFV6alE?oc=5",
-        "date": "2026-12-30",
-        "first": "2027-01-02",
-        "last": "2027-01-02",
-        "author": "InfoQ.cn"
-      },
-      {
-        "channel": "Google 新闻",
-        "type": "报道",
         "title": "AI产业强劲拉动全球投资贸易 - 新华网",
         "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5VNEhMQzVjbnh6OFNscGtBUTlLTDlxc3lQdUxqRGwtOExEazNXTDdWYXczQmpOb1k4T0dTZnJCMnYyejZOdFdwaE9abFo2enp1ajRhUWtLYTF2WUdMLVlrQzZDTUZhTjlHdVRnZWRSTmdJMmROLWVpR0dWTGc?oc=5",
         "date": "2026-12-30",
         "first": "2027-01-02",
         "last": "2027-01-02",
         "author": "新华网"
+      },
+      {
+        "channel": "Google 新闻",
+        "type": "报道",
+        "title": "AI 时代，我们该如何守住人类的主体性 - InfoQ.cn",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5DMnRfYkx3UWo2Zk5mdnRwNklxeVhlajhFSnpGMjdkLVY1ZEh5YjZGSGZqMTkwRVNObWtHdHBrYTNrdUMxbWVGUVhUdzJJeFo0UzZnQXgtZjFoMFV6alE?oc=5",
+        "date": "2026-12-30",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "author": "InfoQ.cn"
       },
       {
         "channel": "Google 新闻",
@@ -4516,6 +4516,26 @@
       {
         "channel": "Google 新闻",
         "type": "报道",
+        "title": "问路2027：AI行业的9个前瞻性共识 - 36Kr",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5Jc1FNc2w2WkVNQTZReTVVZmU5V3hadGxURTM0OWl3NE5EczRpdXUwbS1QVEpnN19xSE5VYWF4NDVqc0duYlNBSWQ0endGQQ?oc=5",
+        "date": "2026-12-30",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "author": "36Kr"
+      },
+      {
+        "channel": "Google 新闻",
+        "type": "报道",
+        "title": "2026，触摸AI的脉动 - 新华网",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSzMtSGRzV0E1Vk5XSWZld2xITjJEeU5CT1pZRTlwWmQtb1ZZZDJFUVlKOUNwUmcxWjl2emVxd3ZoWVJoem1mWmZTMEpBVU43UXFNQzRpNmV3NUdWbHQ2RTc5bXUxX2NrVFdza0RNY01OUWRMQ3FHaXJqaU9IbGVCbWJB?oc=5",
+        "date": "2026-12-30",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "author": "新华网"
+      },
+      {
+        "channel": "Google 新闻",
+        "type": "报道",
         "title": "大睡还是学AI？Personal Agent给出第三种答案丨Y-Talk「歪说」第4期 - 21财经",
         "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYkpDRXpIU0JPWGI2UFMzbENZelZYOVpqVUk0d0ZFZ2NOVDBnRDdhd082ZGhkREVWdU1xa1JPWlY2M2NhbktkekU4TzFRdWpaRS1nSzZuUVZLMW82NWU5V0RERV80RXdzYUNWWmVhbVhlaTVXc2w2ZHBJV3RpdXlRX1FhQUZ5bzRhQ01NWg?oc=5",
         "date": "2026-12-30",
@@ -4536,16 +4556,6 @@
         "first": "2027-01-02",
         "last": "2027-01-02",
         "author": "北京日报"
-      },
-      {
-        "channel": "Google 新闻",
-        "type": "报道",
-        "title": "问路2027：AI行业的9个前瞻性共识 - 36Kr",
-        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5Jc1FNc2w2WkVNQTZReTVVZmU5V3hadGxURTM0OWl3NE5EczRpdXUwbS1QVEpnN19xSE5VYWF4NDVqc0duYlNBSWQ0endGQQ?oc=5",
-        "date": "2026-12-30",
-        "first": "2027-01-02",
-        "last": "2027-01-02",
-        "author": "36Kr"
       },
       {
         "channel": "Hacker News",
@@ -4629,7 +4639,7 @@
         "date": "2026-12-29",
         "first": "2027-01-02",
         "last": "2027-01-02",
-        "value": 100,
+        "value": 101,
         "unit": "赞同",
         "rank": 1,
         "topic": {
@@ -8028,15 +8038,15 @@
         "name": "agent",
         "ids": [
           1,
-          136,
-          145,
-          225,
-          237,
-          271,
-          275,
-          279,
-          304,
-          342
+          138,
+          146,
+          226,
+          238,
+          272,
+          276,
+          280,
+          305,
+          343
         ],
         "recent": 10,
         "prev": 0,
@@ -8045,13 +8055,13 @@
       {
         "name": "claude",
         "ids": [
-          176,
-          196,
-          254,
-          277,
-          291,
-          300,
-          302
+          177,
+          197,
+          255,
+          278,
+          292,
+          301,
+          303
         ],
         "recent": 7,
         "prev": 0,
@@ -8061,10 +8071,10 @@
         "name": "llm",
         "ids": [
           8,
-          99,
-          104,
-          230,
-          241
+          100,
+          105,
+          231,
+          242
         ],
         "recent": 5,
         "prev": 0,
@@ -8073,10 +8083,10 @@
       {
         "name": "gemini",
         "ids": [
-          110,
-          220,
-          222,
-          269
+          111,
+          221,
+          223,
+          270
         ],
         "recent": 4,
         "prev": 0,
@@ -8085,9 +8095,9 @@
       {
         "name": "kimi",
         "ids": [
-          233,
-          244,
-          258
+          234,
+          245,
+          259
         ],
         "recent": 3,
         "prev": 0,
@@ -8096,9 +8106,9 @@
       {
         "name": "flash",
         "ids": [
-          233,
-          244,
-          258
+          234,
+          245,
+          259
         ],
         "recent": 3,
         "prev": 0,
@@ -8107,9 +8117,9 @@
       {
         "name": "opus",
         "ids": [
-          242,
-          291,
-          301
+          243,
+          292,
+          302
         ],
         "recent": 3,
         "prev": 0,
@@ -8118,9 +8128,9 @@
       {
         "name": "robot",
         "ids": [
-          105,
-          168,
-          336
+          106,
+          169,
+          337
         ],
         "recent": 3,
         "prev": 0,
@@ -8140,7 +8150,7 @@
         "name": "grok",
         "ids": [
           37,
-          101
+          102
         ],
         "recent": 2,
         "prev": 0,
@@ -8150,7 +8160,7 @@
         "name": "chatgpt",
         "ids": [
           69,
-          266
+          267
         ],
         "recent": 2,
         "prev": 0,
@@ -8159,8 +8169,8 @@
       {
         "name": "vibe",
         "ids": [
-          231,
-          261
+          232,
+          262
         ],
         "recent": 2,
         "prev": 0,
@@ -8169,8 +8179,8 @@
       {
         "name": "k3.2",
         "ids": [
-          233,
-          258
+          234,
+          259
         ],
         "recent": 2,
         "prev": 0,
@@ -8179,8 +8189,8 @@
       {
         "name": "sonnet",
         "ids": [
-          252,
-          291
+          253,
+          292
         ],
         "recent": 2,
         "prev": 0,
@@ -11741,6 +11751,78 @@
       }
     ]
   },
+  "bili": {
+    "listed": true,
+    "total": 8,
+    "updated": 0,
+    "stale": 0,
+    "stats": {
+      "BV1RiSMzWE3a": {
+        "date": "2026-12-25",
+        "likes": 282752,
+        "author": "爱神北海",
+        "title": "《天师且慢》第一回 | 红线，鬼都怕的人，今天被鬼找上了门，中式志怪短片红线，用GPT6.3配合可灵4.5preview，3小时独立生成【UP动画剧场】",
+        "cover": "https://i0.hdslb.com/bfs/archive/bc1c4643b79aadad3f2310027ba704f427b92626.jpg",
+        "checked": "2027-01-02T08:20:19.449Z"
+      },
+      "BV1xKURzqEbi": {
+        "date": "2026-12-21",
+        "likes": 118681,
+        "author": "见新咯",
+        "title": "《鬼灭之刃：无限城篇》十五分钟加长版三柱大战上弦之一",
+        "cover": "https://i0.hdslb.com/bfs/archive/1f0ee717d60a7e2832dbdbcb5888a6df52444255.jpg",
+        "checked": "2027-01-02T08:20:20.090Z"
+      },
+      "BV1EVC7zzEFw": {
+        "date": "2026-12-10",
+        "likes": 831564,
+        "author": "疯狂AI阁",
+        "title": "《无礼治无理》1-4合集【AI月月抢位赛】",
+        "cover": "https://i0.hdslb.com/bfs/archive/06ce0e5ebcc81aca153653fbf1496d2c3fc654c4.jpg",
+        "checked": "2027-01-02T08:20:20.707Z"
+      },
+      "BV1GUZoBFEfY": {
+        "date": "2026-02-22",
+        "likes": 83228,
+        "author": "塔塔here",
+        "title": "AI创作大赛受害者实录，seedance 2.0+5张图片+1天=AI电影短片《头脑风暴》-【B站AI创作大赛-开放赛道】",
+        "cover": "https://i1.hdslb.com/bfs/archive/d6db4ed95b665b61eee03014b13768554617d4a4.jpg",
+        "checked": "2027-01-02T08:20:21.331Z"
+      },
+      "BV1sQGA6EEjp": {
+        "date": "2026-07-31",
+        "likes": 15678,
+        "author": "程序员鱼皮",
+        "title": "27 岁，我终于做出了自己的游戏！但是一行代码都没写【B站AI创造公开赛】",
+        "cover": "https://i1.hdslb.com/bfs/archive/4c02c755430bbd17cca07aa3e37a25a7bded4620.jpg",
+        "checked": "2027-01-02T08:20:21.959Z"
+      },
+      "BV1tMEy6nEYW": {
+        "date": "2026-06-12",
+        "likes": 6872,
+        "author": "無限空間之王",
+        "title": "我做了一台没装任何软件的电脑：你点开什么，AI 就当场给你编什么【B站AI创造公开赛】",
+        "cover": "https://i0.hdslb.com/bfs/archive/f3917b91aad4acb97014d6348186f69c766f9291.jpg",
+        "checked": "2027-01-02T08:20:22.533Z"
+      },
+      "BV1adwQz9Eus": {
+        "date": "2026-03-17",
+        "likes": 6324,
+        "author": "不正经的前端啊",
+        "title": "龙虾退散潮，我做了一期OpenClaw理性入门教程｜上",
+        "cover": "https://i2.hdslb.com/bfs/archive/abc0fee5a57bfaabf4a498d9219662850d0135de.jpg",
+        "checked": "2027-01-02T08:20:23.117Z"
+      },
+      "BV1xH6iBLExu": {
+        "date": "2026-01-30",
+        "likes": 83458,
+        "author": "北航90后副教授何静",
+        "title": "【生成式人工智能应用实战（慕课版）】北航90后副教授何静带你走进新生小白人工智能的第一课",
+        "cover": "https://i0.hdslb.com/bfs/archive/e71326441d4daa74da94306d5303c17a94ebc9d9.jpg",
+        "checked": "2027-01-02T08:20:23.761Z"
+      }
+    }
+  },
   "pour": {
     "good": true,
     "last": "2027-01-02",
@@ -11811,72 +11893,6 @@
       }
     ]
   },
-  "street": {
-    "good": true,
-    "last": "2027-01-02",
-    "rows": [
-      {
-        "name": "Kling 4.0",
-        "src": "https://clips.genativity.com/runs/v1-2026-10/kling-4-0__multishot-street-follow.mp4"
-      },
-      {
-        "name": "Wan 3.0",
-        "src": "https://clips.genativity.com/runs/v1-2026-10/wan-3-0__multishot-street-follow.mp4"
-      },
-      {
-        "name": "Vivix W1",
-        "src": "https://clips.genativity.com/runs/v1-vivix-2026-10/vivix-w1__multishot-street-follow.mp4"
-      },
-      {
-        "name": "FLUX 3",
-        "src": "https://clips.genativity.com/runs/v1-2026-10/flux-3__multishot-street-follow.mp4"
-      },
-      {
-        "name": "Kling 3.0 Turbo",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/kling-3-0-turbo__multishot-street-follow.mp4"
-      },
-      {
-        "name": "MiniMax H3",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/hailuo-h3__multishot-street-follow.mp4"
-      },
-      {
-        "name": "MiniMax Hailuo 02",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/hailuo-02__multishot-street-follow.mp4"
-      },
-      {
-        "name": "Google Veo 3.1",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/veo-3-1__multishot-street-follow.mp4"
-      },
-      {
-        "name": "Seedance 2.0",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/seedance-2-0__multishot-street-follow.mp4"
-      },
-      {
-        "name": "Grok Video",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/grok-video__multishot-street-follow.mp4"
-      },
-      {
-        "name": "Kling 3.0",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/kling-3-0__multishot-street-follow.mp4"
-      },
-      {
-        "name": "OpenAI Sora 2",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/sora-2__multishot-street-follow.mp4"
-      },
-      {
-        "name": "Google Gemini Omni",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/gemini-omni__multishot-street-follow.mp4"
-      },
-      {
-        "name": "Runway Gen-4.5",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/runway-gen-4__multishot-street-follow.mp4"
-      },
-      {
-        "name": "PixVerse v5.5",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/pixverse-v5-5__multishot-street-follow.mp4"
-      }
-    ]
-  },
   "turn": {
     "good": true,
     "last": "2027-01-02",
@@ -11944,6 +11960,72 @@
       {
         "name": "Grok Video",
         "src": "https://clips.genativity.com/runs/v1-2026-09/grok-video__face-turn-smile.mp4"
+      }
+    ]
+  },
+  "street": {
+    "good": true,
+    "last": "2027-01-02",
+    "rows": [
+      {
+        "name": "Kling 4.0",
+        "src": "https://clips.genativity.com/runs/v1-2026-10/kling-4-0__multishot-street-follow.mp4"
+      },
+      {
+        "name": "Wan 3.0",
+        "src": "https://clips.genativity.com/runs/v1-2026-10/wan-3-0__multishot-street-follow.mp4"
+      },
+      {
+        "name": "Vivix W1",
+        "src": "https://clips.genativity.com/runs/v1-vivix-2026-10/vivix-w1__multishot-street-follow.mp4"
+      },
+      {
+        "name": "FLUX 3",
+        "src": "https://clips.genativity.com/runs/v1-2026-10/flux-3__multishot-street-follow.mp4"
+      },
+      {
+        "name": "Kling 3.0 Turbo",
+        "src": "https://clips.genativity.com/runs/v1-2026-09/kling-3-0-turbo__multishot-street-follow.mp4"
+      },
+      {
+        "name": "MiniMax H3",
+        "src": "https://clips.genativity.com/runs/v1-2026-09/hailuo-h3__multishot-street-follow.mp4"
+      },
+      {
+        "name": "MiniMax Hailuo 02",
+        "src": "https://clips.genativity.com/runs/v1-2026-09/hailuo-02__multishot-street-follow.mp4"
+      },
+      {
+        "name": "Google Veo 3.1",
+        "src": "https://clips.genativity.com/runs/v1-2026-09/veo-3-1__multishot-street-follow.mp4"
+      },
+      {
+        "name": "Seedance 2.0",
+        "src": "https://clips.genativity.com/runs/v1-2026-09/seedance-2-0__multishot-street-follow.mp4"
+      },
+      {
+        "name": "Grok Video",
+        "src": "https://clips.genativity.com/runs/v1-2026-09/grok-video__multishot-street-follow.mp4"
+      },
+      {
+        "name": "Kling 3.0",
+        "src": "https://clips.genativity.com/runs/v1-2026-09/kling-3-0__multishot-street-follow.mp4"
+      },
+      {
+        "name": "OpenAI Sora 2",
+        "src": "https://clips.genativity.com/runs/v1-2026-09/sora-2__multishot-street-follow.mp4"
+      },
+      {
+        "name": "Google Gemini Omni",
+        "src": "https://clips.genativity.com/runs/v1-2026-09/gemini-omni__multishot-street-follow.mp4"
+      },
+      {
+        "name": "Runway Gen-4.5",
+        "src": "https://clips.genativity.com/runs/v1-2026-09/runway-gen-4__multishot-street-follow.mp4"
+      },
+      {
+        "name": "PixVerse v5.5",
+        "src": "https://clips.genativity.com/runs/v1-2026-09/pixverse-v5-5__multishot-street-follow.mp4"
       }
     ]
   }
