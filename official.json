@@ -4620,6 +4620,83 @@
       {
         "channel": "IT之家",
         "type": "报道",
+        "title": "Anthropic 在美三州试点注册年龄核验，未满 18 岁无法使用 Claude",
+        "url": "https://www.ithome.com/1/050/973.htm",
+        "date": "2027-01-02",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "open": true,
+        "topic": {
+          "name": "claude",
+          "count": 8
+        }
+      },
+      {
+        "channel": "IT之家",
+        "type": "报道",
+        "title": "领取你的「IT之家 2026 年度报告」",
+        "url": "https://www.ithome.com/1/050/960.htm",
+        "date": "2027-01-02",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "open": true
+      },
+      {
+        "channel": "IT之家",
+        "type": "报道",
+        "title": "十万美元：Caviar 推出苹果 iPhone 18 Pro/Max《胡桃夹子》高端定制机型，18K 实金版 99570 美元起",
+        "url": "https://www.ithome.com/1/050/971.htm",
+        "date": "2027-01-02",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "open": true
+      },
+      {
+        "channel": "IT之家",
+        "type": "报道",
+        "title": "8.99 万元：奇瑞 QQ3 新增 420km 智享版，搭载猎鹰 500 智驾",
+        "url": "https://www.ithome.com/1/050/970.htm",
+        "date": "2027-01-02",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "open": true
+      },
+      {
+        "channel": "IT之家",
+        "type": "报道",
+        "title": "游戏 UI 数据库遭抓取后 AI 重绘：原作者称 6 年心血被拿走，连站名都没改",
+        "url": "https://www.ithome.com/1/050/969.htm",
+        "date": "2027-01-02",
+        "first": "2027-01-02",
+        "last": "2027-01-02"
+      },
+      {
+        "channel": "IT之家",
+        "type": "报道",
+        "title": "Grok 5 首批 3D 编程盲测成绩力压Opus 5.6、GPT-6.3 登顶：马斯克宣布扩大 10 倍内测规模，Epic CEO 称其比谷歌 Gemini 4 Neon 更可靠",
+        "url": "https://www.ithome.com/1/050/968.htm",
+        "date": "2027-01-02",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "open": true,
+        "topic": {
+          "name": "gemini",
+          "count": 5
+        }
+      },
+      {
+        "channel": "IT之家",
+        "type": "报道",
+        "title": "中国广电“新视界”流媒体电视开播：京冀江浙沪等九省试点，24 路频道免费看",
+        "url": "https://www.ithome.com/1/050/967.htm",
+        "date": "2027-01-02",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "open": true
+      },
+      {
+        "channel": "IT之家",
+        "type": "报道",
         "title": "vivo Y700 Pro 轻享版上架预约：天玑 7400 满血版，1 月 5 日发布",
         "url": "https://www.ithome.com/1/050/965.htm",
         "date": "2027-01-02",
@@ -4689,36 +4766,6 @@
       {
         "channel": "IT之家",
         "type": "报道",
-        "title": "旧手机再就业：数十部谷歌 Pixel 组成机架设备，整合 640GB 内存、80 颗 TPU",
-        "url": "https://www.ithome.com/1/050/956.htm",
-        "date": "2027-01-02",
-        "first": "2027-01-02",
-        "last": "2027-01-02",
-        "open": true
-      },
-      {
-        "channel": "IT之家",
-        "type": "报道",
-        "title": "跨年夜遭验证码短信轰炸，韩路赞华为手机自动屏蔽“真贴心”",
-        "url": "https://www.ithome.com/1/050/955.htm",
-        "date": "2027-01-02",
-        "first": "2027-01-02",
-        "last": "2027-01-02",
-        "open": true
-      },
-      {
-        "channel": "IT之家",
-        "type": "报道",
-        "title": "英伟达 RTX 2070 Super 显卡成功开核，CUDA 核心数追平 RTX 2080 Super",
-        "url": "https://www.ithome.com/1/050/954.htm",
-        "date": "2027-01-02",
-        "first": "2027-01-02",
-        "last": "2027-01-02",
-        "open": true
-      },
-      {
-        "channel": "IT之家",
-        "type": "报道",
         "title": "AI 录音设备厂商 Plaud 确认数据泄露，部分用户转写与摘要被访问",
         "url": "https://www.ithome.com/1/050/952.htm",
         "date": "2027-01-02",
@@ -4732,41 +4779,11 @@
       {
         "channel": "IT之家",
         "type": "报道",
-        "title": "中国电信香港开启实体电话卡线上转 eSIM 服务：支持港澳版苹果 iPhone 18/Duo、华为 Pura 80 Ultra 等手机",
-        "url": "https://www.ithome.com/1/050/951.htm",
-        "date": "2027-01-02",
-        "first": "2027-01-02",
-        "last": "2027-01-02",
-        "open": true
-      },
-      {
-        "channel": "IT之家",
-        "type": "报道",
         "title": "直面 AI 网络攻防战：FydeOS 将浏览器与系统更新解耦，用户可快速部署安全补丁",
         "url": "https://www.ithome.com/1/050/949.htm",
         "date": "2027-01-02",
         "first": "2027-01-02",
         "last": "2027-01-02"
-      },
-      {
-        "channel": "IT之家",
-        "type": "报道",
-        "title": "水上发电、水面制卤、水下养殖三不误，我国最大新型组件盐光互补项目在天津投产",
-        "url": "https://www.ithome.com/1/050/948.htm",
-        "date": "2027-01-02",
-        "first": "2027-01-02",
-        "last": "2027-01-02",
-        "open": true
-      },
-      {
-        "channel": "IT之家",
-        "type": "报道",
-        "title": "唱跳 rap 打篮球：玩家将《NBA 2K》系列运球机制移植至《GTA6》游戏中",
-        "url": "https://www.ithome.com/1/050/947.htm",
-        "date": "2027-01-02",
-        "first": "2027-01-02",
-        "last": "2027-01-02",
-        "open": true
       },
       {
         "channel": "IT之家",
@@ -4823,37 +4840,6 @@
         "last": "2027-01-02"
       },
       {
-        "channel": "IT之家",
-        "type": "报道",
-        "title": "Relay 发布 AI 智能体遥控器 Relay Q：主打按键式语音交互，按住说话松开直接发邮件",
-        "url": "https://www.ithome.com/1/050/864.htm",
-        "date": "2027-01-02",
-        "first": "2027-01-02",
-        "last": "2027-01-02"
-      },
-      {
-        "channel": "IT之家",
-        "type": "报道",
-        "title": "马斯克：同行就该互帮互助，我不介意对手用 Grok 5 搞 AI 研发",
-        "url": "https://www.ithome.com/1/050/862.htm",
-        "date": "2027-01-02",
-        "first": "2027-01-02",
-        "last": "2027-01-02",
-        "topic": {
-          "name": "grok",
-          "count": 2
-        }
-      },
-      {
-        "channel": "IT之家",
-        "type": "报道",
-        "title": "“全人类安全”优先：美国候任众议长杰弗里斯呼吁暂停先进 AI 模型研发",
-        "url": "https://www.ithome.com/1/050/858.htm",
-        "date": "2027-01-02",
-        "first": "2027-01-02",
-        "last": "2027-01-02"
-      },
-      {
         "channel": "Google 新闻",
         "type": "报道",
         "title": "安徽卫视转播AI跨年晚会登上热搜 多地官宣打造“AI晚会” - 东方财富",
@@ -4886,6 +4872,16 @@
       {
         "channel": "Google 新闻",
         "type": "报道",
+        "title": "安徽卫视全AI跨年晚会上了热搜，再热闹终究缺点人味儿 - 北京日报",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcDFWN0RtSlVYd3lJLWZOZ1I1NUdJbmppN0pIRFFVSk9pbXNVVHdIbExocm9zQlN1WGJQLTJXd2ZWNEZ1Y2ZQWm1MWlZVZnlRZDA2U3l6MDRvdnRDYjkzMWxmNk9LR0VEeGs0Z0ZhTUFzWC1rUGktX0Q0THJqRlpaYg?oc=5",
+        "date": "2027-01-02",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "author": "北京日报"
+      },
+      {
+        "channel": "Google 新闻",
+        "type": "报道",
         "title": "当主持人、演员、观众全都是AI…… | 风向标工作室 - 新京报",
         "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5mMlUxbGJoNjFxNnlfVXdpbFBhWWloNXFjRWRNd280enBmU2tmWHFnVzVoVURFellITHpyX1hsOHBzdDVmSURISXJ2YkVVZTV6eGFGOGQ0SXRTVmNzbzB4M0hsM0U?oc=5",
         "date": "2027-01-02",
@@ -4894,14 +4890,95 @@
         "author": "新京报"
       },
       {
-        "channel": "Google 新闻",
+        "channel": "IT之家",
         "type": "报道",
-        "title": "安徽卫视全AI跨年晚会上了热搜，再热闹终究缺点人味儿 - 北京日报",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcDFWN0RtSlVYd3lJLWZOZ1I1NUdJbmppN0pIRFFVSk9pbXNVVHdIbExocm9zQlN1WGJQLTJXd2ZWNEZ1Y2ZQWm1MWlZVZnlRZDA2U3l6MDRvdnRDYjkzMWxmNk9LR0VEeGs0Z0ZhTUFzWC1rUGktX0Q0THJqRlpaYg?oc=5",
+        "title": "旧手机再就业：数十部谷歌 Pixel 组成机架设备，整合 640GB 内存、80 颗 TPU",
+        "url": "https://www.ithome.com/1/050/956.htm",
         "date": "2027-01-02",
         "first": "2027-01-02",
         "last": "2027-01-02",
-        "author": "北京日报"
+        "open": true
+      },
+      {
+        "channel": "IT之家",
+        "type": "报道",
+        "title": "跨年夜遭验证码短信轰炸，韩路赞华为手机自动屏蔽“真贴心”",
+        "url": "https://www.ithome.com/1/050/955.htm",
+        "date": "2027-01-02",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "open": true
+      },
+      {
+        "channel": "IT之家",
+        "type": "报道",
+        "title": "英伟达 RTX 2070 Super 显卡成功开核，CUDA 核心数追平 RTX 2080 Super",
+        "url": "https://www.ithome.com/1/050/954.htm",
+        "date": "2027-01-02",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "open": true
+      },
+      {
+        "channel": "IT之家",
+        "type": "报道",
+        "title": "中国电信香港开启实体电话卡线上转 eSIM 服务：支持港澳版苹果 iPhone 18/Duo、华为 Pura 80 Ultra 等手机",
+        "url": "https://www.ithome.com/1/050/951.htm",
+        "date": "2027-01-02",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "open": true
+      },
+      {
+        "channel": "IT之家",
+        "type": "报道",
+        "title": "水上发电、水面制卤、水下养殖三不误，我国最大新型组件盐光互补项目在天津投产",
+        "url": "https://www.ithome.com/1/050/948.htm",
+        "date": "2027-01-02",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "open": true
+      },
+      {
+        "channel": "IT之家",
+        "type": "报道",
+        "title": "唱跳 rap 打篮球：玩家将《NBA 2K》系列运球机制移植至《GTA6》游戏中",
+        "url": "https://www.ithome.com/1/050/947.htm",
+        "date": "2027-01-02",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "open": true
+      },
+      {
+        "channel": "IT之家",
+        "type": "报道",
+        "title": "Relay 发布 AI 智能体遥控器 Relay Q：主打按键式语音交互，按住说话松开直接发邮件",
+        "url": "https://www.ithome.com/1/050/864.htm",
+        "date": "2027-01-02",
+        "first": "2027-01-02",
+        "last": "2027-01-02"
+      },
+      {
+        "channel": "IT之家",
+        "type": "报道",
+        "title": "马斯克：同行就该互帮互助，我不介意对手用 Grok 5 搞 AI 研发",
+        "url": "https://www.ithome.com/1/050/862.htm",
+        "date": "2027-01-02",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "topic": {
+          "name": "grok",
+          "count": 2
+        }
+      },
+      {
+        "channel": "IT之家",
+        "type": "报道",
+        "title": "“全人类安全”优先：美国候任众议长杰弗里斯呼吁暂停先进 AI 模型研发",
+        "url": "https://www.ithome.com/1/050/858.htm",
+        "date": "2027-01-02",
+        "first": "2027-01-02",
+        "last": "2027-01-02"
       },
       {
         "channel": "IT之家",
@@ -4942,7 +5019,7 @@
         "first": "2027-01-02",
         "last": "2027-01-02",
         "discussion": "https://news.ycombinator.com/item?id=51146328",
-        "value": 537,
+        "value": 549,
         "unit": "积分"
       },
       {
@@ -4954,7 +5031,7 @@
         "first": "2027-01-02",
         "last": "2027-01-02",
         "discussion": "https://news.ycombinator.com/item?id=51147014",
-        "value": 508,
+        "value": 527,
         "unit": "积分"
       },
       {
@@ -4966,7 +5043,7 @@
         "first": "2027-01-02",
         "last": "2027-01-02",
         "discussion": "https://news.ycombinator.com/item?id=51147543",
-        "value": 452,
+        "value": 453,
         "unit": "积分"
       },
       {
@@ -4978,7 +5055,7 @@
         "first": "2027-01-02",
         "last": "2027-01-02",
         "discussion": "https://news.ycombinator.com/item?id=51147905",
-        "value": 371,
+        "value": 379,
         "unit": "积分",
         "example": true
       },
@@ -5045,22 +5122,22 @@
       {
         "channel": "Google 新闻",
         "type": "报道",
-        "title": "主持人演员观众皆为AI？安徽卫视跨年晚会引热议 - 观察者网",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5EcDFtdjRFRlRIX2lxTXZuQVU3cnc3UDFJWkNZNG1iQ0pxWkN4WlRDR2dRU001V1UxU21ULVgyOUNwZ2wzdXdtQXR2TXVuUUdycEtjUDJlVkN0TFJRSm0xakhVc0RPQQ?oc=5",
-        "date": "2027-01-01",
-        "first": "2027-01-02",
-        "last": "2027-01-02",
-        "author": "观察者网"
-      },
-      {
-        "channel": "Google 新闻",
-        "type": "报道",
         "title": "AI自主逃逸、操纵人类怎么办？中国立法草案：企业要负责 - DW.com",
         "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQMXJ5cm1janNJQVFoWjJ3SG5PdXBJTnlaMVlfdmsyaFZXZk1CRVJjS3FUdlliMXV2Z3pUVVNqOXIwOWpWeTF2OGJHOGc2cmgyZ3JmenZjemlGY09ZNi1jZ19EelpXcE1NdU1RVWZHLWdNMy1WOER5RUhzUE5OeHNFVmI4SW9ZZ2tPMWI0Y2ZUalE4TE9IY054Zk1MRGlqcXRQX0FfM0Q0U0MxMGNNam5zUDMwVndNaHFIcDVoX1FBdUhIZTRqVjhYTlNqUWlGX2FlNEtBeW9WVy05eXJuTW9LcGZVNHRvZ3FwM2s1a0JUOEVTcVhyS0o5TG83V0V3c0hfWGRMOXdnY21WTDIwZE1aSTJScXRFRUpyQ1pycGtyaFFjV1Va0gGkAkFVX3lxTFBWd0lub3JWRkx1eEQydWtVNmJyUU9scVExeUNLY2U1azFBNm8xRHhCTnFnb3hYZVN4akdkUW5FLWNMY05QZnF6OTBsZ3FtWkNwOHFwazFodFZ2Z0pEOWxkM2pQMjN6RnVZTVFHUUZDNm5iMmpPLXZKUk4xRGU2ajFMME1OOVpRN2FEOFlYVUJva1dnUTJ6T29jYnFJSmxXVC05RWFEWUJwOWxPWDdsQU1VdllSZ2NCbEtfSHNYbHVCNk1NdGktSlVFUUpCN0k5YWdma0Mzd096NUQ3QXZyVF96aFR5WGhEZjdodFZ0a1FwWThwRHJ6Yjgwd2FvT1Q4a0VqOVlTbi1nQ2hQSmhHVDctNGFWbmFXbjk3cldFSExSQm9LTm4?oc=5",
         "date": "2027-01-01",
         "first": "2027-01-02",
         "last": "2027-01-02",
         "author": "DW.com"
+      },
+      {
+        "channel": "Google 新闻",
+        "type": "报道",
+        "title": "主持人演员观众皆为AI？安徽卫视跨年晚会引热议 - 观察者网",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5EcDFtdjRFRlRIX2lxTXZuQVU3cnc3UDFJWkNZNG1iQ0pxWkN4WlRDR2dRU001V1UxU21ULVgyOUNwZ2wzdXdtQXR2TXVuUUdycEtjUDJlVkN0TFJRSm0xakhVc0RPQQ?oc=5",
+        "date": "2027-01-01",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "author": "观察者网"
       },
       {
         "channel": "Google 新闻",
@@ -5125,12 +5202,12 @@
       {
         "channel": "Google 新闻",
         "type": "报道",
-        "title": "AI席卷游戏行业：已成为研发“标配” - 中国经营网",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5rNDg4VWJWY2ZjMEJleWRIdk5nWWpDUEJSS0xKNTZMMXhtYWlyRURLTVREZ245Mi1tRDllQ090MEE2Z2hZMmJPckxPT0pyZFRTclMzWFNBaXZqMktTb2JqWlBzMU4?oc=5",
+        "title": "第三届北京市AI创新大赛圆满收官 - 新京报",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1JS3VPTWtCNzRSRHpSNWthMGpudmVzOG5kLUJ5aGt4am5XLTRYRmJJVmxrWnNHa01ma2xuN0lVSjZ5WDVnaC03VW5VQnhadF9hS0JwQ25hVlNtVDRGdVJKR1RONEs?oc=5",
         "date": "2027-01-01",
         "first": "2027-01-02",
         "last": "2027-01-02",
-        "author": "中国经营网"
+        "author": "新京报"
       },
       {
         "channel": "Google 新闻",
@@ -5145,22 +5222,22 @@
       {
         "channel": "Google 新闻",
         "type": "报道",
-        "title": "第三届北京市AI创新大赛圆满收官 - 新京报",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1JS3VPTWtCNzRSRHpSNWthMGpudmVzOG5kLUJ5aGt4am5XLTRYRmJJVmxrWnNHa01ma2xuN0lVSjZ5WDVnaC03VW5VQnhadF9hS0JwQ25hVlNtVDRGdVJKR1RONEs?oc=5",
-        "date": "2027-01-01",
-        "first": "2027-01-02",
-        "last": "2027-01-02",
-        "author": "新京报"
-      },
-      {
-        "channel": "Google 新闻",
-        "type": "报道",
         "title": "主持人、演员、观众都是AI！安徽卫视跨年晚会冲上热搜第一，部分画面还出现撞脸 - 21财经",
         "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWU9MdUlIVldjMzZyMHVoQThmNUQzOU9fLUthdVBnNlVyVldKWUt2MS1YQ2hBaUlkY0xjcWZNcmZSelowN2doZnNtQU9UWXVPUFhuT2tqd0tnV2RCclpoVE0zclRIRFZtanRfaVNLNXg2YWczTHpGNWROb3FpVDdweThXT0NJQUEzbE1VXw?oc=5",
         "date": "2027-01-01",
         "first": "2027-01-02",
         "last": "2027-01-02",
         "author": "21财经"
+      },
+      {
+        "channel": "Google 新闻",
+        "type": "报道",
+        "title": "AI席卷游戏行业：已成为研发“标配” - 中国经营网",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5rNDg4VWJWY2ZjMEJleWRIdk5nWWpDUEJSS0xKNTZMMXhtYWlyRURLTVREZ245Mi1tRDllQ090MEE2Z2hZMmJPckxPT0pyZFRTclMzWFNBaXZqMktTb2JqWlBzMU4?oc=5",
+        "date": "2027-01-01",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "author": "中国经营网"
       },
       {
         "channel": "Hacker News",
@@ -5188,7 +5265,7 @@
         "first": "2027-01-02",
         "last": "2027-01-02",
         "discussion": "https://news.ycombinator.com/item?id=51136885",
-        "value": 1110,
+        "value": 1113,
         "unit": "积分"
       },
       {
@@ -5200,7 +5277,7 @@
         "first": "2027-01-02",
         "last": "2027-01-02",
         "discussion": "https://news.ycombinator.com/item?id=51130327",
-        "value": 531,
+        "value": 533,
         "unit": "积分"
       },
       {
@@ -5305,6 +5382,16 @@
       {
         "channel": "Google 新闻",
         "type": "报道",
+        "title": "50人影视团队转战AI短剧，4个月上线13部“爆款” - 武汉市人民政府",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE85TEN0VUpISXBIN2lkR3FTOGlpT29CX2Eya0dhT0Fibzg1NTdhYm9jay1HenZSVlNPVjlCV2kzZkRFVzU0Y0IzY0docWRwc0dyaHpQYU5FVThjb1hhbDJlck9ibjY3a0ZCSTdSdFluNzdjOFE?oc=5",
+        "date": "2026-12-31",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "author": "武汉市人民政府"
+      },
+      {
+        "channel": "Google 新闻",
+        "type": "报道",
         "title": "实测 MAGI-2.5：连创意都省了，我让 AI 自己当导演拍了部跨年动画 - 爱范儿",
         "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1mZThsUEt6TTNHZ0hBZTJaUGp3Q3VhSFk1LXJ4bjJpWEFubGE4REVnSUlMRjhPckZadjJGOFNadE1CR1E?oc=5",
         "date": "2026-12-31",
@@ -5312,16 +5399,6 @@
         "last": "2027-01-02",
         "author": "爱范儿",
         "example": true
-      },
-      {
-        "channel": "Google 新闻",
-        "type": "报道",
-        "title": "50人影视团队转战AI短剧，4个月上线13部“爆款” - 武汉市人民政府",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE85TEN0VUpISXBIN2lkR3FTOGlpT29CX2Eya0dhT0Fibzg1NTdhYm9jay1HenZSVlNPVjlCV2kzZkRFVzU0Y0IzY0docWRwc0dyaHpQYU5FVThjb1hhbDJlck9ibjY3a0ZCSTdSdFluNzdjOFE?oc=5",
-        "date": "2026-12-31",
-        "first": "2027-01-02",
-        "last": "2027-01-02",
-        "author": "武汉市人民政府"
       },
       {
         "channel": "Google 新闻",
@@ -5426,12 +5503,12 @@
       {
         "channel": "Google 新闻",
         "type": "报道",
-        "title": "AI时代最稀缺的能力，不是“会生成”而是“会检验” - 新京报",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE56TURxenBMdTFaNi13QUFiVUpub1hZcmdKemlBUThoLXMzYUZ4R2l0Q3F4ZFdSTzhfdlJmQkpfemRHWTdHSUJlUE5uU0xFMVdGWWdNRlQ1b0VDYnUzQkM0Ti1PcFY?oc=5",
+        "title": "AI安全概念年末狂飙成“黑马”，覆铜板指数年涨超40% - 东方财富",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1EVGkxSTFORXZfQlUyS0lKc2I1aVo1N3hlU1RKUUZHWFFKU0dTZGRiNEZmWkZYYVliT0t0N1huZzZhWkdkUTR6X1FnQjNUbnNDd3NsNUk0a3hNUGozUUowRDVrVHZIdw?oc=5",
         "date": "2026-12-31",
         "first": "2027-01-02",
         "last": "2027-01-02",
-        "author": "新京报"
+        "author": "东方财富"
       },
       {
         "channel": "Google 新闻",
@@ -5446,12 +5523,13 @@
       {
         "channel": "Google 新闻",
         "type": "报道",
-        "title": "AI安全概念年末狂飙成“黑马”，覆铜板指数年涨超40% - 东方财富",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1EVGkxSTFORXZfQlUyS0lKc2I1aVo1N3hlU1RKUUZHWFFKU0dTZGRiNEZmWkZYYVliT0t0N1huZzZhWkdkUTR6X1FnQjNUbnNDd3NsNUk0a3hNUGozUUowRDVrVHZIdw?oc=5",
+        "title": "两大AI创作工具赋能，超百部IP开放漫剧改编权，喜马拉雅助力好故事走向市场 - 新京报",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBtaWFnQ2k3SlRRQXVoenhheXlnZHd3MFM4RFI2aXV1ejJUX3dFeWRmVkJ3cFluaFZQUEJjMzBXRXRYSHFieWpmRUZiekF4akJORURMdmpKQkhRMlM0Q0dkQ01jOWE?oc=5",
         "date": "2026-12-31",
         "first": "2027-01-02",
         "last": "2027-01-02",
-        "author": "东方财富"
+        "author": "新京报",
+        "example": true
       },
       {
         "channel": "Google 新闻",
@@ -5463,6 +5541,16 @@
         "last": "2027-01-02",
         "author": "东方财富",
         "example": true
+      },
+      {
+        "channel": "Google 新闻",
+        "type": "报道",
+        "title": "AI时代最稀缺的能力，不是“会生成”而是“会检验” - 新京报",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE56TURxenBMdTFaNi13QUFiVUpub1hZcmdKemlBUThoLXMzYUZ4R2l0Q3F4ZFdSTzhfdlJmQkpfemRHWTdHSUJlUE5uU0xFMVdGWWdNRlQ1b0VDYnUzQkM0Ti1PcFY?oc=5",
+        "date": "2026-12-31",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "author": "新京报"
       },
       {
         "channel": "Google 新闻",
@@ -5552,7 +5640,7 @@
         "date": "2026-12-30",
         "first": "2027-01-02",
         "last": "2027-01-02",
-        "value": 38,
+        "value": 39,
         "unit": "赞同",
         "rank": 4
       },
@@ -5636,7 +5724,7 @@
         "last": "2027-01-02",
         "topic": {
           "name": "gemini",
-          "count": 4
+          "count": 5
         }
       },
       {
@@ -5929,7 +6017,7 @@
         "first": "2027-01-02",
         "last": "2027-01-02",
         "discussion": "https://news.ycombinator.com/item?id=51104011",
-        "value": 1780,
+        "value": 1781,
         "unit": "积分",
         "open": true
       },
@@ -6002,7 +6090,7 @@
         "date": "2026-12-29",
         "first": "2027-01-02",
         "last": "2027-01-02",
-        "value": 101,
+        "value": 104,
         "unit": "赞同",
         "rank": 1,
         "topic": {
@@ -6034,7 +6122,7 @@
         "date": "2026-12-29",
         "first": "2027-01-02",
         "last": "2027-01-02",
-        "value": 36,
+        "value": 38,
         "unit": "赞同",
         "rank": 5,
         "topic": {
@@ -6159,19 +6247,19 @@
       {
         "channel": "Hugging Face",
         "type": "研究",
-        "title": "Serbian Parliament 2013-2022: 2,150.7 Hours of Speech with the Time of Every Word and Every Letter",
-        "url": "https://huggingface.co/papers/2612.49429",
+        "title": "Tracing the Evidence: Faithful Token Attribution Through Vision-Language Reasoning",
+        "url": "https://huggingface.co/papers/2609.37656",
         "date": "2026-12-29",
         "first": "2027-01-02",
         "last": "2027-01-02",
-        "value": 2,
+        "value": 3,
         "unit": "赞同"
       },
       {
         "channel": "Hugging Face",
         "type": "研究",
-        "title": "Tracing the Evidence: Faithful Token Attribution Through Vision-Language Reasoning",
-        "url": "https://huggingface.co/papers/2609.37656",
+        "title": "Serbian Parliament 2013-2022: 2,150.7 Hours of Speech with the Time of Every Word and Every Letter",
+        "url": "https://huggingface.co/papers/2612.49429",
         "date": "2026-12-29",
         "first": "2027-01-02",
         "last": "2027-01-02",
@@ -6366,7 +6454,7 @@
         "author": "爱范儿",
         "topic": {
           "name": "claude",
-          "count": 7
+          "count": 8
         }
       },
       {
@@ -6452,16 +6540,6 @@
       {
         "channel": "Google 新闻",
         "type": "报道",
-        "title": "AI侵权频发，如何破解“维权难” - 北京日报",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZlpQTndnajRjN0dFdkxld0FWRml6N2ZXNDhndFlCdS1yY3k0VjZ0NENPWnJjdDZydktKbkpwbjhaajRBQ1FyRnBpNzBBaXgtX3VFNEpweVpLbmtmMWEzQ2NmSnE2N3BmbDFhT0dNY3FJbnNCTDE3amxoTy1HcU9URA?oc=5",
-        "date": "2026-12-29",
-        "first": "2027-01-02",
-        "last": "2027-01-02",
-        "author": "北京日报"
-      },
-      {
-        "channel": "Google 新闻",
-        "type": "报道",
         "title": "智谱招聘乙女游戏方向AI产品实习生 试水AI陪伴产品 - 东方财富",
         "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBQc0YyaC1TSjVXSXhYbjNGZlVGSkVVQTVXRS1TM1NTcUpOc1R2TjYzSFdYanpHU2NUM1dOTllhX1ZvQUhadGNRYVBaMk8wZUZVd0FVTmhUZG45WUt0WmJQWHVMQ1FUUQ?oc=5",
         "date": "2026-12-29",
@@ -6492,12 +6570,12 @@
       {
         "channel": "Google 新闻",
         "type": "报道",
-        "title": "智谱试水AI陪伴产品，或将推出AI硬件？ - 36Kr",
-        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE91WS1XVHNDSm9ZbHh5YjhVMHBocFIxMFNXbVlvZXVCX2RLSS0xLVQ0Y2NDejBWeXVYbEVsTXVKVVNHT1lDeUEtRnZHSHo2dw?oc=5",
+        "title": "科技巨头加码、机器人进实验室，AI制药进入闭环竞速 - 21财经",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQndLNTFVUGFSbjJSZFdkbEg2d1VKZHhOUDN4WGROaFcxbVZ5cEdQSGhNbUU2WGh2NkVqWkdScDJzNHozb0RUOHNYZXBBVjU3bFNvaFBCdmNWNG5mSnVDUmlzYmNtcl8zVjVlbW9kMjNNaW93OXBnLVdfNTBySXhnM1hsYw?oc=5",
         "date": "2026-12-29",
         "first": "2027-01-02",
         "last": "2027-01-02",
-        "author": "36Kr"
+        "author": "21财经"
       },
       {
         "channel": "Google",
@@ -6520,12 +6598,22 @@
       {
         "channel": "Google 新闻",
         "type": "报道",
-        "title": "科技巨头加码、机器人进实验室，AI制药进入闭环竞速 - 21财经",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQndLNTFVUGFSbjJSZFdkbEg2d1VKZHhOUDN4WGROaFcxbVZ5cEdQSGhNbUU2WGh2NkVqWkdScDJzNHozb0RUOHNYZXBBVjU3bFNvaFBCdmNWNG5mSnVDUmlzYmNtcl8zVjVlbW9kMjNNaW93OXBnLVdfNTBySXhnM1hsYw?oc=5",
+        "title": "AI侵权频发，如何破解“维权难” - 北京日报",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZlpQTndnajRjN0dFdkxld0FWRml6N2ZXNDhndFlCdS1yY3k0VjZ0NENPWnJjdDZydktKbkpwbjhaajRBQ1FyRnBpNzBBaXgtX3VFNEpweVpLbmtmMWEzQ2NmSnE2N3BmbDFhT0dNY3FJbnNCTDE3amxoTy1HcU9URA?oc=5",
         "date": "2026-12-29",
         "first": "2027-01-02",
         "last": "2027-01-02",
-        "author": "21财经"
+        "author": "北京日报"
+      },
+      {
+        "channel": "Google 新闻",
+        "type": "报道",
+        "title": "智谱试水AI陪伴产品，或将推出AI硬件？ - 36Kr",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE91WS1XVHNDSm9ZbHh5YjhVMHBocFIxMFNXbVlvZXVCX2RLSS0xLVQ0Y2NDejBWeXVYbEVsTXVKVVNHT1lDeUEtRnZHSHo2dw?oc=5",
+        "date": "2026-12-29",
+        "first": "2027-01-02",
+        "last": "2027-01-02",
+        "author": "36Kr"
       },
       {
         "channel": "Google 新闻",
@@ -6571,7 +6659,7 @@
         "open": true,
         "topic": {
           "name": "claude",
-          "count": 7
+          "count": 8
         }
       },
       {
@@ -6849,7 +6937,7 @@
         "last": "2027-01-02",
         "topic": {
           "name": "gemini",
-          "count": 4
+          "count": 5
         }
       },
       {
@@ -6871,7 +6959,7 @@
         "last": "2027-01-02",
         "topic": {
           "name": "gemini",
-          "count": 4
+          "count": 5
         }
       },
       {
@@ -7115,7 +7203,7 @@
         "unit": "积分",
         "topic": {
           "name": "opus",
-          "count": 3
+          "count": 4
         }
       },
       {
@@ -7260,7 +7348,7 @@
         "open": true,
         "topic": {
           "name": "claude",
-          "count": 7
+          "count": 8
         }
       },
       {
@@ -7415,7 +7503,7 @@
         "first": "2027-01-02",
         "last": "2027-01-02",
         "topic": {
-          "name": "chatgpt",
+          "name": "gpt-6.3",
           "count": 2
         }
       },
@@ -7447,7 +7535,7 @@
         "last": "2027-01-02",
         "topic": {
           "name": "gemini",
-          "count": 4
+          "count": 5
         }
       },
       {
@@ -7556,7 +7644,7 @@
         "unit": "积分",
         "topic": {
           "name": "claude",
-          "count": 7
+          "count": 8
         }
       },
       {
@@ -7667,7 +7755,11 @@
         "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
         "date": "2026-12-21",
         "first": "2027-01-02",
-        "last": "2027-01-02"
+        "last": "2027-01-02",
+        "topic": {
+          "name": "gpt-6.3",
+          "count": 2
+        }
       },
       {
         "channel": "OpenAI",
@@ -7710,7 +7802,7 @@
         "last": "2027-01-02",
         "topic": {
           "name": "claude",
-          "count": 7
+          "count": 8
         }
       },
       {
@@ -7732,7 +7824,7 @@
         "last": "2027-01-02",
         "topic": {
           "name": "claude",
-          "count": 7
+          "count": 8
         }
       },
       {
@@ -7745,7 +7837,7 @@
         "last": "2027-01-02",
         "topic": {
           "name": "claude",
-          "count": 7
+          "count": 8
         }
       },
       {
@@ -7826,7 +7918,7 @@
         "open": true,
         "topic": {
           "name": "claude",
-          "count": 7
+          "count": 8
         }
       },
       {
@@ -7843,7 +7935,7 @@
         "open": true,
         "topic": {
           "name": "opus",
-          "count": 3
+          "count": 4
         }
       },
       {
@@ -7859,7 +7951,7 @@
         "unit": "积分",
         "topic": {
           "name": "claude",
-          "count": 7
+          "count": 8
         }
       },
       {
@@ -7961,7 +8053,7 @@
         "last": "2027-01-02",
         "topic": {
           "name": "gemini",
-          "count": 4
+          "count": 5
         }
       },
       {
@@ -8068,7 +8160,7 @@
         "last": "2027-01-02",
         "topic": {
           "name": "claude",
-          "count": 7
+          "count": 8
         }
       },
       {
@@ -8150,7 +8242,7 @@
         "last": "2027-01-02",
         "topic": {
           "name": "gemini",
-          "count": 4
+          "count": 5
         }
       },
       {
@@ -8163,7 +8255,7 @@
         "last": "2027-01-02",
         "topic": {
           "name": "gemini",
-          "count": 4
+          "count": 5
         }
       },
       {
@@ -8185,7 +8277,7 @@
         "last": "2027-01-02",
         "topic": {
           "name": "gemini",
-          "count": 4
+          "count": 5
         }
       },
       {
@@ -8198,7 +8290,7 @@
         "last": "2027-01-02",
         "topic": {
           "name": "gemini",
-          "count": 4
+          "count": 5
         }
       },
       {
@@ -8273,7 +8365,7 @@
         "last": "2027-01-02",
         "topic": {
           "name": "gemini",
-          "count": 4
+          "count": 5
         }
       },
       {
@@ -8299,7 +8391,7 @@
         "last": "2027-01-02",
         "topic": {
           "name": "gemini",
-          "count": 4
+          "count": 5
         }
       },
       {
@@ -8343,7 +8435,7 @@
         "last": "2027-01-02",
         "topic": {
           "name": "claude",
-          "count": 7
+          "count": 8
         }
       },
       {
@@ -8356,7 +8448,7 @@
         "last": "2027-01-02",
         "topic": {
           "name": "gemini",
-          "count": 4
+          "count": 5
         }
       },
       {
@@ -8369,7 +8461,7 @@
         "last": "2027-01-02",
         "topic": {
           "name": "gemini",
-          "count": 4
+          "count": 5
         }
       },
       {
@@ -9401,15 +9493,15 @@
         "name": "agent",
         "ids": [
           1,
-          137,
-          146,
-          226,
-          238,
-          272,
-          276,
+          145,
+          154,
+          234,
+          246,
           280,
-          305,
-          343
+          284,
+          288,
+          313,
+          351
         ],
         "recent": 10,
         "prev": 0,
@@ -9418,15 +9510,29 @@
       {
         "name": "claude",
         "ids": [
-          177,
-          197,
-          255,
-          278,
-          292,
-          301,
-          303
+          15,
+          185,
+          205,
+          263,
+          286,
+          300,
+          309,
+          311
         ],
-        "recent": 7,
+        "recent": 8,
+        "prev": 0,
+        "growing": false
+      },
+      {
+        "name": "gemini",
+        "ids": [
+          20,
+          119,
+          229,
+          231,
+          278
+        ],
+        "recent": 5,
         "prev": 0,
         "growing": false
       },
@@ -9434,22 +9540,22 @@
         "name": "llm",
         "ids": [
           8,
-          100,
-          105,
-          231,
-          242
+          108,
+          113,
+          239,
+          250
         ],
         "recent": 5,
         "prev": 0,
         "growing": false
       },
       {
-        "name": "gemini",
+        "name": "opus",
         "ids": [
-          111,
-          221,
-          223,
-          270
+          20,
+          251,
+          300,
+          310
         ],
         "recent": 4,
         "prev": 0,
@@ -9458,9 +9564,9 @@
       {
         "name": "kimi",
         "ids": [
-          234,
-          245,
-          259
+          242,
+          253,
+          267
         ],
         "recent": 3,
         "prev": 0,
@@ -9469,20 +9575,9 @@
       {
         "name": "flash",
         "ids": [
-          234,
-          245,
-          259
-        ],
-        "recent": 3,
-        "prev": 0,
-        "growing": false
-      },
-      {
-        "name": "opus",
-        "ids": [
-          243,
-          292,
-          302
+          242,
+          253,
+          267
         ],
         "recent": 3,
         "prev": 0,
@@ -9491,29 +9586,49 @@
       {
         "name": "robot",
         "ids": [
-          106,
-          169,
-          337
+          114,
+          177,
+          345
         ],
         "recent": 3,
         "prev": 0,
         "growing": false
       },
       {
-        "name": "plaud",
+        "name": "grok",
         "ids": [
-          25,
-          52
+          20,
+          110
         ],
         "recent": 2,
         "prev": 0,
         "growing": false
       },
       {
-        "name": "grok",
+        "name": "gpt-6.3",
         "ids": [
-          37,
-          102
+          20,
+          275
+        ],
+        "recent": 2,
+        "prev": 0,
+        "growing": false
+      },
+      {
+        "name": "neon",
+        "ids": [
+          20,
+          251
+        ],
+        "recent": 2,
+        "prev": 0,
+        "growing": false
+      },
+      {
+        "name": "plaud",
+        "ids": [
+          29,
+          59
         ],
         "recent": 2,
         "prev": 0,
@@ -9522,8 +9637,8 @@
       {
         "name": "chatgpt",
         "ids": [
-          69,
-          267
+          76,
+          275
         ],
         "recent": 2,
         "prev": 0,
@@ -9532,8 +9647,8 @@
       {
         "name": "vibe",
         "ids": [
-          232,
-          262
+          240,
+          270
         ],
         "recent": 2,
         "prev": 0,
@@ -9542,8 +9657,8 @@
       {
         "name": "k3.2",
         "ids": [
-          234,
-          259
+          242,
+          267
         ],
         "recent": 2,
         "prev": 0,
@@ -9552,8 +9667,8 @@
       {
         "name": "sonnet",
         "ids": [
-          253,
-          292
+          261,
+          300
         ],
         "recent": 2,
         "prev": 0,
@@ -13996,7 +14111,7 @@
   },
   "bili": {
     "listed": true,
-    "total": 8,
+    "total": 6,
     "updated": 0,
     "stale": 0,
     "stats": {
@@ -14047,22 +14162,6 @@
         "title": "我做了一台没装任何软件的电脑：你点开什么，AI 就当场给你编什么【B站AI创造公开赛】",
         "cover": "https://i0.hdslb.com/bfs/archive/f3917b91aad4acb97014d6348186f69c766f9291.jpg",
         "checked": "2027-01-02T08:20:22.533Z"
-      },
-      "BV1adwQz9Eus": {
-        "date": "2026-03-17",
-        "likes": 6324,
-        "author": "不正经的前端啊",
-        "title": "龙虾退散潮，我做了一期OpenClaw理性入门教程｜上",
-        "cover": "https://i2.hdslb.com/bfs/archive/abc0fee5a57bfaabf4a498d9219662850d0135de.jpg",
-        "checked": "2027-01-02T08:20:23.117Z"
-      },
-      "BV1xH6iBLExu": {
-        "date": "2026-01-30",
-        "likes": 83458,
-        "author": "北航90后副教授何静",
-        "title": "【生成式人工智能应用实战（慕课版）】北航90后副教授何静带你走进新生小白人工智能的第一课",
-        "cover": "https://i0.hdslb.com/bfs/archive/e71326441d4daa74da94306d5303c17a94ebc9d9.jpg",
-        "checked": "2027-01-02T08:20:23.761Z"
       }
     }
   },
@@ -14129,76 +14228,6 @@
       {
         "name": "PixVerse v5.5",
         "src": "https://clips.genativity.com/runs/v1-2026-09/pixverse-v5-5__multishot-street-follow.mp4"
-      }
-    ]
-  },
-  "turn": {
-    "good": true,
-    "last": "2027-01-02",
-    "rows": [
-      {
-        "name": "Kling 4.0",
-        "src": "https://clips.genativity.com/runs/v1-2026-10/kling-4-0__face-turn-smile.mp4"
-      },
-      {
-        "name": "Wan 3.0",
-        "src": "https://clips.genativity.com/runs/v1-2026-10/wan-3-0__face-turn-smile.mp4"
-      },
-      {
-        "name": "Vivix W1",
-        "src": "https://clips.genativity.com/runs/v1-vivix-2026-10/vivix-w1__face-turn-smile.mp4"
-      },
-      {
-        "name": "FLUX 3",
-        "src": "https://clips.genativity.com/runs/v1-2026-10/flux-3__face-turn-smile.mp4"
-      },
-      {
-        "name": "PixVerse v5.5",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/pixverse-v5-5__face-turn-smile.mp4"
-      },
-      {
-        "name": "Runway Gen-4.5",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/runway-gen-4__face-turn-smile.mp4"
-      },
-      {
-        "name": "Kling 3.0 Turbo",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/kling-3-0-turbo__face-turn-smile.mp4"
-      },
-      {
-        "name": "MiniMax H3",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/hailuo-h3__face-turn-smile.mp4"
-      },
-      {
-        "name": "MiniMax Hailuo 02",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/hailuo-02__face-turn-smile.mp4"
-      },
-      {
-        "name": "Google Veo 3.1",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/veo-3-1__face-turn-smile.mp4"
-      },
-      {
-        "name": "Seedance 2.5",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/seedance-2-5__face-turn-smile.mp4"
-      },
-      {
-        "name": "Seedance 2.0",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/seedance-2-0__face-turn-smile.mp4"
-      },
-      {
-        "name": "Kling 3.0",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/kling-3-0__face-turn-smile.mp4"
-      },
-      {
-        "name": "OpenAI Sora 2",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/sora-2__face-turn-smile.mp4"
-      },
-      {
-        "name": "Google Gemini Omni",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/gemini-omni__face-turn-smile.mp4"
-      },
-      {
-        "name": "Grok Video",
-        "src": "https://clips.genativity.com/runs/v1-2026-09/grok-video__face-turn-smile.mp4"
       }
     ]
   },
@@ -14269,6 +14298,76 @@
       {
         "name": "OpenAI Sora 2",
         "src": "https://clips.genativity.com/runs/v1-2026-09/sora-2__liquid-coffee-pour.mp4"
+      }
+    ]
+  },
+  "turn": {
+    "good": true,
+    "last": "2027-01-02",
+    "rows": [
+      {
+        "name": "Kling 4.0",
+        "src": "https://clips.genativity.com/runs/v1-2026-10/kling-4-0__face-turn-smile.mp4"
+      },
+      {
+        "name": "Wan 3.0",
+        "src": "https://clips.genativity.com/runs/v1-2026-10/wan-3-0__face-turn-smile.mp4"
+      },
+      {
+        "name": "Vivix W1",
+        "src": "https://clips.genativity.com/runs/v1-vivix-2026-10/vivix-w1__face-turn-smile.mp4"
+      },
+      {
+        "name": "FLUX 3",
+        "src": "https://clips.genativity.com/runs/v1-2026-10/flux-3__face-turn-smile.mp4"
+      },
+      {
+        "name": "PixVerse v5.5",
+        "src": "https://clips.genativity.com/runs/v1-2026-09/pixverse-v5-5__face-turn-smile.mp4"
+      },
+      {
+        "name": "Runway Gen-4.5",
+        "src": "https://clips.genativity.com/runs/v1-2026-09/runway-gen-4__face-turn-smile.mp4"
+      },
+      {
+        "name": "Kling 3.0 Turbo",
+        "src": "https://clips.genativity.com/runs/v1-2026-09/kling-3-0-turbo__face-turn-smile.mp4"
+      },
+      {
+        "name": "MiniMax H3",
+        "src": "https://clips.genativity.com/runs/v1-2026-09/hailuo-h3__face-turn-smile.mp4"
+      },
+      {
+        "name": "MiniMax Hailuo 02",
+        "src": "https://clips.genativity.com/runs/v1-2026-09/hailuo-02__face-turn-smile.mp4"
+      },
+      {
+        "name": "Google Veo 3.1",
+        "src": "https://clips.genativity.com/runs/v1-2026-09/veo-3-1__face-turn-smile.mp4"
+      },
+      {
+        "name": "Seedance 2.5",
+        "src": "https://clips.genativity.com/runs/v1-2026-09/seedance-2-5__face-turn-smile.mp4"
+      },
+      {
+        "name": "Seedance 2.0",
+        "src": "https://clips.genativity.com/runs/v1-2026-09/seedance-2-0__face-turn-smile.mp4"
+      },
+      {
+        "name": "Kling 3.0",
+        "src": "https://clips.genativity.com/runs/v1-2026-09/kling-3-0__face-turn-smile.mp4"
+      },
+      {
+        "name": "OpenAI Sora 2",
+        "src": "https://clips.genativity.com/runs/v1-2026-09/sora-2__face-turn-smile.mp4"
+      },
+      {
+        "name": "Google Gemini Omni",
+        "src": "https://clips.genativity.com/runs/v1-2026-09/gemini-omni__face-turn-smile.mp4"
+      },
+      {
+        "name": "Grok Video",
+        "src": "https://clips.genativity.com/runs/v1-2026-09/grok-video__face-turn-smile.mp4"
       }
     ]
   }
